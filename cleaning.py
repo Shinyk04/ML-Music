@@ -1,0 +1,32 @@
+# -*- coding: utf-8 -*-
+"""
+Created on Sun Jul 20 16:48:50 2025
+
+@author: Shiny
+"""
+import pandas as pd
+
+playlist = pd.read_csv('playlist_data.csv')
+history = pd.read_csv('listening_history.csv', parse_dates=['utc_time'])
+
+# Get rid of irrelevant cols
+dropCols = ['Release', 'A.Sep', 'Rnd']
+playlistDropped = playlist.drop(columns=dropCols)
+
+# Count how many times each track was played and add a col with this info
+groupedHistory = history.groupby(['artist', 'track']).size()
+newHistory = groupedHistory.reset_index(name='Counts')
+renamedHistory = newHistory.rename(columns={'artist': 'Artist', 'track': 'Title'})
+
+allData = pd.merge(renamedHistory, playlistDropped, on=['Title', 'Artist'], how='inner')
+
+# Drop any song played less than 4 times
+nonRepeat = renamedHistory[renamedHistory['Counts'] <= 3]
+repeatHist = renamedHistory[renamedHistory['Counts'] > 3]
+
+
+print(allData['Counts'].sum())
+repeatHist.to_csv('history.csv', index=False)
+nonRepeat.to_csv('nonHist.csv', index=False)
+playlistDropped.to_csv('playlist.csv', index=False)
+allData.to_csv('allData.csv', index=False)

@@ -1,0 +1,83 @@
+from sklearn.cluster import KMeans
+from sklearn.cluster import AgglomerativeClustering
+from sklearn.cluster import AffinityPropagation
+from sklearn.cluster import DBSCAN
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.decomposition import PCA
+import seaborn as sns
+from sklearn.linear_model import LinearRegression
+from sklearn.model_selection import train_test_split
+from sklearn.ensemble import RandomForestRegressor
+
+history = pd.read_csv('history.csv')
+playlist = pd.read_csv('playlist.csv')
+allData = pd.read_csv('allData.csv')
+
+
+# Get rid of name cols
+temp = allData.dropna()
+dropCols = ['Title', 'Artist', 'Length']
+X = temp.drop(columns=dropCols)
+#X = temp.dropna()
+
+
+print(X)
+pca = PCA(n_components=2)
+X_pca = pca.fit_transform(X)
+
+
+
+# =============================================================================
+# #model = AffinityPropagation(random_state=None)
+# #model = DBSCAN(eps=1.1, min_samples=4)
+# #model = KMeans(n_clusters=15)
+# model = AgglomerativeClustering(n_clusters=3)
+# y = model.fit_predict(X)
+# # Visualize the clusters (example plot)
+# plt.scatter(X['Counts'], X['Energy'], c=y, alpha=0.5)
+# plt.xlabel('PCA Component 1')
+# plt.ylabel('PCA Component 2')
+# plt.title('KMeans Clustering with PCA Projection')
+# plt.colorbar(label='Cluster')
+# plt.grid(True)
+# plt.show()
+# =============================================================================
+
+# =============================================================================
+# # Compute correlation matrix
+# corr = X.corr(numeric_only=True)
+# 
+# # Plot heatmap
+# plt.figure(figsize=(10, 8))
+# sns.heatmap(corr, annot=True, cmap='coolwarm', fmt=".2f")
+# plt.title('Feature Correlation')
+# #plt.show()
+# 
+# sns.pairplot(X, y_vars=['Counts'], x_vars=['BPM', 'Energy', 'Dance', 'Loud', 'Valence', 'Acoustic', 'Pop.'], kind='reg')
+# plt.suptitle('Feature Relationships with Counts', y=1.02)
+# plt.show()
+# =============================================================================
+
+# Select features and target
+features = ['BPM', 'Energy', 'Dance', 'Loud', 'Valence', 'Acoustic', 'Pop.']
+X_val = X[features]
+y_val = X['Counts']
+
+# Split and train
+X_train, X_test, y_train, y_test = train_test_split(X_val, y_val, test_size=0.2, random_state=42)
+model = LinearRegression()
+model.fit(X_train, y_train)
+
+# View coefficients
+for f, coef in zip(features, model.coef_):
+    print(f"{f}: {coef:.2f}")
+
+rf = RandomForestRegressor(n_estimators=100, random_state=42)
+rf.fit(X_train, y_train)
+
+# Plot feature importances
+importances = pd.Series(rf.feature_importances_, index=features).sort_values()
+importances.plot(kind='barh', title='Feature Importance for Counts')
+plt.xlabel('Importance')
+plt.show()
