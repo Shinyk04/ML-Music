@@ -5,28 +5,57 @@ from sklearn.cluster import DBSCAN
 import pandas as pd
 import matplotlib.pyplot as plt
 from sklearn.decomposition import PCA
-import seaborn as sns
+#import seaborn as sns
 from sklearn.linear_model import LinearRegression
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestRegressor
+from sklearn.pipeline import make_pipeline
+from sklearn.svm import SVC
 
 history = pd.read_csv('history.csv')
+nonHist = pd.read_csv('nonHist.csv')
 playlist = pd.read_csv('playlist.csv')
 allData = pd.read_csv('allData.csv')
 
 
+
 # Get rid of name cols
-temp = allData.dropna()
+temp1 = nonHist.dropna()
+temp2 = history.dropna()
+
+temp1['ID'] = 0
+temp2['ID'] = 1
+
+X = pd.concat([temp1, temp2])
+
+
+
 dropCols = ['Title', 'Artist', 'Length']
-X = temp.drop(columns=dropCols)
+X = X.drop(columns=dropCols)
 #X = temp.dropna()
 
 
 print(X)
 pca = PCA(n_components=2)
-X_pca = pca.fit_transform(X)
+#X_pca = pca.fit_transform(X).
 
 
+features = ['BPM', 'Energy', 'Dance', 'Loud', 'Valence', 'Acoustic', 'Pop.']
+X_val = X[features]
+y_val = X['ID']
+
+X_train, X_test, y_train, y_test = train_test_split(X_val, y_val, test_size=0.2, random_state=42)
+model = make_pipeline(
+    PCA(2),
+    SVC(kernel='linear', C=2.0)
+)
+print("Start fit")
+model.fit(X_train, y_train)
+print("End fit")
+print(model.score(X_test, y_test))
+
+y_predicted = model.predict(X_test)
+print(y_predicted)
 
 # =============================================================================
 # #model = AffinityPropagation(random_state=None)
@@ -59,25 +88,25 @@ X_pca = pca.fit_transform(X)
 # plt.show()
 # =============================================================================
 
-# Select features and target
-features = ['BPM', 'Energy', 'Dance', 'Loud', 'Valence', 'Acoustic', 'Pop.']
-X_val = X[features]
-y_val = X['Counts']
+# # Select features and target
+# features = ['BPM', 'Energy', 'Dance', 'Loud', 'Valence', 'Acoustic', 'Pop.']
+# X_val = X[features]
+# y_val = X['ID']
 
-# Split and train
-X_train, X_test, y_train, y_test = train_test_split(X_val, y_val, test_size=0.2, random_state=42)
-model = LinearRegression()
-model.fit(X_train, y_train)
+# # Split and train
+# X_train, X_test, y_train, y_test = train_test_split(X_val, y_val, test_size=0.2, random_state=42)
+# model = LinearRegression()
+# model.fit(X_train, y_train)
 
-# View coefficients
-for f, coef in zip(features, model.coef_):
-    print(f"{f}: {coef:.2f}")
+# # View coefficients
+# for f, coef in zip(features, model.coef_):
+#     print(f"{f}: {coef:.2f}")
 
-rf = RandomForestRegressor(n_estimators=100, random_state=42)
-rf.fit(X_train, y_train)
+# rf = RandomForestRegressor(n_estimators=100, random_state=42)
+# rf.fit(X_train, y_train)
 
-# Plot feature importances
-importances = pd.Series(rf.feature_importances_, index=features).sort_values()
-importances.plot(kind='barh', title='Feature Importance for Counts')
-plt.xlabel('Importance')
-plt.show()
+# # Plot feature importances
+# importances = pd.Series(rf.feature_importances_, index=features).sort_values()
+# importances.plot(kind='barh', title='Feature Importance for Counts')
+# plt.xlabel('Importance')
+# plt.show()
