@@ -15,6 +15,7 @@ playlistDropped = playlist.drop(columns=dropCols)
 
 # Count how many times each track was played and add a col with this info
 groupedHistory = history.groupby(['artist', 'track']).size()
+
 newHistory = groupedHistory.reset_index(name='Counts')
 renamedHistory = newHistory.rename(columns={'artist': 'Artist', 'track': 'Title'})
 
@@ -24,8 +25,13 @@ allData = pd.merge(renamedHistory, playlistDropped, on=['Title', 'Artist'], how=
 nonRepeat = renamedHistory[renamedHistory['Counts'] <= 3]
 repeatHist = renamedHistory[renamedHistory['Counts'] > 3]
 
+# Count how many songs from each artist was listened to multiple times
+artistCount = repeatHist.groupby("Artist")["Title"].nunique().reset_index(name='SongCount')
+likedArtist = artistCount[artistCount['SongCount'] >= 10]
 
-print(allData['Counts'].sum())
+
+
+likedArtist.to_csv('artist.csv', index=False)
 repeatHist.to_csv('history.csv', index=False)
 nonRepeat.to_csv('nonHist.csv', index=False)
 playlistDropped.to_csv('playlist.csv', index=False)
