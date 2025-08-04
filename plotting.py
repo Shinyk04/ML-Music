@@ -15,52 +15,46 @@ from sklearn.metrics import classification_report
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 
-history = pd.read_csv('history.csv')
-nonHist = pd.read_csv('nonHist.csv')
+history = pd.read_csv('liked.csv')
+nonHist = pd.read_csv('disliked.csv')
 playlist = pd.read_csv('playlist.csv')
-allData = pd.read_csv('allData.csv')
-likedArtists = pd.read_csv('artist.csv')
+allData = pd.read_csv('aiyoData.csv')
+likedArtists = pd.read_csv('favArtists.csv')
 
 test = pd.read_csv('test1.csv')
 
+# Drop unnecessary columns from the playlist of interest
 dropCols = ['Length', '#', 'Release', 'A.Sep', 'Rnd']
 testData = test.drop(columns=dropCols)
 
+# Assume any song by a favourite artist passes
 likedArtists['Artist'] = likedArtists['Artist'].str.lower() 
 likedArtists = likedArtists.drop('SongCount', axis=1)
-
 testData['Artist'] = testData['Artist'].str.lower()
-
-
 person = testData.merge(likedArtists, on='Artist', how='inner')
 person['prediction'] = 1
 
-dropCols = ['Title', 'Artist', 'Length', '#', 'Release', 'A.Sep', 'Rnd']
-inputData = test.drop(columns=dropCols)
+# Final clean up of input playlist
+dropCols = ['Title', 'Artist']
+inputData = testData.drop(columns=dropCols)
 
-
-
-# Get rid of name cols
+# Get rid of name columns in liked and disliked history
 temp1 = nonHist.dropna()
 temp2 = history.dropna()
 
+# Assign 'liked' and 'disliked' ID
 temp1['ID'] = 0
 temp2['ID'] = 1
 
-
-
+# Combine liked and disliked data
 X = pd.concat([temp1.head(50), temp2.head(50)])
 
-
-
+# Drop unnecessary columns in training data
 dropCols = ['Title', 'Artist', 'Length']
 X = X.drop(columns=dropCols)
 #X = temp.dropna()
 
-pca = PCA(n_components=2)
-#X_pca = pca.fit_transform(X).
-
-
+# Split data and train model
 features = ['BPM', 'Energy', 'Dance', 'Loud', 'Valence', 'Acoustic', 'Pop.']
 X_val = X[features]
 y_val = X['ID']
@@ -68,23 +62,23 @@ y_val = X['ID']
 X_train, X_test, y_train, y_test = train_test_split(X_val, y_val, test_size=0.2, random_state=42)
 model = make_pipeline(
     PCA(2),
-    #SVC(kernel='linear', C=1.0, class_weight='balanced')
+    #SVC(kernel='linear', C=2.0, class_weight='balanced')
     #RandomForestClassifier(class_weight='balanced', random_state=42)
     LogisticRegression(class_weight='balanced')
-    
-    
 )
+
 model.fit(X_train, y_train)
 print(model.score(X_test, y_test))
 
-# Add a column with the prediction and make a new datafram with only songs with a positive prediction
+# Add a column with the prediction and make a new datafram with only songs with 
+# a positive prediction (concat with favourite artists' songs)
 testData['prediction'] = model.predict(inputData)
 bestMatches = pd.concat([testData[testData['prediction'] == 1], person]).drop_duplicates()
 
 bestMatches.to_csv('bestMatches.csv', index=False)
-print(testData)
-print(person)
 
+#print(person)
+print(testData)
 # =============================================================================
 # #model = AffinityPropagation(random_state=None)
 # #model = DBSCAN(eps=1.1, min_samples=4)
