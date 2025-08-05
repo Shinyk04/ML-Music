@@ -7,8 +7,8 @@ Created on Sun Jul 20 16:48:50 2025
 import pandas as pd
 
 def clean(playlist, history):
-    playlist = pd.read_csv('playlist_data.csv')
-    history = pd.read_csv('listening_history.csv', parse_dates=['utc_time'])
+    playlist = pd.read_csv(playlist)
+    history = pd.read_csv(history, parse_dates=['utc_time'])
     
     # Get rid of irrelevant cols
     dropCols = ['Release', 'A.Sep', 'Rnd', '#']
