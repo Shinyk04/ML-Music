@@ -3,7 +3,8 @@
 **Running the Program:**
 
 In order to run the program you must have csv files of:
-1. Your listening history via Last.fm (there are many tools online to extract this data)
+1. Your listening history via Last.fm (there are many tools online to extract this data):
+    https://mainstream.ghan.nl/export.html#:~:text=Last.fm%20data%20export&text=Enter%20Last.fm%20username%2C%20select,a%20minute%20or%20two%20generally.
 2. A training playlist (ideally with most of your recently listened to songs weather you liked them or not)**
 3. A playlist which you want filtered**
 
