@@ -1,13 +1,14 @@
 # 353-Project
 
 **Running the Program:**
+
 In order to run the program you must have csv files of:
 1. Your listening history via Last.fm (there are many tools online to extract this data)
 2. A training playlist (ideally with most of your recently listened to songs weather you liked them or not)**
 3. A playlist which you want filtered**
 
     With all the files in the same directory as the main.py file run this file with command line arguments of your listening history, the training playlist, and the playlist of interest, eg.
-    python3 main.py listening_history.csv playlist_data.csv input_playlist.csv
+        python3 main.py listening_history.csv playlist_data.csv input_playlist.csv
 
 **To use a specific playlist to see what songs you will like**
 
@@ -18,30 +19,55 @@ In order to run the program you must have csv files of:
 5. Go to console and pase the following code and enter:
 
     function downloadFilteredCSV() {
+
     const rows = Array.from(document.querySelectorAll("table tr"));
+
     const headerIndex = rows.findIndex(row =>
+
         row.innerText.includes("Title") && row.innerText.includes("BPM")
+
     );
 
+
     if (headerIndex === -1) {
+
         alert("Couldn't find song data table.");
+
         return;
+
     }
+
 
     const songRows = rows.slice(headerIndex);
+
     const csvData = songRows.map(row =>
+
         Array.from(row.querySelectorAll("th, td")).map(cell =>
+
         `"${cell.innerText.replace(/"/g, '""')}"`
+
         ).join(",")
+
     ).join("\n");
 
+
     const blob = new Blob([csvData], { type: "text/csv" });
+
     const url = URL.createObjectURL(blob);
+
     const a = document.createElement("a");
+
     a.href = url;
+
     a.download = "playlist_songs_only.csv";
+
     document.body.appendChild(a);
+
     a.click();
+
     document.body.removeChild(a);
+
     }
+
     downloadFilteredCSV();
+    
