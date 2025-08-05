@@ -1,1347 +1,856 @@
 Artist,Title,Counts,BPM,Energy,Dance,Loud,Valence,Length,Acoustic,Pop.
-$uicideboy$,Genesis,20,200.0,76.0,55.0,-8.0,35.0,2:42,1.0,68.0
-21 Savage,a lot,8,146.0,64.0,84.0,-8.0,27.0,4:49,4.0,81.0
-24kGoldn,CITY OF ANGELS,1,120.0,54.0,69.0,-5.0,72.0,1:52,4.0,68.0
-24kGoldn,Mood (feat. iann dior),13,91.0,72.0,70.0,-4.0,76.0,2:21,22.0,9.0
-347aidan,MEMORIES!,46,155.0,38.0,84.0,-6.0,31.0,2:18,76.0,71.0
-4batz,act ii: date @ 8,26,136.0,45.0,74.0,-13.0,56.0,1:54,51.0,67.0
-5 Seconds of Summer,Old Me,12,128.0,62.0,72.0,-4.0,47.0,3:07,31.0,63.0
-5 Seconds of Summer,She Looks So Perfect,2,160.0,95.0,49.0,-4.0,44.0,3:22,0.0,73.0
-5 Seconds of Summer,Teeth,33,139.0,45.0,76.0,-3.0,43.0,3:25,5.0,69.0
-5 Seconds of Summer,Want You Back,1,98.0,87.0,62.0,-5.0,59.0,2:53,1.0,64.0
-50landing,re:set,20,147.0,52.0,57.0,-8.0,36.0,4:11,16.0,31.0
-6LACK,Pretty Little Fears (feat. J. Cole),4,192.0,46.0,61.0,-11.0,25.0,4:00,70.0,73.0
-6arelyhuman,Hands up!,27,153.0,88.0,53.0,-3.0,75.0,2:15,0.0,72.0
-88rising,Head In The Clouds,31,146.0,46.0,52.0,-9.0,24.0,2:58,28.0,0.0
-88rising,History,12,75.0,59.0,72.0,-8.0,42.0,3:27,61.0,59.0
-88rising,Hot Soup,1,95.0,34.0,24.0,-9.0,7.0,3:07,66.0,32.0
-88rising,Midsummer Madness,2,90.0,68.0,41.0,-8.0,17.0,4:41,36.0,2.0
-932sounds,My Love - Slowed + Reverb,3,102.0,58.0,83.0,-16.0,18.0,5:41,0.0,0.0
-A$AP Rocky,Fashion Killa,38,140.0,82.0,80.0,-5.0,81.0,3:56,29.0,83.0
-A$AP Rocky,Sundress,15,125.0,71.0,72.0,-6.0,74.0,2:38,18.0,86.0
-Aaron May,"I'm Good Luv, Enjoy.",28,130.0,59.0,89.0,-5.0,95.0,2:15,8.0,73.0
-Abhi The Nomad,Extra Life,23,104.0,38.0,87.0,-7.0,55.0,3:02,4.0,38.0
-Abhi The Nomad,Shine,49,96.0,40.0,86.0,-10.0,85.0,2:40,3.0,33.0
-Abigail Barlow,Future Ex,1,125.0,68.0,85.0,-5.0,60.0,2:36,14.0,39.0
-Addison Rae,Diet Pepsi,23,150.0,56.0,67.0,-7.0,84.0,2:50,50.0,84.0
-Adele,Someone Like You,6,135.0,32.0,55.0,-8.0,29.0,4:45,89.0,4.0
-Afroman,Crazy Rap (Colt 45 & 2 Zig Zags),11,99.0,37.0,93.0,-8.0,58.0,5:29,33.0,74.0
-Ai Higuchi,Akuma no Ko,5,90.0,69.0,56.0,-6.0,22.0,3:48,27.0,67.0
-Aidan Bissett,A Song For Her,12,108.0,14.0,47.0,-11.0,22.0,2:40,45.0,32.0
-Aidan Bissett,All That I'm Craving,82,170.0,90.0,49.0,-5.0,66.0,3:12,4.0,28.0
-Aidan Bissett,Dumped,66,176.0,77.0,56.0,-5.0,41.0,2:43,0.0,44.0
-Aidan Bissett,Tripping Over Air,63,117.0,79.0,63.0,-5.0,52.0,3:02,0.0,62.0
-Aimee Vant,Airbnb,32,154.0,64.0,63.0,-6.0,74.0,3:17,67.0,17.0
-Akon,Against The Grain,27,95.0,56.0,77.0,-5.0,38.0,4:04,43.0,60.0
-Akon,Beautiful,17,130.0,95.0,74.0,-4.0,61.0,5:13,12.0,4.0
-Akon,I Can't Wait,38,90.0,61.0,66.0,-9.0,34.0,3:47,14.0,55.0
-Akon,Lonely,1,90.0,53.0,63.0,-8.0,62.0,3:56,34.0,0.0
-Akon,Right Now (Na Na Na),9,138.0,87.0,83.0,-4.0,57.0,4:01,27.0,3.0
-Akon,Smack That,17,119.0,74.0,94.0,-5.0,93.0,3:32,32.0,87.0
-Alan Walker,All Falls Down (feat. Juliander),6,98.0,68.0,66.0,-4.0,66.0,3:19,30.0,65.0
-Alan Walker,Lily,4,151.0,63.0,42.0,-6.0,47.0,3:16,20.0,76.0
-Alan Walker,Man On The Moon,21,130.0,82.0,67.0,-6.0,50.0,2:59,6.0,65.0
-Alan Walker,Paradise,5,149.0,58.0,78.0,-6.0,68.0,3:03,16.0,56.0
-Alan Walker,Sing Me to Sleep,49,176.0,61.0,49.0,-6.0,17.0,3:09,1.0,63.0
-Alec Benjamin,Demons,45,143.0,49.0,71.0,-7.0,76.0,2:43,70.0,59.0
-Alec Benjamin,Devil Doesn’t Bargain,45,121.0,61.0,45.0,-5.0,48.0,2:44,58.0,73.0
-Alec Benjamin,Dopamine Addict,36,77.0,77.0,72.0,-5.0,48.0,2:25,60.0,54.0
-Alec Benjamin,Hammers,26,176.0,69.0,67.0,-5.0,73.0,3:00,56.0,46.0
-Alec Benjamin,If We Have Each Other,5,173.0,58.0,66.0,-6.0,86.0,3:02,70.0,78.0
-Alec Benjamin,Let Me Down Slowly,3,150.0,56.0,65.0,-6.0,48.0,2:49,74.0,84.0
-Alec Benjamin,Older,50,84.0,49.0,54.0,-8.0,52.0,2:44,59.0,0.0
-Alec Benjamin,Outrunning Karma,9,112.0,65.0,42.0,-5.0,47.0,3:09,66.0,66.0
-Alec Benjamin,Six Feet Apart,1,111.0,38.0,49.0,-7.0,50.0,2:54,81.0,52.0
-Alec Benjamin,The Way You Felt,232,132.0,52.0,87.0,-7.0,74.0,3:03,72.0,0.0
-Alec Benjamin,Water Fountain,3,134.0,50.0,72.0,-6.0,55.0,3:39,39.0,74.0
-Alesso,Midnight (feat. Liam Payne),10,144.0,65.0,59.0,-7.0,28.0,3:40,6.0,62.0
-Alex Warren,One More I Love You,13,93.0,38.0,63.0,-8.0,55.0,3:37,77.0,1.0
-Alexander 23,Hate Me If It Helps,17,162.0,44.0,54.0,-9.0,59.0,3:15,26.0,0.0
-Alexander 23,IDK You Yet,4,77.0,31.0,63.0,-12.0,19.0,3:05,88.0,1.0
-Alexander Stewart,i wish you cheated,13,77.0,49.0,35.0,-7.0,48.0,3:11,21.0,61.0
-Alice Deejay,Better Off Alone,3,137.0,88.0,67.0,-6.0,78.0,3:35,0.0,12.0
-Alicia Keys,It's On Again (feat. Kendrick Lamar) - From The Amazing Spider-Man 2 Soundtrack,18,110.0,69.0,65.0,-5.0,49.0,3:50,6.0,62.0
-Alina Baraz,Buzzin,15,150.0,46.0,56.0,-9.0,28.0,3:03,65.0,45.0
-Alina Baraz,Electric (feat. Khalid),30,111.0,40.0,60.0,-10.0,13.0,4:06,74.0,2.0
-Alina Baraz,Floating (feat. Khalid),28,85.0,45.0,66.0,-9.0,58.0,2:54,81.0,2.0
-Alina Baraz,Off the Grid (feat. Khalid),1,84.0,53.0,68.0,-8.0,52.0,3:20,31.0,0.0
-Allie X,Private Life,5,125.0,83.0,66.0,-6.0,88.0,4:23,0.0,37.0
-Aminé,Arc de Triomphe,29,130.0,79.0,89.0,-6.0,79.0,2:47,2.0,65.0
-Aminé,Can’t Decide,30,97.0,66.0,75.0,-7.0,19.0,2:40,6.0,48.0
-Aminé,Caroline,88,120.0,34.0,94.0,-10.0,71.0,3:30,17.0,72.0
-Aminé,Charmander,282,87.0,55.0,71.0,-7.0,60.0,2:12,54.0,57.0
-Aminé,Colors,117,80.0,67.0,69.0,-8.0,74.0,2:47,4.0,44.0
-Aminé,Compensating (feat. Young Thug),25,98.0,62.0,87.0,-5.0,50.0,3:18,29.0,54.0
-Aminé,Cool About It (feat. Lido),16,111.0,58.0,59.0,-5.0,18.0,2:44,37.0,58.0
-Aminé,NEO,126,117.0,34.0,98.0,-6.0,61.0,2:04,25.0,46.0
-Aminé,New Flower! (feat. Leon Thomas),22,120.0,69.0,88.0,-6.0,89.0,3:28,7.0,67.0
-Aminé,REDMERCEDES,25,102.0,63.0,82.0,-6.0,60.0,2:50,1.0,54.0
-Aminé,Sh!t2Luz,75,128.0,68.0,78.0,-5.0,85.0,1:57,25.0,38.0
-Aminé,Spice Girl,60,78.0,46.0,69.0,-8.0,87.0,2:54,39.0,62.0
-Aminé,Talk (feat. Saba),4,132.0,53.0,91.0,-7.0,90.0,2:13,39.0,39.0
-Aminé,Van Gogh,59,97.0,52.0,81.0,-7.0,72.0,2:20,61.0,39.0
-Aminé,Woodlawn,167,114.0,59.0,78.0,-5.0,82.0,2:23,16.0,52.0
-Aminé,YiPiYaY,104,147.0,59.0,86.0,-5.0,46.0,1:45,10.0,43.0
-Aminé,meant2b,129,150.0,35.0,68.0,-7.0,55.0,2:16,11.0,42.0
-Anderson .Paak,Fire In The Sky,8,79.0,86.0,67.0,-6.0,74.0,3:22,8.0,59.0
-Andrea Chahayed,Belong,27,125.0,57.0,80.0,-9.0,63.0,3:06,38.0,52.0
-Andrea Chahayed,Right Where You Like,24,113.0,61.0,80.0,-10.0,58.0,2:53,33.0,46.0
-Andreas Roehrig,Sun Goes Down,2,115.0,55.0,65.0,-8.0,50.0,2:36,2.0,16.0
-Andrew Garden,hesitation,67,82.0,83.0,54.0,-8.0,62.0,2:58,1.0,39.0
-Andrew Garfield,30/90,3,176.0,79.0,47.0,-6.0,36.0,4:23,1.0,62.0
-Andrew Garfield,Therapy,27,148.0,59.0,55.0,-5.0,62.0,2:44,21.0,59.0
-Andrew Underberg,You Didn’t Know,55,146.0,69.0,51.0,-6.0,62.0,3:09,38.0,0.0
-Andy Grammer,Fine By Me,4,90.0,79.0,58.0,-4.0,88.0,2:53,1.0,2.0
-Andy Grammer,Keep Your Head Up,5,90.0,78.0,67.0,-5.0,82.0,3:10,5.0,4.0
-Angèle,Balance ton quoi,2,116.0,44.0,70.0,-10.0,38.0,3:09,59.0,68.0
-Araya,Archon,40,131.0,65.0,69.0,-7.0,67.0,2:56,8.0,26.0
-Araya,Electro Devil,43,116.0,59.0,60.0,-7.0,39.0,4:02,27.0,16.0
-Araya,MAKIMA,86,140.0,61.0,49.0,-8.0,23.0,3:01,22.0,9.0
-Arcane,Ma Meilleure Ennemie (from the series Arcane League of Legends),32,88.0,60.0,68.0,-8.0,37.0,2:28,0.0,79.0
-Arcane,Remember Me (from the series Arcane League of Legends),23,131.0,59.0,48.0,-8.0,37.0,2:02,13.0,72.0
-Arcane,The Line (from the series Arcane League of Legends),4,143.0,47.0,56.0,-10.0,32.0,3:12,26.0,78.0
-Arctic Monkeys,Why'd You Only Call Me When You're High?,7,92.0,63.0,69.0,-6.0,80.0,2:41,5.0,87.0
-Arden Jones,Parallel Parking,71,168.0,64.0,59.0,-4.0,76.0,1:59,14.0,52.0
-Arden Jones,SMILE,87,168.0,56.0,65.0,-7.0,70.0,2:41,47.0,47.0
-Arden Jones,can't be my friend,83,114.0,83.0,74.0,-5.0,29.0,1:58,8.0,37.0
-Arden Jones,careless,70,138.0,55.0,67.0,-5.0,45.0,2:07,39.0,44.0
-Arden Jones,daisy,39,104.0,44.0,84.0,-6.0,46.0,1:23,87.0,48.0
-Arden Jones,not afraid at all,83,142.0,93.0,65.0,-4.0,63.0,2:37,1.0,36.0
-Arden Jones,toxic crush,66,105.0,75.0,83.0,-4.0,75.0,2:15,26.0,36.0
-Ari Afsar,First Burn,45,99.0,47.0,68.0,-7.0,35.0,3:03,34.0,65.0
-Ariana Grande,Break Free,2,130.0,70.0,69.0,-5.0,29.0,3:35,1.0,82.0
-Ariana Grande,NASA,3,75.0,46.0,75.0,-7.0,47.0,3:02,45.0,66.0
-Ariana Grande,One Last Time,27,125.0,59.0,63.0,-5.0,10.0,3:17,9.0,86.0
-Ariana Grande,bloodline,39,152.0,67.0,76.0,-5.0,64.0,3:37,8.0,80.0
-Ariana Grande,boyfriend (with Social House),7,190.0,80.0,40.0,-4.0,70.0,3:06,12.0,81.0
-Ariana Grande,supernatural (with Troye Sivan),70,153.0,73.0,58.0,-6.0,45.0,2:43,5.0,68.0
-Aries,BAD NEWS,35,142.0,68.0,66.0,-6.0,83.0,2:44,48.0,0.0
-Aries,ONE PUNCH,32,88.0,62.0,64.0,-5.0,43.0,2:25,13.0,54.0
-Aries,SNAKE EYES,42,162.0,72.0,58.0,-5.0,74.0,2:10,2.0,1.0
-Arizona Zervas,FML,38,100.0,57.0,82.0,-6.0,62.0,3:43,11.0,64.0
-Arizona Zervas,MY TIME,14,79.0,53.0,62.0,-8.0,21.0,2:30,45.0,42.0
-Arizona Zervas,NIGHTRIDER,34,146.0,76.0,66.0,-5.0,86.0,2:36,9.0,57.0
-Arizona Zervas,ROXANNE,1,117.0,60.0,62.0,-6.0,46.0,2:44,5.0,77.0
-Armani White,BILLIE EILISH.,52,100.0,50.0,90.0,-7.0,75.0,1:39,11.0,0.0
-Armin van Buuren,This Is What It Feels Like (feat. Trevor Guthrie),2,130.0,83.0,56.0,-5.0,18.0,3:23,12.0,0.0
-Artemas,Don't You Start,41,107.0,70.0,52.0,-7.0,16.0,3:04,48.0,2.0
-Artemas,High 4 U,47,115.0,46.0,71.0,-7.0,80.0,2:43,41.0,52.0
-Artemas,Me n My Girl,36,127.0,70.0,85.0,-4.0,47.0,2:10,25.0,48.0
-Artemas,Mi Amor,54,75.0,60.0,65.0,-7.0,43.0,2:00,15.0,45.0
-Artemas,Tattoos,100,136.0,42.0,63.0,-9.0,14.0,2:46,23.0,60.0
-Artemas,breath away,85,146.0,71.0,69.0,-7.0,23.0,2:47,71.0,61.0
-Artemas,how could u love somebody like me?,7,146.0,86.0,49.0,-4.0,31.0,2:06,8.0,75.0
-Artemas,i like the way you kiss me,97,152.0,95.0,60.0,-4.0,75.0,2:23,0.0,85.0
-Artemas,if u think i'm pretty,51,144.0,62.0,54.0,-6.0,46.0,2:08,54.0,80.0
-Artemas,my babydoll,242,103.0,56.0,53.0,-7.0,30.0,2:32,1.0,55.0
-Artemas,too slow,50,86.0,83.0,58.0,-5.0,52.0,1:55,3.0,53.0
-Artemas,you've been a bad girl,62,137.0,87.0,58.0,-2.0,37.0,2:24,0.0,61.0
-Asal,Headache,25,90.0,44.0,62.0,-10.0,15.0,3:04,49.0,69.0
-Ashe,Moral of the Story,24,120.0,41.0,57.0,-9.0,27.0,3:21,59.0,74.0
-Ashe,Moral of the Story,24,120.0,40.0,57.0,-9.0,27.0,3:21,59.0,77.0
-Asher Postman,Found You,1,176.0,75.0,46.0,-7.0,77.0,3:09,10.0,31.0
-Ashnikko,Paint The Town Blue (from the series Arcane League of Legends),26,83.0,91.0,61.0,-4.0,28.0,1:56,1.0,67.0
-Ashnikko,Worms,3,140.0,72.0,83.0,-3.0,83.0,2:29,26.0,53.0
-Atwood,Careless,74,77.0,76.0,68.0,-5.0,96.0,2:56,14.0,0.0
-Auli'i Cravalho,How Far I'll Go,1,84.0,31.0,57.0,-11.0,11.0,2:43,65.0,75.0
-Austin George,Hands On You,12,160.0,56.0,62.0,-6.0,63.0,2:36,35.0,1.0
-Avicii,The Nights,12,126.0,84.0,53.0,-5.0,65.0,2:57,2.0,88.0
-Avicii,Wake Me Up,2,124.0,78.0,53.0,-6.0,64.0,4:07,0.0,14.0
-Avicii,Without You,5,134.0,86.0,66.0,-5.0,29.0,3:02,0.0,50.0
-Avril Lavigne,What the Hell,7,150.0,93.0,58.0,-4.0,88.0,3:41,0.0,80.0
-Ayesha Erotica,Yummy - Righteous Remix,36,82.0,58.0,59.0,-10.0,30.0,2:44,0.0,77.0
-B.o.B,Magic (feat. Rivers Cuomo),7,82.0,93.0,55.0,-4.0,79.0,3:16,1.0,69.0
-B.o.B,So Good,17,86.0,90.0,66.0,-5.0,59.0,3:33,4.0,68.0
-BENEE,If I Get To Meet You,30,157.0,68.0,68.0,-7.0,80.0,3:02,49.0,51.0
-BIRDEE 王煒,"See You, See Me",22,147.0,72.0,60.0,-7.0,73.0,3:20,17.0,26.0
-BROCKHAMPTON,1997 DIANA,10,137.0,72.0,81.0,-8.0,91.0,2:16,3.0,46.0
-Baby Keem,16,15,94.0,78.0,70.0,-5.0,57.0,2:36,9.0,79.0
-Baby Keem,HONEST,79,79.0,54.0,68.0,-9.0,37.0,2:53,40.0,79.0
-Baby Keem,ORANGE SODA,56,85.0,56.0,83.0,-8.0,11.0,2:10,18.0,78.0
-Baby Keem,family ties (with Kendrick Lamar),59,134.0,61.0,71.0,-5.0,14.0,4:12,1.0,82.0
-Backstreet Boys,As Long as You Love Me,5,98.0,80.0,80.0,-5.0,83.0,3:41,28.0,82.0
-Backstreet Boys,I Want It That Way,5,99.0,69.0,69.0,-6.0,48.0,3:33,26.0,87.0
-Bad Bunny,DtMF,12,136.0,13.0,63.0,-27.0,3.0,2:20,18.0,96.0
-Bad Bunny,MIA (feat. Drake),15,97.0,54.0,82.0,-6.0,16.0,3:30,1.0,70.0
-Bad Bunny,Otro Atardecer,38,108.0,60.0,78.0,-7.0,55.0,4:04,59.0,83.0
-Balu Brigada,Designer,26,103.0,86.0,71.0,-6.0,86.0,3:11,12.0,0.0
-Bastille,Pompeii,48,127.0,72.0,68.0,-6.0,57.0,3:34,8.0,78.0
-Bazzi,3:15,1,142.0,65.0,65.0,-5.0,54.0,2:47,39.0,65.0
-Bazzi,Beautiful,1,100.0,68.0,67.0,-6.0,18.0,2:58,21.0,67.0
-Bazzi,Dreams,1,160.0,67.0,66.0,-5.0,61.0,2:27,58.0,56.0
-Bazzi,I.F.L.Y.,1,105.0,52.0,81.0,-5.0,55.0,2:46,38.0,72.0
-Bazzi,Mine,2,143.0,79.0,71.0,-4.0,72.0,2:11,2.0,76.0
-Beach Weather,"Sex, Drugs, Etc.",18,144.0,84.0,57.0,-5.0,47.0,3:17,1.0,78.0
-Becky G,Shower,5,120.0,53.0,70.0,-8.0,12.0,3:26,3.0,81.0
-Ben Beal,Concussion,1,78.0,76.0,72.0,-3.0,76.0,1:02,36.0,0.0
-Ben Platt,If I Could Tell Her,8,96.0,31.0,58.0,-8.0,46.0,4:09,65.0,61.0
-Ben Platt,Waving Through A Window,10,146.0,71.0,55.0,-6.0,52.0,3:56,32.0,65.0
-Ben Platt,Waving Through A Window,10,145.0,69.0,55.0,-6.0,54.0,3:57,34.0,64.0
-Ben Rosett,Shadow Galaxy,12,101.0,69.0,69.0,-7.0,77.0,2:38,31.0,0.0
-Benson Boone,Beautiful Things,3,105.0,47.0,47.0,-6.0,22.0,3:00,15.0,93.0
-Benson Boone,Better Alone,47,126.0,47.0,50.0,-6.0,18.0,3:30,49.0,64.0
-Benson Boone,Ghost Town,38,174.0,34.0,39.0,-10.0,12.0,3:14,39.0,70.0
-Benson Boone,NIGHTS LIKE THESE,79,96.0,59.0,67.0,-6.0,46.0,2:53,37.0,83.0
-Benson Boone,ROOM FOR 2,30,160.0,50.0,59.0,-6.0,28.0,2:32,11.0,70.0
-Benson Boone,Slow It Down,38,181.0,58.0,43.0,-5.0,54.0,2:42,17.0,89.0
-Betcha,Trippin,32,110.0,80.0,62.0,-6.0,49.0,3:07,0.0,47.0
-Beyoncé,Halo,8,80.0,72.0,51.0,-6.0,47.0,4:22,27.0,77.0
-Big Sean,Beware,37,97.0,55.0,70.0,-6.0,6.0,3:55,22.0,72.0
-Billie Eilish,&burn (with Vince Staples),5,83.0,38.0,78.0,-9.0,35.0,2:59,21.0,59.0
-Billie Eilish,8,12,62.0,24.0,74.0,-13.0,46.0,2:53,70.0,69.0
-Billie Eilish,BIRDS OF A FEATHER,146,105.0,51.0,75.0,-10.0,44.0,3:30,20.0,99.0
-Billie Eilish,BITTERSUITE,93,125.0,25.0,52.0,-14.0,15.0,4:58,82.0,80.0
-Billie Eilish,BLUE,83,142.0,34.0,35.0,-11.0,4.0,5:43,29.0,84.0
-Billie Eilish,Billie Bossa Nova,213,110.0,39.0,90.0,-11.0,55.0,3:17,22.0,80.0
-Billie Eilish,Bored,10,120.0,32.0,61.0,-13.0,11.0,3:01,90.0,82.0
-Billie Eilish,CHIHIRO,212,110.0,43.0,70.0,-13.0,52.0,5:03,14.0,90.0
-Billie Eilish,GOLDWING,13,160.0,30.0,65.0,-14.0,17.0,2:32,76.0,71.0
-Billie Eilish,Getting Older,249,160.0,13.0,60.0,-17.0,37.0,4:04,97.0,76.0
-Billie Eilish,Halley's Comet,130,72.0,16.0,40.0,-17.0,4.0,3:55,96.0,79.0
-Billie Eilish,Happier Than Ever,93,81.0,23.0,33.0,-9.0,30.0,4:59,77.0,87.0
-Billie Eilish,I Didn't Change My Number,68,142.0,48.0,85.0,-6.0,68.0,2:38,61.0,76.0
-Billie Eilish,LUNCH,154,125.0,40.0,89.0,-8.0,95.0,3:00,5.0,87.0
-Billie Eilish,Lost Cause,19,75.0,33.0,53.0,-8.0,52.0,3:32,70.0,74.0
-Billie Eilish,L’AMOUR DE MA VIE,138,145.0,39.0,47.0,-9.0,31.0,5:34,20.0,84.0
-Billie Eilish,Male Fantasy,12,111.0,29.0,69.0,-10.0,31.0,3:15,86.0,75.0
-Billie Eilish,NDA,79,85.0,37.0,77.0,-10.0,55.0,3:16,34.0,79.0
-Billie Eilish,SKINNY,100,70.0,25.0,25.0,-14.0,4.0,3:40,69.0,82.0
-Billie Eilish,THE DINER,98,125.0,39.0,86.0,-10.0,66.0,3:06,24.0,80.0
-Billie Eilish,THE GREATEST,78,128.0,19.0,41.0,-11.0,16.0,4:54,64.0,85.0
-Billie Eilish,TV,11,140.0,24.0,41.0,-15.0,12.0,4:41,83.0,87.0
-Billie Eilish,The 30th,175,83.0,14.0,39.0,-14.0,21.0,3:36,93.0,78.0
-Billie Eilish,Therefore I Am,48,94.0,34.0,89.0,-8.0,72.0,2:54,22.0,72.0
-Billie Eilish,WHEN I WAS OLDER - Music Inspired By The Film ROMA,27,150.0,33.0,70.0,-13.0,6.0,4:31,85.0,65.0
-Billie Eilish,WILDFLOWER,104,148.0,25.0,47.0,-12.0,13.0,4:21,61.0,96.0
-Billie Eilish,all the good girls go to hell,118,185.0,44.0,73.0,-9.0,57.0,2:49,28.0,76.0
-Billie Eilish,bellyache,24,100.0,57.0,70.0,-9.0,41.0,2:59,46.0,79.0
-Billie Eilish,bitches broken hearts,85,120.0,42.0,78.0,-10.0,19.0,2:56,92.0,76.0
-Billie Eilish,come out and play,36,145.0,32.0,64.0,-15.0,18.0,3:30,69.0,71.0
-Billie Eilish,everything i wanted,32,120.0,23.0,70.0,-14.0,24.0,4:05,90.0,86.0
-Billie Eilish,hotline (edit),14,57.0,25.0,52.0,-16.0,30.0,1:01,82.0,77.0
-Billie Eilish,i love you,27,137.0,13.0,42.0,-18.0,12.0,4:52,95.0,85.0
-Billie Eilish,idontwannabeyouanymore,17,170.0,41.0,48.0,-8.0,25.0,3:24,74.0,81.0
-Billie Eilish,ilomilo,127,120.0,42.0,86.0,-15.0,57.0,2:36,72.0,77.0
-Billie Eilish,listen before i go,12,80.0,6.0,32.0,-23.0,8.0,4:03,94.0,79.0
-Billie Eilish,lovely (with Khalid),14,115.0,30.0,35.0,-10.0,12.0,3:20,93.0,90.0
-Billie Eilish,my boy,30,90.0,39.0,69.0,-9.0,32.0,2:51,47.0,75.0
-Billie Eilish,my strange addiction,27,100.0,31.0,94.0,-11.0,56.0,3:00,35.0,78.0
-Billie Eilish,party favor,8,130.0,19.0,83.0,-12.0,21.0,3:25,88.0,70.0
-Billie Eilish,party favor,8,,,,,,,,
-Billie Eilish,watch,47,165.0,60.0,44.0,-9.0,35.0,2:58,33.0,83.0
-Billie Eilish,when the party's over,22,83.0,11.0,37.0,-14.0,20.0,3:16,98.0,88.0
-Billie Eilish,wish you were gay,37,118.0,35.0,85.0,-10.0,28.0,3:42,39.0,77.0
-Billie Eilish,xanny,11,112.0,13.0,52.0,-18.0,5.0,4:04,75.0,73.0
-Billy Marchiafava,Indie Pop Type Beat,1,75.0,75.0,84.0,-8.0,72.0,2:37,32.0,0.0
-Black Eyed Peas,Boom Boom Pow,1,130.0,86.0,87.0,-6.0,40.0,4:11,13.0,3.0
-Black Eyed Peas,I Gotta Feeling,5,128.0,77.0,74.0,-6.0,61.0,4:49,9.0,10.0
-Black Eyed Peas,Imma Be,2,92.0,52.0,60.0,-7.0,41.0,4:18,18.0,5.0
-Black Eyed Peas,Just Can’t Get Enough,3,94.0,63.0,66.0,-9.0,26.0,3:39,19.0,85.0
-Black Eyed Peas,Meet Me Halfway,23,130.0,63.0,80.0,-7.0,40.0,4:44,0.0,2.0
-Black Eyed Peas,Meet Me Halfway,23,130.0,63.0,80.0,-7.0,40.0,4:44,0.0,80.0
-Black Gryph0n,Insane,56,105.0,71.0,72.0,-6.0,80.0,2:40,19.0,77.0
-Blackway,What's Up Danger (with Black Caviar),15,95.0,76.0,70.0,-6.0,12.0,3:42,0.0,73.0
-Blake Roman,Poison - Hazbin Hotel Original Soundtrack,48,75.0,78.0,66.0,-5.0,46.0,2:08,2.0,70.0
-Blxst,Chosen (feat. Ty Dolla $ign),22,93.0,77.0,57.0,-5.0,61.0,2:42,34.0,73.0
-Boney M.,Daddy Cool,16,124.0,68.0,76.0,-11.0,94.0,3:29,25.0,2.0
-BoyWithUke,Blurry Nights,1,85.0,30.0,83.0,-13.0,50.0,3:23,86.0,59.0
-BoyWithUke,Bok Choy,1,92.0,12.0,83.0,-18.0,57.0,1:44,96.0,50.0
-BoyWithUke,Contigo (with Powfu),41,90.0,76.0,73.0,-6.0,91.0,2:31,71.0,57.0
-BoyWithUke,I Won’t Let You Go,2,76.0,18.0,88.0,-14.0,44.0,2:20,92.0,56.0
-BoyWithUke,IDGAF (with blackbear),46,98.0,75.0,78.0,-6.0,88.0,2:21,43.0,60.0
-BoyWithUke,Loafers,29,100.0,65.0,65.0,-9.0,56.0,3:35,54.0,0.0
-BoyWithUke,Long Drives,53,130.0,68.0,85.0,-8.0,98.0,2:40,68.0,56.0
-BoyWithUke,LoveSick,25,112.0,54.0,86.0,-9.0,84.0,2:26,79.0,0.0
-BoyWithUke,Prairies (with mxmtoon),63,104.0,70.0,72.0,-6.0,57.0,3:12,19.0,64.0
-BoyWithUke,Psycho,3,128.0,35.0,81.0,-11.0,71.0,1:41,94.0,57.0
-BoyWithUke,Route 9,1,115.0,54.0,72.0,-11.0,59.0,3:04,95.0,54.0
-BoyWithUke,Shy,1,152.0,41.0,83.0,-11.0,53.0,2:47,51.0,57.0
-BoyWithUke,Sick of U (with Oliver Tree),7,93.0,80.0,69.0,-3.0,62.0,2:49,32.0,41.0
-BoyWithUke,Sleep Deprived,1,118.0,28.0,94.0,-14.0,52.0,1:25,93.0,52.0
-BoyWithUke,Toxic,44,180.0,61.0,59.0,-7.0,69.0,2:48,84.0,1.0
-BoyWithUke,Toxic,44,180.0,61.0,59.0,-7.0,69.0,2:48,84.0,66.0
-BoyWithUke,Two Moons,3,110.0,50.0,84.0,-9.0,86.0,3:45,52.0,69.0
-Boyish,Kill Your Pain (with King Princess),3,146.0,64.0,49.0,-6.0,34.0,2:46,1.0,42.0
-Braden Ross,pluck,101,95.0,70.0,62.0,-7.0,74.0,2:09,7.0,41.0
-Breathe Carolina,Blackout,19,123.0,82.0,66.0,-5.0,80.0,3:30,1.0,57.0
-Bren Joy,Henny in the Hamptons,1,88.0,63.0,63.0,-7.0,48.0,3:17,63.0,47.0
-Bren Joy,Sweet (feat. Landon Sears),41,78.0,73.0,62.0,-7.0,55.0,3:46,17.0,51.0
-Brent Faiyaz,Upset (feat. Tommy Richman & FELIX!),22,135.0,50.0,86.0,-9.0,89.0,2:58,49.0,75.0
-Britney Spears,...Baby One More Time,10,93.0,70.0,76.0,-6.0,91.0,3:31,20.0,85.0
-Britney Spears,I Wanna Go,26,130.0,55.0,70.0,-7.0,79.0,3:30,0.0,76.0
-Bruno Major,Nothing,1,140.0,27.0,56.0,-16.0,27.0,2:43,93.0,1.0
-Bruno Mars,Grenade,26,110.0,56.0,70.0,-7.0,25.0,3:42,15.0,79.0
-Bruno Mars,Just the Way You Are,4,109.0,84.0,64.0,-5.0,42.0,3:41,1.0,87.0
-Bruno Mars,Marry You,3,145.0,82.0,62.0,-5.0,45.0,3:50,33.0,79.0
-Bruno Mars,Runaway Baby,2,164.0,76.0,66.0,-3.0,82.0,2:28,26.0,74.0
-Bruno Mars,Talking to the Moon,16,146.0,59.0,50.0,-5.0,8.0,3:38,51.0,84.0
-Bruno Mars,The Other Side (feat. CeeLo Green and B.o.B),3,140.0,81.0,56.0,-4.0,52.0,3:48,10.0,57.0
-Bruno Mars,Treasure,16,116.0,69.0,87.0,-5.0,94.0,2:59,4.0,81.0
-Bruno Mars,When I Was Your Man,12,73.0,28.0,61.0,-9.0,39.0,3:34,93.0,89.0
-Bryce Vine,Drew Barrymore,1,152.0,57.0,76.0,-7.0,26.0,3:11,46.0,61.0
-Bryce Vine,Miss You a Little (feat. lovelytheband),11,141.0,89.0,64.0,-5.0,59.0,2:48,35.0,62.0
-Bryce Vine,San Junipero,1,98.0,70.0,69.0,-5.0,56.0,3:28,20.0,24.0
-Bryce Vine,Sour Patch Kids,1,77.0,78.0,52.0,-5.0,57.0,4:13,1.0,59.0
-Buddha Trixie,Pitbull Goes To The Club,7,156.0,86.0,61.0,-7.0,86.0,1:55,5.0,48.0
-Bungalow Collect,Tell Me Where To Go,18,113.0,69.0,80.0,-6.0,60.0,2:33,20.0,40.0
-BØRNS,Electric Love,34,120.0,80.0,61.0,-8.0,52.0,3:38,1.0,83.0
-CRWNS,Favorite Side (feat. Brando),3,126.0,81.0,77.0,-4.0,41.0,3:54,7.0,1.0
-Cal Scruby,It's Nothing,17,150.0,70.0,79.0,-7.0,53.0,2:47,60.0,41.0
-Calvin Harris,Blame (feat. John Newman),2,128.0,86.0,41.0,-4.0,35.0,3:33,3.0,85.0
-Calvin Harris,Outside (feat. Ellie Goulding),14,128.0,82.0,65.0,-4.0,42.0,3:47,21.0,89.0
-Calvin Harris,Summer,5,128.0,86.0,60.0,-4.0,74.0,3:43,2.0,89.0
-Calvin Harris,Under Control (feat. Hurts),3,126.0,92.0,54.0,-3.0,51.0,3:04,13.0,78.0
-Capital Cities,Kangaroo Court,1,100.0,58.0,76.0,-5.0,98.0,3:43,1.0,4.0
-Cardi B,Please Me,2,134.0,57.0,75.0,-7.0,65.0,3:21,6.0,81.0
-Carlie Hanson,Snot (feat. Deb Never),19,160.0,76.0,61.0,-6.0,63.0,2:40,0.0,19.0
-Carolina Gaitán - La Gaita,We Don't Talk About Bruno,12,206.0,45.0,58.0,-9.0,83.0,3:36,36.0,75.0
-Carrie Underwood,Before He Cheats,29,148.0,75.0,52.0,-3.0,29.0,3:20,27.0,80.0
-Cascada,Evacuate the Dancefloor,4,127.0,89.0,75.0,-2.0,87.0,2:56,13.0,47.0
-Cascada,Everytime We Touch,8,142.0,98.0,63.0,-5.0,45.0,3:16,0.0,56.0
-Caspr,Coke Nose,5,155.0,65.0,67.0,-6.0,42.0,2:44,1.0,0.0
-Cass_io,She's So 3005,1,86.0,51.0,83.0,-11.0,68.0,2:45,76.0,45.0
-Catie Turner,God Must Hate Me,8,77.0,30.0,46.0,-10.0,7.0,2:30,97.0,58.0
-Cautious Clay,Cheesin',9,120.0,62.0,82.0,-6.0,97.0,2:18,20.0,54.0
-CeeLo Green,Fuck You,4,127.0,83.0,69.0,-6.0,74.0,3:43,13.0,70.0
-Chappell Roan,"Good Luck, Babe!",35,117.0,58.0,70.0,-6.0,79.0,3:38,5.0,94.0
-Chappell Roan,Pink Pony Club,22,107.0,65.0,61.0,-6.0,51.0,4:18,40.0,90.0
-Charlie Puth,We Don't Talk Anymore (feat. Selena Gomez),3,100.0,56.0,73.0,-8.0,35.0,3:38,62.0,66.0
-Charlie Puth,We Don't Talk Anymore (feat. Selena Gomez),3,100.0,56.0,73.0,-8.0,35.0,3:38,62.0,83.0
-Chase Atlantic,Friends,25,107.0,61.0,42.0,-6.0,9.0,3:50,1.0,5.0
-Chase Atlantic,Into It,8,130.0,57.0,52.0,-7.0,29.0,3:17,5.0,84.0
-Chase Atlantic,Slow Down,22,130.0,79.0,48.0,-4.0,26.0,3:32,2.0,5.0
-Chase Atlantic,Swim,47,120.0,54.0,67.0,-6.0,8.0,3:49,27.0,89.0
-Chiddy Bang,Mind Your Manners (feat. Travie McCoy & Icona Pop),2,93.0,88.0,75.0,-3.0,70.0,4:00,1.0,29.0
-Chiddy Bang,Opposite of Adults,3,96.0,90.0,67.0,-5.0,60.0,3:12,1.0,59.0
-Childish Gambino,3005,32,83.0,45.0,66.0,-7.0,66.0,3:54,11.0,14.0
-Childish Gambino,Heartbeat,83,120.0,55.0,80.0,-7.0,29.0,4:30,0.0,15.0
-Childish Gambino,Lithonia,17,140.0,38.0,42.0,-8.0,17.0,2:59,9.0,63.0
-Childish Gambino,Me and Your Mama,8,118.0,43.0,55.0,-13.0,24.0,6:19,1.0,2.0
-Childish Gambino,Redbone,5,160.0,34.0,74.0,-11.0,58.0,5:27,17.0,9.0
-Childish Gambino,Steps Beach,6,100.0,40.0,65.0,-10.0,36.0,3:49,62.0,58.0
-Childish Gambino,Summertime Magic,25,100.0,58.0,76.0,-7.0,13.0,3:34,1.0,65.0
-Chloe Adams,Dirty Thoughts,67,167.0,46.0,66.0,-7.0,39.0,2:10,17.0,0.0
-Chris Brown,Forever,18,120.0,82.0,67.0,-4.0,44.0,4:39,4.0,84.0
-Chris Grey,LET THE WORLD BURN,20,93.0,56.0,38.0,-7.0,25.0,2:43,13.0,78.0
-Christian Borle,Stayed Gone,14,202.0,84.0,38.0,-6.0,44.0,3:00,7.0,68.0
-Christian French,avalanche,4,160.0,86.0,64.0,-4.0,89.0,3:20,3.0,51.0
-Christian French,bright side of the moon,1,148.0,79.0,65.0,-6.0,63.0,3:11,2.0,45.0
-Christian French,good things take time,6,93.0,50.0,81.0,-8.0,74.0,2:37,7.0,43.0
-Christian French,head first,5,127.0,39.0,91.0,-6.0,61.0,2:35,28.0,55.0
-Christian French,i think too much,8,92.0,70.0,68.0,-8.0,66.0,3:23,0.0,50.0
-Christian French,love ride,1,82.0,58.0,55.0,-8.0,48.0,3:54,21.0,1.0
-Christopher Fitzgerald,Never Ever Getting Rid of Me,4,174.0,54.0,62.0,-6.0,94.0,2:16,39.0,68.0
-City Girl,Ji-Eun's Sunset,6,118.0,52.0,93.0,-8.0,17.0,2:49,9.0,50.0
-City Girl,Wii Date,58,155.0,47.0,77.0,-10.0,59.0,2:58,24.0,42.0
-Claire Rosinkranz,123,63,92.0,72.0,78.0,-4.0,65.0,2:18,19.0,36.0
-Claire Rosinkranz,Backyard Boy,1,138.0,64.0,82.0,-7.0,45.0,2:09,34.0,0.0
-Claire Rosinkranz,Frankenstein,59,120.0,75.0,83.0,-6.0,88.0,3:22,13.0,61.0
-Claire Rosinkranz,Hotel,59,134.0,66.0,86.0,-6.0,95.0,2:15,48.0,57.0
-Claire Rosinkranz,Never Goes Away,60,119.0,43.0,81.0,-7.0,60.0,2:26,63.0,36.0
-Claire Rosinkranz,don't miss me,120,105.0,73.0,80.0,-5.0,82.0,2:04,79.0,59.0
-Clairo,Sofia,60,113.0,62.0,74.0,-10.0,64.0,3:08,60.0,82.0
-Clean Bandit,Rather Be (feat. Jess Glynne),65,121.0,59.0,80.0,-7.0,55.0,3:48,16.0,61.0
-Clean Bandit,Solo (feat. Demi Lovato),1,105.0,62.0,74.0,-5.0,56.0,3:43,4.0,75.0
-Clinton Kane,14,33,69.0,63.0,40.0,-6.0,71.0,2:22,71.0,38.0
-Clinton Kane,Fix It to Break It,7,51.0,46.0,49.0,-9.0,35.0,3:19,85.0,56.0
-Clinton Kane,GO TO HELL,50,180.0,75.0,49.0,-3.0,27.0,3:04,24.0,51.0
-Clinton Kane,I GUESS I'M IN LOVE,10,77.0,34.0,42.0,-7.0,22.0,3:24,88.0,69.0
-Clinton Kane,So I Don't Let Me Down,6,152.0,31.0,65.0,-9.0,69.0,3:37,88.0,42.0
-Clinton Kane,i don't want to watch the world end with someone else,5,154.0,36.0,54.0,-9.0,49.0,3:05,77.0,62.0
-Cobra Starship,Hot Mess,1,120.0,87.0,64.0,-4.0,73.0,2:52,0.0,51.0
-Cobra Starship,You Make Me Feel... (feat. Sabi),11,132.0,86.0,67.0,-3.0,75.0,3:36,2.0,76.0
-Cody Fry,Flying,88,138.0,20.0,51.0,-11.0,15.0,3:58,97.0,0.0
-Cody Fry,I Hear a Symphony,47,172.0,24.0,21.0,-8.0,39.0,3:05,93.0,0.0
-Cody Fry,More Than the Day Before,1,122.0,23.0,32.0,-12.0,25.0,2:32,86.0,0.0
-Cody Fry,Photograph,12,112.0,23.0,36.0,-10.0,31.0,3:29,95.0,0.0
-Cody Fry,Underground,56,130.0,21.0,58.0,-12.0,31.0,2:51,72.0,0.0
-Cody Lovaas,OH NO!,66,83.0,40.0,72.0,-5.0,64.0,2:51,21.0,49.0
-Coldplay,A Sky Full of Stars,5,125.0,68.0,55.0,-6.0,16.0,4:28,1.0,90.0
-Coldplay,Princess of China,8,85.0,69.0,42.0,-6.0,24.0,3:59,0.0,72.0
-Colony House,You Know It,1,158.0,96.0,40.0,-3.0,57.0,3:02,4.0,61.0
-Conan Gray,Best Friend,54,142.0,66.0,66.0,-8.0,48.0,2:29,60.0,58.0
-Conan Gray,Checkmate,15,151.0,72.0,51.0,-4.0,70.0,2:28,7.0,60.0
-Conan Gray,Disaster,76,171.0,81.0,61.0,-5.0,61.0,2:33,1.0,63.0
-Conan Gray,Family Line,38,154.0,40.0,33.0,-8.0,28.0,3:36,62.0,77.0
-Conan Gray,Greek God,16,139.0,82.0,57.0,-6.0,14.0,3:57,16.0,59.0
-Conan Gray,Lookalike,6,122.0,30.0,43.0,-10.0,17.0,3:41,77.0,65.0
-Conan Gray,Maniac,23,108.0,64.0,63.0,-5.0,49.0,3:06,0.0,78.0
-Conan Gray,Memories,64,113.0,68.0,34.0,-6.0,56.0,4:09,1.0,63.0
-Conan Gray,People Watching,39,126.0,59.0,53.0,-7.0,54.0,2:39,39.0,64.0
-Conan Gray,Telepath,31,75.0,82.0,61.0,-5.0,74.0,3:15,0.0,61.0
-Conan Gray,Wish You Were Sober,55,91.0,73.0,70.0,-5.0,70.0,2:49,2.0,73.0
-Connor Price,Not A Beanie,36,150.0,55.0,90.0,-6.0,86.0,2:17,11.0,63.0
-Connor Price,SPLAT,34,108.0,45.0,91.0,-7.0,52.0,2:06,6.0,67.0
-Connor Price,Violet,22,120.0,72.0,92.0,-7.0,48.0,2:03,2.0,61.0
-Cosmo's Midnight,History,116,105.0,45.0,76.0,-10.0,45.0,3:28,3.0,40.0
-Cowboy Malfoy,How I'd Kill,28,89.0,37.0,51.0,-10.0,44.0,2:24,73.0,74.0
-Coyote Theory,This Side of Paradise,8,182.0,66.0,28.0,-6.0,27.0,4:02,39.0,0.0
-Curio Watts,Small Fry,11,71.0,46.0,73.0,-10.0,62.0,1:56,56.0,54.0
-Cybertrash,play pretend,17,77.0,78.0,46.0,-6.0,50.0,1:58,9.0,0.0
-DPR IAN,Don't Go Insane,13,115.0,48.0,72.0,-6.0,60.0,3:25,19.0,63.0
-Damiano David,Tangerine (feat. d4vd),17,166.0,65.0,22.0,-3.0,33.0,3:22,56.0,60.0
-Damiano David,Tango,22,184.0,92.0,36.0,-3.0,57.0,3:11,0.0,67.0
-Damiano David,Voices,19,122.0,96.0,54.0,-4.0,68.0,3:32,5.0,73.0
-Damiano David,Zombie Lady,20,140.0,91.0,55.0,-4.0,60.0,3:09,0.0,79.0
-Dan Stevens,Evermore,1,79.0,40.0,28.0,-9.0,22.0,3:15,67.0,65.0
-Daniel Caesar,CYANIDE,18,158.0,65.0,59.0,-7.0,49.0,3:15,70.0,34.0
-Daniel Seavey,Can We Pretend That We’re Good?,76,174.0,52.0,54.0,-6.0,47.0,2:43,3.0,55.0
-Daniyel,IT'S OK,1,118.0,55.0,76.0,-6.0,59.0,1:57,71.0,24.0
-Daphne Rubin-Vega,Out For Love,4,125.0,88.0,76.0,-5.0,97.0,1:30,2.0,65.0
-Daphne Rubin-Vega,Respectless,2,101.0,83.0,56.0,-4.0,70.0,1:36,9.0,66.0
-David Guetta,Memories (feat. Kid Cudi),8,130.0,90.0,55.0,-4.0,47.0,3:31,0.0,66.0
-David Guetta,Play Hard (feat. Ne-Yo & Akon),2,130.0,92.0,69.0,-2.0,80.0,3:21,17.0,61.0
-David Guetta,Sexy Bitch (feat. Akon),6,130.0,63.0,81.0,-5.0,80.0,3:16,8.0,58.0
-David Guetta,Where Them Girls At (feat. Nicki Minaj & Flo Rida),1,130.0,87.0,66.0,-3.0,56.0,3:30,3.0,74.0
-David Kushner,Mr. Forgettable,83,145.0,41.0,56.0,-9.0,28.0,3:07,54.0,23.0
-Dayglow,Hot Rod,36,140.0,77.0,71.0,-7.0,83.0,3:24,3.0,2.0
-Dayglow,Listerine,92,135.0,58.0,69.0,-12.0,90.0,3:36,17.0,60.0
-Dean Lewis,How Do I Say Goodbye,16,82.0,64.0,40.0,-6.0,39.0,2:44,21.0,79.0
-DeathbyRomy,Problems,1,145.0,55.0,76.0,-5.0,38.0,3:09,23.0,51.0
-Deb Never,Momentary Sweetheart,67,160.0,50.0,44.0,-4.0,50.0,3:02,6.0,38.0
-Declan McKenna,Brazil,16,121.0,62.0,69.0,-5.0,67.0,4:12,9.0,86.0
-Demi Lovato,Neon Lights,6,126.0,82.0,63.0,-4.0,73.0,3:53,8.0,65.0
-Demi Lovato,Sorry Not Sorry,4,144.0,64.0,71.0,-7.0,88.0,3:24,2.0,75.0
-Detro Mighty,HAHAHA,83,162.0,67.0,51.0,-7.0,55.0,2:13,1.0,7.0
-Detro Mighty,WRECKED N BLOODY,56,164.0,87.0,51.0,-3.0,39.0,2:50,0.0,35.0
-Diane Guerrero,What Else Can I Do?,23,120.0,71.0,72.0,-6.0,54.0,2:59,26.0,69.0
-Diddy - Dirty Money,Coming Home,5,168.0,84.0,39.0,-2.0,23.0,3:59,16.0,69.0
-Djo,End of Beginning,46,160.0,45.0,69.0,-8.0,91.0,2:39,4.0,92.0
-Doechii,What It Is (Solo Version),2,172.0,76.0,74.0,-6.0,76.0,3:10,6.0,77.0
-Doja Cat,Agora Hills,102,123.0,67.0,75.0,-6.0,39.0,4:25,23.0,79.0
-Doja Cat,Freak,5,117.0,72.0,69.0,-6.0,37.0,4:44,10.0,78.0
-Doja Cat,Kiss Me More (feat. SZA),17,111.0,70.0,76.0,-4.0,74.0,3:29,24.0,20.0
-Doja Cat,Say So,43,111.0,67.0,79.0,-5.0,78.0,3:58,26.0,79.0
-Doja Cat,Vegas,40,160.0,60.0,79.0,-8.0,77.0,3:03,8.0,59.0
-Doja Cat,Vegas (From the Original Motion Picture Soundtrack ELVIS),9,160.0,60.0,80.0,-8.0,74.0,3:03,8.0,75.0
-Doja Cat,Wine Pon You (feat. Konshens),13,95.0,44.0,80.0,-8.0,14.0,3:39,30.0,78.0
-Dominic Donner,dancing with a silhouette (I still cry for you),11,85.0,86.0,40.0,-5.0,37.0,2:58,21.0,63.0
-Dominic Fike,3 Nights,94,152.0,52.0,82.0,-7.0,88.0,2:58,22.0,75.0
-Dominic Fike,4x4,11,152.0,26.0,63.0,-10.0,45.0,2:48,93.0,54.0
-Dominic Fike,7 Hours,14,80.0,41.0,67.0,-10.0,60.0,2:48,63.0,56.0
-Dominic Fike,Ant Pile,83,125.0,73.0,80.0,-4.0,92.0,2:06,7.0,60.0
-Dominic Fike,Babydoll,152,168.0,60.0,76.0,-5.0,85.0,1:38,11.0,83.0
-Dominic Fike,Bodies,30,98.0,75.0,81.0,-5.0,68.0,2:05,2.0,63.0
-Dominic Fike,Chicken Tenders,1,120.0,74.0,75.0,-5.0,72.0,2:50,27.0,43.0
-Dominic Fike,Dark,7,85.0,34.0,46.0,-14.0,8.0,2:56,87.0,54.0
-Dominic Fike,Double Negative (Skeleton Milkshake),105,154.0,86.0,69.0,-3.0,64.0,2:06,0.0,60.0
-Dominic Fike,Falling Asleep,60,161.0,60.0,64.0,-6.0,73.0,1:49,52.0,57.0
-Dominic Fike,Frisky,74,97.0,48.0,86.0,-6.0,81.0,1:56,21.0,68.0
-Dominic Fike,How Much Is Weed?,77,154.0,81.0,69.0,-4.0,54.0,2:05,20.0,70.0
-Dominic Fike,King of Everything,33,167.0,47.0,64.0,-8.0,57.0,3:14,78.0,60.0
-Dominic Fike,Mama's Boy,56,79.0,35.0,81.0,-8.0,60.0,2:36,15.0,75.0
-Dominic Fike,Mona Lisa,22,111.0,65.0,76.0,-8.0,45.0,3:06,23.0,70.0
-Dominic Fike,Pasture Child,15,84.0,67.0,58.0,-6.0,45.0,2:53,7.0,60.0
-Dominic Fike,Phone Numbers,48,85.0,54.0,88.0,-6.0,78.0,2:27,24.0,74.0
-Dominic Fike,She Wants My Money,83,129.0,48.0,70.0,-7.0,42.0,2:14,77.0,65.0
-Dominic Fike,Sick,27,99.0,59.0,59.0,-8.0,48.0,2:21,30.0,59.0
-Dominic Fike,Sunburn,10,94.0,67.0,65.0,-8.0,65.0,2:59,34.0,59.0
-Dominic Fike,Superstar Sh*t,159,70.0,39.0,76.0,-7.0,20.0,2:07,95.0,67.0
-Dominic Fike,Think Fast (feat. Weezer),41,168.0,45.0,54.0,-8.0,21.0,3:43,37.0,66.0
-Dominic Fike,Vampire,55,98.0,74.0,79.0,-5.0,70.0,3:06,33.0,64.0
-Dominic Fike,What Kinda Woman,7,89.0,46.0,63.0,-8.0,77.0,2:14,88.0,51.0
-Dominic Fike,Why,111,117.0,86.0,68.0,-3.0,34.0,2:20,34.0,71.0
-Dominic Fike,Wurli,47,92.0,84.0,48.0,-4.0,8.0,2:31,39.0,62.0
-Don Diablo,Thousand Faces,1,97.0,82.0,58.0,-3.0,53.0,2:59,54.0,46.0
-Don Omar,Danza Kuduro,1,89.0,92.0,40.0,-5.0,87.0,3:19,8.0,87.0
-Don Toliver,After Party,1,163.0,69.0,63.0,-8.0,45.0,2:48,1.0,77.0
-Don Toliver,Bus Stop (feat. Brent Faiyaz),29,152.0,68.0,60.0,-6.0,38.0,3:57,38.0,53.0
-Don Toliver,Lose My Mind (feat. Doja Cat) [From F1® The Movie],35,110.0,67.0,55.0,-6.0,24.0,3:29,6.0,87.0
-Don Toliver,NEW DROP,44,120.0,63.0,76.0,-7.0,32.0,3:37,19.0,84.0
-Don Toliver,You (feat. Travis Scott),39,118.0,53.0,78.0,-6.0,39.0,3:34,41.0,77.0
-Dove Cameron,Boyfriend,90,180.0,61.0,35.0,-7.0,23.0,2:33,23.0,75.0
-Drake,First Person Shooter (feat. J. Cole),49,164.0,66.0,48.0,-7.0,25.0,4:07,3.0,76.0
-Drake,Jimmy Cooks (feat. 21 Savage),4,166.0,67.0,53.0,-5.0,37.0,3:38,0.0,84.0
-Drake,NOKIA,38,106.0,73.0,54.0,-4.0,51.0,4:01,25.0,92.0
-Drake,Rich Baby Daddy (feat. Sexyy Red & SZA),17,146.0,73.0,64.0,-4.0,14.0,5:19,5.0,81.0
-Dream,Change My Clothes,2,170.0,60.0,60.0,-7.0,59.0,3:06,56.0,57.0
-Drew Gehling,It Only Takes a Taste,4,111.0,26.0,75.0,-12.0,37.0,3:09,55.0,53.0
-Duncan Laurence,Arcade,2,72.0,33.0,46.0,-13.0,27.0,3:04,82.0,78.0
-Dutch Melrose,FORGET YOU,39,132.0,70.0,53.0,-6.0,58.0,2:34,0.0,64.0
-Dutch Melrose,RUNRUNRUN,33,133.0,62.0,54.0,-11.0,53.0,2:21,2.0,79.0
-Dutch Melrose,RUSH,66,95.0,74.0,46.0,-4.0,22.0,2:52,0.0,65.0
-Dylan Espeseth,Falling Faster,2,128.0,44.0,60.0,-6.0,87.0,1:32,71.0,0.0
-EKKSTACY,bella,4,88.0,87.0,50.0,-5.0,47.0,3:19,0.0,24.0
-Ed Sheeran,Happier,4,90.0,39.0,52.0,-7.0,24.0,3:28,54.0,79.0
-Edward Maya,Stereo Love - Main Mix,24,127.0,69.0,64.0,-6.0,26.0,4:09,2.0,49.0
-Electric Guest,Dollar,32,95.0,58.0,80.0,-8.0,60.0,3:29,47.0,51.0
-Em Beihold,Numb Little Bug,35,85.0,53.0,74.0,-7.0,64.0,2:49,33.0,72.0
-Emanuel Dorris,Kill Me,18,90.0,35.0,71.0,-10.0,47.0,3:15,59.0,18.0
-Emei,Crazy Stupid Love,108,131.0,65.0,82.0,-5.0,77.0,2:36,2.0,59.0
-Emei,Scatterbrain,25,120.0,37.0,94.0,-13.0,62.0,2:10,15.0,50.0
-Emily Rohm,The Ballad of Jane Doe,30,120.0,28.0,33.0,-13.0,16.0,5:00,64.0,61.0
-Emotional Oranges,West Coast Love,35,92.0,65.0,70.0,-6.0,59.0,3:35,1.0,70.0
-Eric Reprid,Coffee,1,93.0,53.0,90.0,-8.0,82.0,3:40,4.0,0.0
-Eric Reprid,Don't Worry,1,141.0,62.0,75.0,-7.0,55.0,2:16,60.0,0.0
-Eric William Morris,The Pitiful Children,1,104.0,71.0,45.0,-5.0,51.0,3:50,45.0,44.0
-Estelle,American Boy,31,118.0,73.0,73.0,-3.0,51.0,4:45,17.0,7.0
-Ethan Bortnick,cut my fingers off,58,148.0,75.0,57.0,-10.0,30.0,2:20,9.0,0.0
-Ethan Bortnick,engravings,21,139.0,66.0,65.0,-8.0,38.0,2:53,22.0,1.0
-Evan Rachel Wood,All Is Found,1,85.0,20.0,23.0,-12.0,19.0,2:05,93.0,69.0
-Eve,Kaikai Kitan,20,93.0,91.0,58.0,-4.0,61.0,3:41,1.0,75.0
-Evening Elephants,Rent Free,6,160.0,84.0,53.0,-9.0,72.0,2:15,29.0,43.0
-Evenson,IF I EVER FEEL BETTER,31,126.0,70.0,78.0,-8.0,89.0,2:33,8.0,34.0
-FINNEAS,I Don't Miss You at All,4,148.0,32.0,84.0,-8.0,53.0,2:09,61.0,0.0
-FINNEAS,Let's Fall in Love for the Night,2,128.0,41.0,74.0,-8.0,37.0,3:10,80.0,2.0
-FINNEAS,Let's Fall in Love for the Night,2,128.0,41.0,74.0,-8.0,37.0,3:10,80.0,0.0
-Fall Out Boy,Immortals,25,108.0,86.0,70.0,-6.0,72.0,3:15,0.0,67.0
-Fall Out Boy,Immortals,25,108.0,87.0,62.0,-4.0,48.0,3:09,0.0,78.0
-Fall Out Boy,Thnks fr th Mmrs,11,155.0,89.0,46.0,-5.0,59.0,3:24,1.0,82.0
-Far East Movement,Rocketeer,19,96.0,85.0,66.0,-6.0,36.0,3:31,18.0,72.0
-Fitz Leland,Final Round,1,68.0,46.0,61.0,-8.0,50.0,2:35,32.0,21.0
-Flo Rida,Club Can't Handle Me (feat. David Guetta),33,128.0,87.0,62.0,-4.0,47.0,3:55,3.0,84.0
-Flo Rida,I Cry,1,126.0,82.0,69.0,-5.0,76.0,3:44,1.0,74.0
-Flo Rida,My House,5,94.0,70.0,69.0,-5.0,74.0,3:12,2.0,80.0
-Flo Rida,Whistle,5,104.0,94.0,75.0,-6.0,74.0,3:45,2.0,82.0
-Fly By Midnight,Love Me Like a Friend,37,125.0,76.0,71.0,-6.0,96.0,3:22,7.0,54.0
-Forrest Nolan,Summer Vibe,36,136.0,63.0,89.0,-8.0,92.0,3:20,44.0,53.0
-Forrest Nolan,stupid i miss u,64,168.0,76.0,59.0,-6.0,93.0,2:21,11.0,46.0
-Forrest.,Lately,23,160.0,63.0,72.0,-4.0,86.0,3:27,21.0,49.0
-Forrest.,Rainbows,17,130.0,80.0,82.0,-5.0,70.0,3:13,30.0,33.0
-Forrest.,Why Not Me,4,146.0,72.0,91.0,-7.0,70.0,3:15,48.0,52.0
-Foudeqush,Con La Brisa,24,114.0,43.0,61.0,-10.0,24.0,2:47,47.0,65.0
-Frank Ocean,Lost,16,123.0,60.0,91.0,-5.0,50.0,3:54,3.0,86.0
-FrankJavCee,SimpsonWave1995,3,170.0,38.0,66.0,-10.0,65.0,2:23,6.0,67.0
-Freddy Brown,Tonight (I'm Loving You),1,126.0,82.0,71.0,-8.0,51.0,3:51,6.0,0.0
-Future,Like That,40,162.0,68.0,81.0,-5.0,31.0,4:28,1.0,86.0
-G-Eazy,Hate The Way (feat. blackbear),13,82.0,87.0,57.0,-4.0,36.0,3:34,7.0,54.0
-Gang of Youths,Achilles Come Down,11,180.0,52.0,22.0,-9.0,15.0,7:02,44.0,69.0
-George Ezra,Shotgun,1,116.0,74.0,67.0,-5.0,75.0,3:21,29.0,81.0
-George Michael,Careless Whisper,4,153.0,63.0,57.0,-9.0,80.0,5:00,13.0,16.0
-George Salazar,Michael in the Bathroom,12,119.0,37.0,57.0,-8.0,43.0,4:58,82.0,54.0
-George Salazar,Two-Player Game,1,114.0,63.0,52.0,-6.0,72.0,3:45,77.0,41.0
-Glass Animals,Heat Waves,42,81.0,53.0,76.0,-7.0,53.0,3:59,44.0,10.0
-Glass Animals,I Don't Wanna Talk (I Just Wanna Dance),11,132.0,62.0,70.0,-6.0,81.0,3:15,2.0,49.0
-Glass Animals,Life Itself,11,112.0,67.0,70.0,-6.0,56.0,4:41,1.0,65.0
-Glenn Morrison,Goodbye,7,124.0,89.0,73.0,-2.0,70.0,3:35,25.0,45.0
-Gorillaz,Feel Good Inc.,16,139.0,71.0,82.0,-7.0,77.0,3:43,1.0,90.0
-Grady,CAN YOU HEAR THE MOON,154,146.0,50.0,34.0,-6.0,50.0,3:03,2.0,51.0
-Grady,Deep Breath in the Sun,19,112.0,66.0,75.0,-5.0,86.0,2:35,26.0,35.0
-Grey,DEEP END,34,152.0,53.0,66.0,-8.0,29.0,2:39,33.0,32.0
-Grey,Grey Area,2,92.0,48.0,66.0,-4.0,17.0,2:48,33.0,34.0
-Gun Boi Kaz,we aren't the same,27,110.0,40.0,80.0,-10.0,69.0,2:35,41.0,25.0
-Gym Class Heroes,Ass Back Home (feat. Neon Hitch),6,130.0,84.0,72.0,-4.0,65.0,3:42,13.0,68.0
-Gym Class Heroes,Cupid's Chokehold / Breakfast in America,4,79.0,74.0,72.0,-7.0,62.0,4:04,24.0,80.0
-Gym Class Heroes,Stereo Hearts (feat. Adam Levine),9,90.0,80.0,65.0,-3.0,80.0,3:31,3.0,85.0
-HUNTR/X,Golden,31,123.0,69.0,65.0,-4.0,10.0,3:15,10.0,97.0
-Haiden Henderson,hell of a good time,37,130.0,78.0,77.0,-5.0,84.0,2:41,1.0,65.0
-Haiden Henderson,sweat,11,114.0,53.0,85.0,-5.0,88.0,2:24,1.0,66.0
-Hailee Steinfeld,"Let Me Go (with Alesso, Florida Georgia Line & watt)",34,103.0,71.0,66.0,-4.0,74.0,2:55,3.0,75.0
-Hans Williams,Checklist,25,68.0,45.0,79.0,-7.0,34.0,3:12,35.0,45.0
-Hans.,Honeysea II,49,120.0,74.0,73.0,-9.0,34.0,2:23,11.0,35.0
-Harry James,"It's Been a Long, Long Time",2,75.0,22.0,28.0,-10.0,36.0,3:26,95.0,61.0
-Harry Styles,Little Freak,49,142.0,54.0,56.0,-8.0,40.0,3:22,72.0,75.0
-Harry Styles,Satellite,30,139.0,46.0,58.0,-6.0,30.0,3:39,14.0,76.0
-Hauskey,Heartache & LSD,9,100.0,51.0,74.0,-8.0,73.0,1:53,57.0,24.0
-Healy,Reckless,1,81.0,36.0,85.0,-9.0,42.0,3:57,53.0,56.0
-Hedley,Better Days,1,93.0,73.0,36.0,-4.0,65.0,3:44,37.0,46.0
-Hedley,Crazy For You,25,117.0,72.0,70.0,-5.0,70.0,3:38,8.0,48.0
-Hedley,Heaven In Our Headlights,2,120.0,90.0,52.0,-5.0,47.0,3:09,1.0,42.0
-Hedley,Kiss You Inside Out,6,120.0,82.0,56.0,-4.0,48.0,3:37,24.0,49.0
-Her's,What Once Was,9,146.0,88.0,53.0,-4.0,44.0,4:15,17.0,78.0
-Hojean,Pick Up Your Phone,24,95.0,55.0,86.0,-5.0,87.0,2:49,5.0,0.0
-Hotel Ugly,Shut up My Moms Calling,53,138.0,41.0,49.0,-11.0,38.0,2:45,33.0,88.0
-Hozier,Take Me to Church,5,129.0,66.0,57.0,-5.0,44.0,4:02,63.0,84.0
-Hozier,Too Sweet,33,117.0,62.0,74.0,-6.0,93.0,4:11,3.0,13.0
-Hugh Jackman,From Now On,2,108.0,52.0,52.0,-10.0,8.0,5:50,0.0,75.0
-Hugh Jackman,The Greatest Show,3,158.0,82.0,42.0,-7.0,40.0,5:02,0.0,68.0
-Hugh Jackman,The Other Side,3,154.0,80.0,64.0,-8.0,31.0,3:34,0.0,76.0
-ISOKNOCK,BLIND,70,128.0,76.0,49.0,-3.0,21.0,3:36,3.0,44.0
-Ice Spice,How High?,22,97.0,73.0,76.0,-7.0,41.0,2:10,28.0,52.0
-Idina Menzel,Into the Unknown,14,146.0,41.0,32.0,-9.0,27.0,3:15,85.0,76.0
-Idina Menzel,Show Yourself,25,123.0,43.0,32.0,-7.0,17.0,4:21,73.0,72.0
-Imagine Dragons,Bones,67,114.0,74.0,77.0,-4.0,57.0,2:45,2.0,79.0
-Imagine Dragons,Natural,2,100.0,61.0,70.0,-6.0,22.0,3:09,22.0,84.0
-Imagine Dragons,Warriors,5,78.0,85.0,37.0,-6.0,31.0,2:51,10.0,75.0
-Imagine Dragons,Whatever It Takes,6,135.0,66.0,67.0,-5.0,56.0,3:21,4.0,86.0
-Imogen Heap,Headlock,15,120.0,37.0,81.0,-11.0,81.0,3:35,80.0,22.0
-Imogen Heap,Hide and Seek,5,121.0,17.0,45.0,-11.0,9.0,4:29,91.0,6.0
-In Paradise,Moments We Live For,2,120.0,82.0,58.0,-5.0,21.0,3:08,1.0,2.0
-Isaac Dunbar,"love, or the lack thereof",163,115.0,68.0,69.0,-7.0,37.0,3:08,15.0,47.0
-Isaac Dunbar,onion boy,69,93.0,44.0,76.0,-6.0,69.0,2:30,15.0,49.0
-Isaiah Mendiola,Last Dance,15,95.0,92.0,73.0,-2.0,64.0,2:46,31.0,38.0
-Isak Roen,vampire heart,21,140.0,74.0,32.0,-6.0,21.0,2:24,0.0,65.0
-Iyaz,Replay,1,91.0,75.0,71.0,-6.0,20.0,3:02,17.0,72.0
-J. Cole,Huntin’ Wabbitz,17,114.0,49.0,81.0,-8.0,43.0,2:42,18.0,73.0
-J. Cole,"Pricey (feat. Ari Lennox, Young Dro & Gucci Mane)",13,79.0,72.0,66.0,-7.0,31.0,4:55,16.0,60.0
-J. Cole,She Knows (feat. Amber Coffman & Cults),14,118.0,74.0,77.0,-10.0,18.0,4:57,2.0,77.0
-J. Cole,Work Out,44,93.0,43.0,83.0,-7.0,22.0,3:55,5.0,83.0
-JID,Surround Sound (feat. 21 Savage & Baby Tate),17,76.0,57.0,57.0,-7.0,53.0,3:50,16.0,80.0
-JP Saxe,If the World Was Ending (feat. Julia Michaels),5,76.0,47.0,46.0,-10.0,60.0,3:29,87.0,77.0
-JP Saxe,Soft Landing,18,158.0,58.0,49.0,-6.0,60.0,2:28,35.0,34.0
-JVKE,golden hour,53,94.0,59.0,51.0,-5.0,14.0,3:29,65.0,2.0
-JVKE,this is what falling in love feels like,9,129.0,44.0,42.0,-6.0,33.0,2:00,62.0,4.0
-Jace June,Come Home,7,81.0,38.0,38.0,-8.0,27.0,2:48,17.0,75.0
-Jack Harlow,Already Best Friends (feat. Chris Brown),72,103.0,57.0,87.0,-7.0,87.0,3:17,9.0,67.0
-Jack Harlow,I WANNA SEE SOME ASS (feat. jetsonmade),43,108.0,69.0,90.0,-8.0,87.0,2:05,18.0,66.0
-Jack Harlow,Luv Is Dro (feat. Static Major & Bryson Tiller),28,76.0,51.0,73.0,-9.0,57.0,2:57,3.0,62.0
-Jack Omstead,DON'T WANT YOUR LOVE,68,150.0,44.0,88.0,-11.0,59.0,1:56,58.0,27.0
-Jacob Tillberg,Ghosts,5,125.0,81.0,72.0,-5.0,24.0,3:35,29.0,58.0
-Jade LeMac,Constellations,12,71.0,66.0,44.0,-7.0,17.0,3:20,23.0,0.0
-Jaden,I'm Ready,7,130.0,70.0,75.0,-9.0,41.0,3:10,16.0,58.0
-Jakubi,Couch Potato,1,90.0,71.0,74.0,-4.0,58.0,3:15,25.0,51.0
-James Arthur,Car's Outside,21,150.0,56.0,34.0,-7.0,26.0,4:08,4.0,87.0
-James Arthur,Train Wreck,2,77.0,49.0,31.0,-6.0,23.0,3:29,70.0,83.0
-Jason Derulo,Acapulco,10,122.0,79.0,77.0,-4.0,51.0,2:20,5.0,73.0
-Jason Derulo,In My Head,3,110.0,73.0,76.0,-4.0,85.0,3:19,3.0,59.0
-Jason Derulo,Ridin' Solo,3,90.0,83.0,56.0,-4.0,59.0,3:36,13.0,58.0
-Jason Derulo,Take You Dancing,1,113.0,71.0,79.0,-4.0,75.0,3:10,3.0,74.0
-Jason Derulo,The Other Side,4,128.0,84.0,56.0,-4.0,52.0,3:47,5.0,68.0
-Jason Derulo,Whatcha Say,6,144.0,71.0,62.0,-6.0,71.0,3:41,4.0,63.0
-Jay Kim,complicated,3,140.0,59.0,77.0,-5.0,79.0,2:11,20.0,0.0
-Jay Rock,"King's Dead (with Kendrick Lamar, Future & James Blake)",32,137.0,71.0,65.0,-5.0,38.0,3:50,0.0,72.0
-Jay Sean,Do You Remember,8,126.0,67.0,86.0,-5.0,80.0,3:30,2.0,1.0
-Jay Sean,Down,16,66.0,70.0,66.0,-4.0,68.0,3:32,1.0,7.0
-Jeremy Jordan,Hell’s Greatest Dad,8,120.0,83.0,68.0,-5.0,92.0,2:14,14.0,67.0
-Jeremy Jordan,More Than Anything,1,131.0,45.0,49.0,-8.0,24.0,3:13,67.0,64.0
-Jeremy Zucker,Cry with you,15,160.0,31.0,51.0,-10.0,36.0,3:37,32.0,0.0
-Jeremy Zucker,I'm So Happy (with BENEE),126,133.0,43.0,84.0,-7.0,71.0,2:53,64.0,51.0
-Jeremy Zucker,Icarus,11,112.0,39.0,68.0,-10.0,34.0,4:10,40.0,35.0
-Jeremy Zucker,all the kids are depressed,6,104.0,44.0,77.0,-8.0,71.0,2:50,84.0,68.0
-Jeremy Zucker,"always, i'll care",6,105.0,28.0,78.0,-11.0,74.0,2:26,92.0,31.0
-Jeremy Zucker,comethru,5,94.0,18.0,80.0,-12.0,61.0,3:02,61.0,75.0
-Jeremy Zucker,i need you (in my life),9,130.0,53.0,70.0,-8.0,64.0,3:09,12.0,38.0
-Jeremy Zucker,julia,26,130.0,31.0,54.0,-10.0,17.0,4:21,74.0,47.0
-Jeremy Zucker,not ur friend,2,69.0,27.0,80.0,-11.0,67.0,2:55,31.0,0.0
-Jeremy Zucker,selfish,14,81.0,41.0,54.0,-9.0,67.0,3:19,52.0,41.0
-Jeremy Zucker,you were good to me,3,102.0,8.0,56.0,-15.0,21.0,3:39,91.0,72.0
-Jessica Darrow,Surface Pressure,5,180.0,58.0,65.0,-8.0,37.0,3:22,2.0,71.0
-Jhariah,Flight of the Crows,1,98.0,64.0,41.0,-8.0,27.0,2:41,0.0,0.0
-Jhené Aiko,Sativa,14,126.0,61.0,74.0,-7.0,72.0,4:37,32.0,80.0
-Jodie Steele,Candy Store,1,141.0,59.0,56.0,-6.0,61.0,2:57,23.0,50.0
-Joel Sunny,Middle Of The Night (Violin),2,186.0,65.0,13.0,-5.0,23.0,3:03,56.0,0.0
-John K,Guitars and Drugs,27,153.0,72.0,70.0,-6.0,54.0,3:12,24.0,39.0
-John K,cheap sunglasses,51,99.0,50.0,80.0,-6.0,67.0,3:19,24.0,50.0
-John Legend,All of Me,1,120.0,26.0,42.0,-7.0,33.0,4:30,92.0,88.0
-John Powell,Test Drive - From How To Train Your Dragon Music From The Motion Picture,16,111.0,58.0,26.0,-9.0,24.0,2:36,2.0,72.0
-John-Robert,Good Company,22,100.0,46.0,80.0,-9.0,62.0,3:14,19.0,25.0
-Joji,777,17,180.0,60.0,57.0,-10.0,18.0,3:02,27.0,1.0
-Joji,COME THRU,8,77.0,60.0,66.0,-8.0,8.0,2:33,16.0,1.0
-Joji,Gimme Love,28,126.0,63.0,49.0,-7.0,7.0,3:35,69.0,72.0
-Joji,NO FUN,9,97.0,48.0,81.0,-7.0,72.0,2:48,80.0,1.0
-Joji,SLOW DANCING IN THE DARK,35,89.0,48.0,52.0,-7.0,28.0,3:29,54.0,9.0
-Joji,YEAH RIGHT,3,169.0,59.0,67.0,-10.0,20.0,2:54,62.0,5.0
-Jon Bellion,All Time Low,7,90.0,57.0,62.0,-4.0,51.0,3:38,6.0,67.0
-Jon Bellion,Overwhelming,21,92.0,62.0,75.0,-5.0,67.0,2:53,25.0,58.0
-Jorge Rivera-Herrans,Love in Paradise,27,170.0,59.0,41.0,-7.0,34.0,4:11,54.0,75.0
-Jorge Rivera-Herrans,My Goodbye,49,82.0,81.0,59.0,-3.0,62.0,3:18,57.0,73.0
-Jorge Rivera-Herrans,Open Arms,33,66.0,65.0,51.0,-6.0,38.0,3:19,70.0,74.0
-Joshua Bassett,Secret,21,145.0,82.0,61.0,-6.0,59.0,3:12,3.0,51.0
-Joshua Bassett,Set Me Free,17,130.0,39.0,45.0,-8.0,12.0,4:03,26.0,52.0
-Julia Michaels,Issues,1,114.0,42.0,73.0,-7.0,46.0,2:56,40.0,77.0
-Juliet Ivy,we're all eating each other,15,105.0,64.0,78.0,-6.0,60.0,2:31,1.0,2.0
-Justin Bieber,Confident,56,134.0,56.0,74.0,-5.0,88.0,4:08,11.0,69.0
-Justin Bieber,Eenie Meenie,1,121.0,59.0,72.0,-4.0,81.0,3:23,5.0,1.0
-Justin Bieber,Ghost,21,154.0,74.0,60.0,-6.0,44.0,2:33,19.0,86.0
-Justin Timberlake,Mirrors,4,77.0,51.0,57.0,-7.0,51.0,8:04,23.0,85.0
-Justin Timberlake,Mirrors - Radio Edit,22,77.0,60.0,58.0,-6.0,65.0,4:37,14.0,65.0
-Justus Bennetts,Bad Day,8,89.0,71.0,88.0,-5.0,86.0,1:49,1.0,2.0
-Jutes,Devil,14,164.0,73.0,63.0,-6.0,69.0,2:59,17.0,31.0
-Jutes,Red Velvet (with Ari Abdul),7,85.0,75.0,25.0,-4.0,40.0,3:06,0.0,65.0
-K-391,Aurora,11,144.0,69.0,50.0,-6.0,18.0,2:44,8.0,56.0
-K-391,End of Time,21,116.0,70.0,81.0,-6.0,19.0,3:08,27.0,67.0
-KATSEYE,Gabriela,26,146.0,75.0,65.0,-5.0,62.0,3:17,18.0,92.0
-KWON EUNBI,Door,20,105.0,91.0,72.0,-2.0,68.0,3:20,3.0,48.0
-KYLE,Sunshine (feat. Miguel),8,103.0,83.0,78.0,-3.0,78.0,3:29,2.0,44.0
-KYLE,YES! (feat. Rich The Kid & K CAMP),5,162.0,67.0,76.0,-8.0,70.0,3:14,3.0,53.0
-Kai Whiston,Stingray,13,76.0,58.0,40.0,-7.0,71.0,2:55,3.0,29.0
-Kali Uchis,Igual Que Un Ángel (with Peso Pluma),40,108.0,59.0,70.0,-5.0,48.0,4:20,0.0,80.0
-Kali Uchis,Moonlight,73,137.0,72.0,64.0,-6.0,89.0,3:08,48.0,78.0
-Kali Uchis,No Hay Ley Parte 2 (with Rauw Alejandro),63,120.0,67.0,79.0,-6.0,23.0,3:08,3.0,65.0
-Kali Uchis,angel,35,124.0,60.0,77.0,-9.0,64.0,2:23,23.0,62.0
-Kane Brown,Body Talk,3,108.0,80.0,54.0,-6.0,34.0,2:28,26.0,55.0
-Kane Brown,Memory,28,113.0,89.0,43.0,-6.0,85.0,2:33,40.0,66.0
-Kanye West,Coldest Winter,13,134.0,52.0,76.0,-10.0,56.0,2:44,17.0,58.0
-Kanye West,Heartless,79,88.0,65.0,79.0,-6.0,65.0,3:31,5.0,86.0
-Kanye West,I Wonder,43,191.0,47.0,54.0,-9.0,13.0,4:03,14.0,85.0
-Kanye West,Mercy,1,140.0,50.0,56.0,-9.0,43.0,5:29,7.0,72.0
-Kanye West,RoboCop,6,134.0,45.0,70.0,-8.0,41.0,4:34,16.0,57.0
-Kanye West,Runaway,22,85.0,57.0,37.0,-4.0,11.0,9:08,22.0,84.0
-Kanye West,Stronger,20,104.0,72.0,62.0,-8.0,50.0,5:12,1.0,84.0
-Kanye West,Welcome To Heartbreak,30,96.0,44.0,68.0,-11.0,7.0,4:23,10.0,61.0
-Kardinal Offishall,Dangerous,15,117.0,79.0,95.0,-6.0,81.0,4:06,0.0,80.0
-Kat Krazy,Siren,37,126.0,85.0,60.0,-4.0,52.0,3:44,6.0,32.0
-Katy Perry,Wide Awake,64,160.0,68.0,52.0,-5.0,57.0,3:41,7.0,79.0
-Keanu Bicol,best of me,32,180.0,57.0,45.0,-9.0,42.0,4:38,0.0,47.0
-Keanu Bicol,i won't run,136,171.0,69.0,53.0,-9.0,77.0,2:39,0.0,60.0
-Keith David,"Loser, Baby",14,88.0,53.0,48.0,-6.0,63.0,2:55,50.0,70.0
-Kendrick Lamar,Alright,6,110.0,77.0,80.0,-6.0,56.0,3:39,7.0,83.0
-Kendrick Lamar,King Kunta,31,107.0,66.0,88.0,-5.0,49.0,3:55,1.0,78.0
-Kendrick Lamar,LOVE. FEAT. ZACARI.,26,126.0,59.0,80.0,-7.0,78.0,3:33,26.0,87.0
-Kendrick Lamar,Not Like Us,42,101.0,47.0,90.0,-7.0,21.0,4:34,1.0,92.0
-Kendrick Lamar,euphoria,19,140.0,64.0,83.0,-5.0,14.0,6:24,5.0,80.0
-Kenshi Yonezu,ピースサイン,1,100.0,94.0,59.0,-4.0,62.0,3:59,0.0,4.0
-Kesha,Die Young,3,128.0,70.0,71.0,-5.0,80.0,3:32,0.0,85.0
-Kesha,Supernatural,4,128.0,83.0,51.0,-4.0,42.0,4:11,1.0,45.0
-Kevin Walkman,I'm Not Crazy,125,174.0,78.0,55.0,-4.0,62.0,2:53,0.0,0.0
-Kevin Walkman,OhNo!,97,150.0,81.0,56.0,-7.0,73.0,3:07,1.0,0.0
-Kevin Walkman,its alright :),389,158.0,79.0,62.0,-5.0,82.0,3:22,10.0,0.0
-Khalid,Location,7,80.0,45.0,74.0,-11.0,33.0,3:39,33.0,80.0
-Khalid,Love Lies,3,144.0,65.0,71.0,-6.0,34.0,3:22,10.0,75.0
-Khalid,Paradise,1,75.0,45.0,58.0,-10.0,52.0,2:54,21.0,51.0
-Khalid,Please Don't Fall In Love With Me,20,110.0,58.0,67.0,-6.0,22.0,2:58,37.0,63.0
-Khalid,Saturday Nights,57,83.0,37.0,57.0,-11.0,35.0,3:32,63.0,54.0
-Khalid,Talk (feat. Disclosure),2,136.0,40.0,90.0,-9.0,35.0,3:18,5.0,74.0
-Kid Cudi,Day 'n' Nite,10,138.0,45.0,88.0,-6.0,79.0,3:42,52.0,58.0
-Kid Cudi,Soundtrack 2 My Life,17,86.0,76.0,48.0,-7.0,44.0,3:56,47.0,59.0
-Kid Travis,Daisy,168,132.0,43.0,51.0,-10.0,34.0,2:00,13.0,36.0
-Kid Travis,Kind Of Lonesome,35,103.0,53.0,72.0,-9.0,54.0,2:57,1.0,40.0
-Kid Travis,Stay (Don't Go),34,95.0,24.0,46.0,-16.0,31.0,3:27,3.0,46.0
-Kid Travis,Strawberry Skies,115,90.0,46.0,65.0,-7.0,65.0,2:45,37.0,57.0
-Kid Travis,u don't know my name,30,90.0,65.0,77.0,-8.0,81.0,3:28,22.0,29.0
-Kiiara,Gold,8,113.0,41.0,60.0,-9.0,41.0,3:46,62.0,67.0
-Kimiko Glenn,When He Sees Me,2,122.0,46.0,73.0,-6.0,42.0,3:43,51.0,64.0
-King Gnu,SPECIALZ,10,117.0,85.0,57.0,-4.0,72.0,3:59,7.0,75.0
-King Princess,Fantastic (from the series Arcane League of Legends),22,106.0,64.0,56.0,-7.0,29.0,3:05,0.0,62.0
-Kitty Purrnaz,cry.,46,120.0,45.0,90.0,-8.0,58.0,3:36,71.0,34.0
-Koastle,Who We Are,2,96.0,54.0,63.0,-9.0,71.0,3:38,13.0,0.0
-Kordhell,LAND OF FIRE,31,150.0,95.0,69.0,-3.0,27.0,2:34,1.0,60.0
-Kordhell,LOVELY BASTARDS - Remix,43,150.0,97.0,58.0,-2.0,38.0,1:36,17.0,57.0
-Kygo,It Ain't Me (with Selena Gomez),2,100.0,53.0,64.0,-7.0,52.0,3:41,12.0,82.0
-Kyoto Black,WITH U,17,150.0,57.0,65.0,-9.0,42.0,4:14,2.0,20.0
-LCD Soundsystem,Dance Yrself Clean,2,98.0,61.0,74.0,-10.0,79.0,8:56,1.0,69.0
-La Felix,Real Thing,88,103.0,54.0,84.0,-7.0,64.0,2:44,31.0,34.0
-Labrinth,Forever,32,80.0,46.0,56.0,-8.0,20.0,3:23,92.0,70.0
-Labrinth,Never Felt So Alone,39,98.0,41.0,44.0,-4.0,36.0,2:40,50.0,71.0
-Lady Gaga,Bad Romance,3,119.0,92.0,70.0,-4.0,71.0,4:55,0.0,88.0
-Lady Gaga,Paparazzi,22,115.0,69.0,76.0,-4.0,40.0,3:28,11.0,77.0
-Lady Gaga,Poker Face,5,119.0,81.0,85.0,-5.0,77.0,3:57,12.0,82.0
-Landon Conrath,lowercase,94,175.0,57.0,74.0,-9.0,84.0,2:39,27.0,51.0
-Lauren Spencer Smith,Fingers Crossed,1,109.0,47.0,60.0,-7.0,45.0,2:55,62.0,1.0
-Lauv,Chasing Fire,1,126.0,56.0,71.0,-5.0,39.0,3:25,4.0,0.0
-Lauv,Enemies,16,126.0,69.0,70.0,-5.0,60.0,3:15,18.0,0.0
-Lauv,Love Somebody,1,83.0,47.0,47.0,-8.0,37.0,2:23,26.0,0.0
-Lauv,Molly In Mexico,15,144.0,86.0,66.0,-6.0,75.0,2:59,0.0,44.0
-Lauv,Paranoid,2,108.0,24.0,70.0,-8.0,13.0,3:13,64.0,0.0
-Lauv,i'm so tired...,13,102.0,73.0,60.0,-7.0,53.0,2:43,18.0,3.0
-Leon Thomas,MUTT,21,180.0,46.0,64.0,-8.0,60.0,3:13,17.0,80.0
-Leslie Odom Jr.,Dear Theodosia,2,107.0,22.0,60.0,-10.0,27.0,3:04,91.0,72.0
-Leslie Odom Jr.,Guns and Ships,4,138.0,67.0,72.0,-7.0,38.0,2:08,40.0,75.0
-Leslie Odom Jr.,Your Obedient Servant,4,166.0,37.0,74.0,-11.0,62.0,2:30,29.0,71.0
-Lewis Capaldi,Before You Go,6,112.0,57.0,46.0,-5.0,18.0,3:35,60.0,72.0
-Lewis Capaldi,Bruises,6,111.0,31.0,74.0,-8.0,36.0,3:40,95.0,82.0
-Leyla Blue,What A Shame,4,144.0,46.0,70.0,-8.0,56.0,2:57,32.0,62.0
-Liam Payne,Familiar,2,93.0,81.0,64.0,-5.0,91.0,3:17,2.0,56.0
-Lights,Drive My Soul,3,108.0,68.0,58.0,-7.0,29.0,3:22,36.0,38.0
-Lights,Ice,23,110.0,68.0,75.0,-7.0,82.0,2:56,29.0,28.0
-Lights,Saviour,19,106.0,65.0,62.0,-5.0,41.0,3:30,27.0,32.0
-Lights,Toes,18,124.0,87.0,64.0,-5.0,25.0,3:19,11.0,39.0
-Lil Mosey,Blueberry Faygo,5,99.0,55.0,77.0,-8.0,35.0,2:43,21.0,73.0
-Lil Nas X,INDUSTRY BABY (feat. Jack Harlow),28,150.0,70.0,74.0,-7.0,89.0,3:32,2.0,77.0
-Lil Nas X,THATS WHAT I WANT,2,88.0,85.0,74.0,-5.0,55.0,2:24,1.0,78.0
-Lil Tecca,HVN ON EARTH (with Kodak Black),58,132.0,64.0,73.0,-5.0,22.0,3:09,7.0,63.0
-Lil Uzi Vert,The Way Life Goes (feat. Oh Wonder),6,82.0,76.0,70.0,-4.0,70.0,3:42,62.0,81.0
-Lil Wayne,Mirror,38,64.0,62.0,33.0,-7.0,39.0,3:48,86.0,1.0
-Lil Wayne,Mrs. Officer,4,112.0,55.0,92.0,-5.0,95.0,4:47,24.0,72.0
-Lil Xtra,Cold Shoulder,30,98.0,50.0,68.0,-9.0,29.0,2:47,19.0,0.0
-Lil Xxel,LMK,2,123.0,46.0,75.0,-8.0,45.0,3:08,3.0,0.0
-Lin-Manuel Miranda,"Aaron Burr, Sir",4,160.0,44.0,65.0,-11.0,53.0,2:37,27.0,75.0
-Lin-Manuel Miranda,The Money,1,99.0,41.0,53.0,-9.0,48.0,2:00,65.0,50.0
-Lin-Manuel Miranda,We Know,2,114.0,48.0,72.0,-10.0,69.0,2:22,31.0,70.0
-Linked Horizon,Guren no Yumiya,2,90.0,95.0,46.0,-6.0,33.0,5:11,2.0,67.0
-Linked Horizon,Jiyuu no Tsubasa,4,157.0,97.0,37.0,-6.0,8.0,5:32,6.0,63.0
-Linked Horizon,Shinzo wo Sasageyo !,2,160.0,98.0,44.0,-4.0,20.0,5:41,22.0,70.0
-Linked Horizon,Shoukei to Shikabane no Michi,6,178.0,97.0,36.0,-4.0,16.0,4:36,17.0,58.0
-Little Simz,Venom,1,140.0,66.0,44.0,-8.0,52.0,2:35,43.0,1.0
-Livingston,A Letter to Time,117,112.0,47.0,69.0,-8.0,35.0,4:09,44.0,47.0
-Livingston,Fairytale,33,100.0,53.0,70.0,-6.0,61.0,2:49,36.0,62.0
-Livingston,Sandcastle,1,142.0,66.0,61.0,-5.0,64.0,3:04,3.0,45.0
-Lorde,Ribs,89,128.0,47.0,53.0,-9.0,4.0,4:19,53.0,88.0
-Lorde,Team,1,100.0,58.0,69.0,-7.0,41.0,3:13,17.0,83.0
-Loud Luxury,Wasted (feat. WAV3POP),1,119.0,84.0,66.0,-5.0,63.0,3:04,6.0,19.0
-Loveless,MIDDLE OF THE NIGHT,17,93.0,94.0,38.0,-6.0,16.0,3:06,0.0,56.0
-Ludovico Einaudi,Nuvole Bianche,6,133.0,6.0,19.0,-25.0,5.0,5:58,96.0,75.0
-Lui Joseph,Strawberry,15,100.0,40.0,76.0,-10.0,51.0,2:54,33.0,46.0
-Luke Wild,Slow Motion,78,148.0,83.0,67.0,-5.0,96.0,2:30,0.0,39.0
-Lupe Fiasco,The Show Goes On,4,143.0,89.0,59.0,-4.0,65.0,4:00,2.0,75.0
-Lykke Li,sex money feelings die - slowed version,56,111.0,44.0,80.0,-7.0,44.0,2:49,47.0,67.0
-Lyle Kam,Unlove,28,154.0,53.0,64.0,-10.0,39.0,3:00,34.0,0.0
-Lyn Lapid,Cruise Control,41,150.0,78.0,59.0,-6.0,37.0,2:35,16.0,51.0
-Lyn Lapid,In My Mind,9,136.0,39.0,67.0,-12.0,32.0,2:43,79.0,70.0
-M83,Midnight City,9,105.0,71.0,53.0,-7.0,32.0,4:01,2.0,76.0
-MASN,Hate Me!,17,142.0,63.0,68.0,-7.0,36.0,2:35,66.0,60.0
-MAX,Acid Dreams,13,100.0,51.0,82.0,-4.0,77.0,3:04,15.0,48.0
-MAX,Blueberry Eyes (feat. SUGA of BTS),12,150.0,61.0,75.0,-7.0,41.0,2:52,45.0,60.0
-MAX,Checklist (feat. Chromeo),6,123.0,79.0,79.0,-4.0,87.0,2:15,7.0,57.0
-MAX,Love Me Less (feat. Quinn XCII),7,145.0,86.0,73.0,-2.0,77.0,2:58,8.0,58.0
-MAX,STUPID IN LOVE (feat. HUH YUNJIN of LE SSERAFIM),30,153.0,70.0,66.0,-5.0,59.0,2:53,8.0,64.0
-MAX,Working For The Weekend (feat. bbno$),5,101.0,57.0,86.0,-6.0,76.0,2:46,22.0,40.0
-MGMT,Kids,8,123.0,93.0,45.0,-4.0,17.0,5:03,0.0,86.0
-MKTO,Classic,12,102.0,79.0,72.0,-5.0,76.0,2:55,4.0,83.0
-Maasho,Fresh Air,1,130.0,66.0,79.0,-3.0,48.0,3:30,20.0,0.0
-Mac Ayres,Easy,2,91.0,28.0,72.0,-7.0,24.0,5:14,37.0,63.0
-Mac Miller,Blue World,33,85.0,55.0,74.0,-9.0,51.0,3:29,39.0,76.0
-Macklemore,Glorious (feat. Skylar Grey),2,140.0,79.0,73.0,-5.0,36.0,3:40,3.0,81.0
-Madelline,Dopamine (Split Brain Version),32,136.0,61.0,63.0,-9.0,52.0,2:45,14.0,57.0
-Madonna,4 Minutes (feat. Justin Timberlake & Timbaland),11,113.0,93.0,75.0,-5.0,77.0,3:10,1.0,80.0
-Madonna,Hung Up,30,125.0,65.0,65.0,-8.0,41.0,5:38,0.0,81.0
-Magdalena Bay,Killshot,75,99.0,53.0,73.0,-6.0,37.0,3:56,0.0,68.0
-Magic Man,Paris,25,179.0,88.0,47.0,-5.0,50.0,3:53,9.0,48.0
-Magnus Ferrell,Life or Death,29,76.0,52.0,83.0,-8.0,92.0,3:10,7.0,24.0
-Mako,Smoke Filled Room,16,128.0,72.0,58.0,-5.0,40.0,3:14,2.0,45.0
-Mako,What Have They Done To Us (from the series Arcane League of Legends),10,120.0,34.0,40.0,-13.0,13.0,1:59,83.0,52.0
-Malcolm Todd,Bleed (feat. Omar Apollo),31,124.0,57.0,73.0,-7.0,51.0,2:59,0.0,72.0
-Malcolm Todd,You Owe Me,18,124.0,74.0,80.0,-6.0,81.0,3:41,4.0,64.0
-Marc E. Bassy,You & Me,1,85.0,64.0,68.0,-8.0,62.0,3:38,4.0,48.0
-Mariah Carey,Obsessed,27,86.0,47.0,74.0,-6.0,37.0,4:02,5.0,74.0
-Marianas Trench,B Team,1,122.0,66.0,71.0,-6.0,55.0,3:52,9.0,0.0
-Marianas Trench,Celebrity Status,5,164.0,94.0,62.0,-3.0,90.0,3:06,1.0,45.0
-Marianas Trench,Fallout,15,152.0,76.0,48.0,-5.0,35.0,4:14,5.0,1.0
-Marianas Trench,Haven't Had Enough,4,120.0,62.0,79.0,-5.0,88.0,3:28,1.0,1.0
-Marianas Trench,Who Do You Love,3,107.0,71.0,68.0,-8.0,56.0,3:52,12.0,55.0
-Maroon 5,Cold (feat. Future),7,100.0,72.0,69.0,-6.0,41.0,3:54,14.0,70.0
-Maroon 5,Lost,1,143.0,71.0,77.0,-7.0,77.0,2:53,22.0,65.0
-Maroon 5,Love Somebody,5,120.0,79.0,68.0,-6.0,40.0,3:50,14.0,63.0
-Maroon 5,Maps,56,120.0,71.0,74.0,-6.0,88.0,3:10,2.0,86.0
-Maroon 5,Misery,69,103.0,81.0,70.0,-5.0,71.0,3:36,0.0,56.0
-Maroon 5,Payphone,8,110.0,76.0,74.0,-5.0,52.0,3:51,1.0,70.0
-Marshmello,Fell In Love,81,150.0,46.0,73.0,-10.0,65.0,2:01,9.0,63.0
-Marshmello,Project Dreams,59,160.0,83.0,78.0,-2.0,79.0,2:48,41.0,13.0
-Marshmello,Silence,33,142.0,76.0,52.0,-3.0,29.0,3:01,26.0,82.0
-Martin Garrix,Summer Days (feat. Macklemore & Patrick Stump of Fall Out Boy),1,114.0,72.0,66.0,-7.0,32.0,2:44,18.0,77.0
-Masego,Mystery Lady,46,76.0,49.0,75.0,-8.0,62.0,3:48,39.0,74.0
-Masego,Tadow,6,122.0,49.0,70.0,-6.0,31.0,5:02,67.0,65.0
-Meg Donnelly,in my bag,2,112.0,84.0,73.0,-3.0,91.0,2:35,44.0,45.0
-Melanie Martinez,Cake,6,157.0,66.0,52.0,-6.0,29.0,3:20,38.0,73.0
-Melanie Martinez,DEATH,31,182.0,55.0,36.0,-9.0,45.0,5:07,11.0,60.0
-Melanie Martinez,Mad Hatter,29,92.0,69.0,57.0,-5.0,58.0,3:22,2.0,72.0
-Melanie Martinez,Pity Party,16,136.0,73.0,72.0,-4.0,34.0,3:24,6.0,72.0
-Melanie Martinez,Play Date,13,124.0,73.0,68.0,-5.0,45.0,3:00,61.0,76.0
-Melanie Martinez,Soap,11,168.0,69.0,60.0,-6.0,21.0,3:29,25.0,71.0
-Melanie Martinez,"Tag, You're It",8,115.0,84.0,56.0,-6.0,38.0,3:09,24.0,74.0
-Melanie Martinez,Training Wheels,22,114.0,48.0,57.0,-7.0,8.0,3:26,70.0,69.0
-Mercer Henderson,Strangers,23,90.0,47.0,69.0,-9.0,47.0,3:05,58.0,39.0
-Merk & Kremont,Sad Story (Out Of Luck),21,102.0,79.0,72.0,-4.0,76.0,3:32,18.0,42.0
-Metro Boomin,"Am I Dreaming (Metro Boomin & A$AP Rocky, Roisee)",25,90.0,54.0,60.0,-8.0,13.0,4:16,5.0,79.0
-Metro Boomin,"Annihilate (Spider-Man: Across the Spider-Verse) (Metro Boomin & Swae Lee, Lil Wayne, Offset)",83,146.0,50.0,59.0,-6.0,20.0,3:52,22.0,74.0
-Metro Boomin,Around Me (feat. Don Toliver),58,120.0,67.0,70.0,-3.0,6.0,3:12,9.0,81.0
-Metro Boomin,Self Love (Spider-Man: Across the Spider-Verse) (Metro Boomin & Coi Leray),104,120.0,30.0,75.0,-9.0,6.0,3:09,20.0,75.0
-Michael Jackson,Chicago,37,176.0,76.0,61.0,-3.0,55.0,4:06,8.0,82.0
-Michael Medrano,Fluids,25,119.0,82.0,83.0,-6.0,90.0,2:32,4.0,43.0
-Michl,Better With You,99,90.0,44.0,78.0,-8.0,47.0,3:16,27.0,43.0
-Michl,Broken Roots,7,146.0,58.0,58.0,-7.0,25.0,3:46,48.0,49.0
-Michl,Die Trying,301,125.0,36.0,42.0,-8.0,7.0,3:30,79.0,53.0
-Michl,Promise,52,130.0,51.0,63.0,-8.0,59.0,3:23,49.0,21.0
-Mike Faist,"Sincerely, Me",2,98.0,73.0,68.0,-6.0,60.0,3:43,17.0,65.0
-Mike Posner,Cooler Than Me (feat. Big Sean),9,129.0,52.0,84.0,-4.0,77.0,3:48,10.0,63.0
-Milky Chance,Colorado,1,124.0,74.0,79.0,-7.0,80.0,2:54,29.0,59.0
-Milky Chance,Stolen Dance,50,114.0,58.0,89.0,-9.0,73.0,5:14,43.0,6.0
-Minecraft,Tears,19,99.0,70.0,77.0,-8.0,24.0,2:55,21.0,60.0
-Mohombi,Bumpy Ride,5,105.0,84.0,71.0,-5.0,82.0,3:45,5.0,53.0
-Mr.Kitty,After Dark,56,140.0,60.0,59.0,-10.0,4.0,4:19,7.0,79.0
-Mumford & Sons,Little Lion Man,5,139.0,48.0,52.0,-8.0,46.0,4:07,3.0,3.0
-Mura Masa,I Don’t Think I Can Do This Again (with Clairo),40,139.0,43.0,58.0,-11.0,54.0,3:42,1.0,45.0
-Mura Masa,Love$ick (feat. A$AP Rocky),19,89.0,76.0,63.0,-5.0,72.0,3:12,15.0,74.0
-Måneskin,Beggin',2,134.0,80.0,71.0,-5.0,59.0,3:32,13.0,87.0
-NEIKED,Better Days (NEIKED x Mae Muller x Polo G),14,110.0,67.0,72.0,-5.0,70.0,2:41,0.0,74.0
-NF,JUST LIKE YOU,19,140.0,76.0,78.0,-5.0,54.0,4:11,49.0,67.0
-NF,Let You Down,45,148.0,71.0,66.0,-6.0,46.0,3:32,31.0,81.0
-NGHTMRE,Sweetest Thing,3,152.0,59.0,54.0,-7.0,19.0,3:28,1.0,38.0
-NLE Choppa,Gang Baby,34,129.0,70.0,92.0,-7.0,48.0,2:18,1.0,82.0
-NOT THE MAIN CHARACTERS,bev hills,18,102.0,68.0,79.0,-8.0,49.0,2:12,13.0,34.0
-NOTD,I Don't Know Why,17,120.0,90.0,50.0,-4.0,62.0,3:28,12.0,60.0
-NOTD,Never A Good Time,8,168.0,83.0,54.0,-4.0,65.0,2:47,2.0,0.0
-Natasha Bedingfield,Pocketful of Sunshine,4,110.0,88.0,72.0,-4.0,66.0,3:23,19.0,82.0
-Nate Fenn,Criminal For You (haste),64,90.0,70.0,80.0,-9.0,81.0,1:32,41.0,1.0
-NateWantsToBattle,Guren no Yumiya (Attack on Titan),4,181.0,93.0,47.0,-7.0,17.0,5:07,0.0,45.0
-NateWantsToBattle,Phantom,27,200.0,93.0,32.0,-5.0,48.0,4:14,0.0,49.0
-Neon Trees,Animal,11,148.0,83.0,48.0,-6.0,74.0,3:32,0.0,75.0
-Neon Trees,Everybody Talks,52,155.0,92.0,47.0,-4.0,72.0,2:57,0.0,83.0
-Neon Trees,Songs I Can't Listen To,22,175.0,83.0,47.0,-5.0,71.0,3:21,1.0,57.0
-Nessa Barrett,MUSTANG BABY (FT. ARTEMAS),13,150.0,86.0,56.0,-6.0,44.0,3:12,13.0,63.0
-Nessa Barrett,P*RNSTAR,28,100.0,82.0,59.0,-5.0,16.0,2:29,13.0,80.0
-Nessa Barrett,PASSENGER PRINCESS,24,143.0,82.0,61.0,-3.0,51.0,2:36,11.0,56.0
-Never Shout Never,Trouble,1,122.0,28.0,81.0,-9.0,56.0,2:26,92.0,56.0
-Niall Horan,Slow Hands,4,86.0,43.0,73.0,-7.0,84.0,3:08,1.0,0.0
-Nic D,Icee Pop,43,135.0,57.0,91.0,-7.0,86.0,2:28,12.0,56.0
-Nick Cordero,You Will Still Be Mine,5,86.0,42.0,62.0,-9.0,23.0,2:18,11.0,46.0
-Nick Mono,Rusty,6,180.0,76.0,63.0,-3.0,78.0,2:54,21.0,25.0
-Nick Tobias,Listen,16,98.0,45.0,52.0,-13.0,41.0,3:02,3.0,17.0
-Nick Wagen,Look the Other Way,11,134.0,75.0,69.0,-5.0,85.0,2:33,9.0,33.0
-Nicky Youre,Sunroof,13,131.0,72.0,77.0,-5.0,84.0,2:43,35.0,4.0
-Nico & Vinz,Am I Wrong,30,120.0,68.0,73.0,-6.0,78.0,4:06,18.0,82.0
-Nico Collins,Alone,1,170.0,79.0,53.0,-2.0,47.0,3:54,4.0,55.0
-Nico Collins,Burning House,1,90.0,84.0,45.0,-5.0,60.0,3:12,5.0,42.0
-Nico Collins,Hate Me,1,95.0,93.0,64.0,-3.0,57.0,3:10,0.0,62.0
-Nico Collins,Our Way Out,1,118.0,88.0,56.0,-5.0,46.0,4:03,24.0,47.0
-Nico Segal,Sunday Candy,1,158.0,60.0,51.0,-7.0,55.0,3:46,53.0,62.0
-Night Tapes,drifting,12,126.0,73.0,58.0,-7.0,52.0,3:32,61.0,68.0
-Nuvo Orchestra,Merry-Go-Round of Life (From Howl's Moving Castle Original Soundtrack) - Live (Remastered),4,116.0,26.0,26.0,-12.0,12.0,3:33,96.0,53.0
-Nuvo Orchestra,Merry-Go-Round of Life (From Howl's Moving Castle Original Soundtrack) - Live (Remastered),4,116.0,26.0,26.0,-12.0,12.0,3:33,96.0,53.0
-Nxdia,Feel Anything,21,140.0,50.0,53.0,-11.0,22.0,2:43,22.0,66.0
-ODESZA,The Last Goodbye,1,115.0,92.0,66.0,-3.0,15.0,5:59,1.0,64.0
-OKPOP,dear me,12,166.0,58.0,48.0,-9.0,45.0,2:27,9.0,27.0
-OR3O,All Eyes on Me,1,110.0,81.0,56.0,-5.0,37.0,4:03,21.0,25.0
-Of Monsters and Men,Little Talks,3,103.0,76.0,46.0,-5.0,42.0,4:27,2.0,83.0
-Oh Wonder,Landslide,2,81.0,42.0,62.0,-9.0,33.0,3:28,75.0,65.0
-Oliver Tree,Alien Boy,1,130.0,58.0,79.0,-7.0,52.0,2:44,6.0,67.0
-Olivia Rodrigo,All I Want,2,78.0,43.0,38.0,-7.0,13.0,2:57,9.0,75.0
-Olivia Rodrigo,Can’t Catch Me Now - from The Hunger Games: The Ballad of Songbirds & Snakes,2,141.0,35.0,41.0,-8.0,20.0,3:25,83.0,77.0
-Olivia Rodrigo,deja vu,2,181.0,61.0,44.0,-7.0,18.0,3:36,58.0,88.0
-Olivia Rodrigo,making the bed,18,133.0,41.0,55.0,-8.0,25.0,3:19,39.0,64.0
-Olivia Rodrigo,obsessed,30,120.0,58.0,68.0,-5.0,63.0,2:51,2.0,79.0
-Olivia Rodrigo,traitor,5,101.0,34.0,38.0,-8.0,8.0,3:49,69.0,89.0
-Olivia Rodrigo,vampire,89,137.0,53.0,48.0,-6.0,32.0,3:40,15.0,10.0
-Olly Murs,Troublemaker (feat. Flo Rida),3,106.0,86.0,76.0,-4.0,97.0,3:05,2.0,1.0
-Omar Apollo,Ashamed,10,91.0,45.0,66.0,-5.0,59.0,3:24,48.0,44.0
-On Planets,Context,6,76.0,41.0,56.0,-13.0,34.0,4:00,24.0,0.0
-OneRepublic,Good Life,4,95.0,69.0,63.0,-8.0,65.0,4:13,8.0,78.0
-OneRepublic,I Ain't Worried,65,140.0,80.0,70.0,-6.0,83.0,2:28,8.0,86.0
-OneRepublic,Invincible - from Kaiju No. 8,16,140.0,80.0,67.0,-6.0,91.0,2:35,7.0,71.0
-OneRepublic,Nobody - from Kaiju No. 8,7,140.0,81.0,69.0,-6.0,94.0,2:34,40.0,71.0
-OneRepublic,Secrets,7,148.0,76.0,52.0,-6.0,38.0,3:45,7.0,80.0
-OneRepublic,Wherever I Go,59,100.0,68.0,54.0,-6.0,35.0,2:50,10.0,62.0
-Ori Rose,DGAF BOY,1,140.0,86.0,74.0,-6.0,95.0,2:10,9.0,27.0
-Ori Rose,Flaky,65,120.0,62.0,69.0,-7.0,56.0,2:31,7.0,0.0
-Ori Rose,five year plan,11,79.0,53.0,57.0,-7.0,67.0,2:28,24.0,23.0
-Oshi,Whispers (feat. Avonlea),27,140.0,77.0,35.0,-7.0,10.0,3:41,7.0,20.0
-Osvaldorio,Lotus,10,123.0,64.0,69.0,-6.0,56.0,3:47,63.0,4.0
-Owl City,Fireflies,66,180.0,66.0,51.0,-7.0,47.0,3:48,3.0,81.0
-P!nk,Try,1,104.0,63.0,67.0,-7.0,55.0,4:08,0.0,84.0
-PRETTYMUCH,Eyes Off You,1,106.0,51.0,63.0,-10.0,53.0,3:24,51.0,76.0
-PRETTYMUCH,No More (feat. French Montana),1,152.0,85.0,61.0,-5.0,67.0,3:24,7.0,41.0
-PRETTYMUCH,One Shot,1,126.0,40.0,68.0,-10.0,42.0,3:08,45.0,38.0
-PRETTYMUCH,Open Arms,1,140.0,43.0,69.0,-6.0,21.0,3:06,15.0,47.0
-PRETTYMUCH,Solita (feat. Rich The Kid),1,125.0,86.0,70.0,-3.0,73.0,3:06,7.0,48.0
-Palais,Games,19,115.0,70.0,59.0,-7.0,12.0,3:48,4.0,0.0
-Paper Idol,Daydream,101,92.0,71.0,62.0,-5.0,72.0,2:52,8.0,34.0
-Paper Idol,Hold My Breath,1,130.0,68.0,67.0,-7.0,49.0,3:43,3.0,44.0
-Party Pupils,One Two Things (feat. TOBi),21,106.0,68.0,63.0,-7.0,28.0,3:08,15.0,0.0
-Patrick Watson,Je te laisserai des mots,9,133.0,19.0,30.0,-17.0,21.0,2:41,99.0,10.0
-Paul McCartney,The Kiss Of Venus (Dominic Fike),54,90.0,37.0,72.0,-7.0,63.0,2:24,63.0,52.0
-Peach Tree Rascals,Let U Go,43,164.0,94.0,69.0,-4.0,91.0,2:48,4.0,0.0
-Peach Tree Rascals,Mango,1,123.0,59.0,87.0,-6.0,81.0,3:11,2.0,0.0
-Peach Tree Rascals,Mariposa,1,112.0,53.0,68.0,-6.0,42.0,3:30,62.0,3.0
-Peachy!,Falling for U,33,80.0,36.0,52.0,-12.0,40.0,2:04,74.0,0.0
-Phantogram,Black Out Days,17,92.0,80.0,54.0,-4.0,43.0,3:47,1.0,0.0
-Phillip Phillips,"Gone, Gone, Gone",1,118.0,64.0,66.0,-6.0,50.0,3:30,13.0,4.0
-Phony Ppl,Why iii Love The Moon.,8,92.0,48.0,71.0,-8.0,66.0,5:32,55.0,58.0
-Pia Mia,Do It Again,17,96.0,56.0,71.0,-7.0,41.0,3:28,3.0,76.0
-Pink Sweat$,Honesty,1,80.0,14.0,66.0,-16.0,31.0,3:09,96.0,0.0
-Pink Sweat$,Ride with Me,1,103.0,78.0,73.0,-5.0,65.0,2:45,3.0,43.0
-Pitbull,Give Me Everything (feat. Nayer),5,129.0,94.0,67.0,-3.0,53.0,4:12,19.0,91.0
-Pitbull,International Love (feat. Chris Brown),6,120.0,86.0,67.0,-3.0,65.0,3:47,1.0,85.0
-Pitbull,Time of Our Lives,12,124.0,80.0,72.0,-6.0,72.0,3:49,9.0,88.0
-Playboi Carti,ILoveUIHateU,47,135.0,69.0,68.0,-7.0,11.0,2:15,1.0,77.0
-Polyphia,Playing God,14,137.0,79.0,60.0,-7.0,32.0,3:26,4.0,1.0
-Poo Bear,Hard 2 Face Reality,51,142.0,63.0,63.0,-5.0,28.0,3:17,22.0,72.0
-Portraits Of Tracy,Found!,18,144.0,92.0,39.0,-3.0,13.0,5:06,0.0,44.0
-Post Malone,Congratulations,18,123.0,80.0,63.0,-4.0,49.0,3:40,22.0,83.0
-Post Malone,Goodbyes (feat. Young Thug),2,150.0,65.0,55.0,-4.0,16.0,2:55,46.0,79.0
-Post Malone,Goodbyes (feat. Young Thug),2,150.0,65.0,55.0,-4.0,16.0,2:55,46.0,79.0
-Post Malone,I Like You (A Happier Song) (with Doja Cat),33,101.0,67.0,73.0,-6.0,47.0,3:13,12.0,79.0
-Quadeca,I DON'T CARE,1,111.0,50.0,76.0,-10.0,43.0,3:20,33.0,0.0
-RKCB,Elevated,8,141.0,46.0,48.0,-9.0,45.0,4:08,11.0,40.0
-Rachel Bay Jones,Anybody Have a Map?,23,108.0,60.0,63.0,-6.0,74.0,2:27,23.0,61.0
-Rachel Bay Jones,Good For You,17,108.0,71.0,63.0,-5.0,79.0,3:05,18.0,59.0
-Rachel Platten,Stand By You,2,188.0,90.0,51.0,-5.0,53.0,3:39,15.0,65.0
-Rae Sremmurd,This Could Be Us,1,143.0,69.0,73.0,-5.0,76.0,3:26,29.0,79.0
-Rainbow Kitten Surprise,Cocaine Jesus,9,120.0,36.0,82.0,-7.0,16.0,3:50,16.0,1.0
-Ravyn Lenae,Love Me Not (feat. Rex Orange County),21,114.0,70.0,80.0,-7.0,79.0,3:08,15.0,86.0
-Ray J,Sexy Can I,1,172.0,69.0,57.0,-6.0,93.0,3:24,30.0,2.0
-Rebounder,Boy Friday,17,97.0,52.0,71.0,-9.0,96.0,3:03,8.0,52.0
-Rebounder,Library,8,110.0,70.0,66.0,-7.0,80.0,2:40,0.0,39.0
-Regina Spektor,Two Birds,19,151.0,50.0,55.0,-9.0,45.0,3:16,80.0,76.0
-Remi Wolf,Disco Man,4,85.0,68.0,69.0,-8.0,85.0,3:12,4.0,67.0
-Remi Wolf,Photo ID (with Dominic Fike),35,116.0,83.0,75.0,-5.0,87.0,3:30,21.0,69.0
-Remi Wolf,Sexy Villain,225,120.0,54.0,77.0,-5.0,89.0,3:09,40.0,64.0
-Renée Elise Goldsberry,Satisfied,9,124.0,59.0,71.0,-9.0,48.0,5:29,29.0,77.0
-Repartee,All Lit Up,59,111.0,87.0,78.0,-4.0,67.0,3:33,2.0,7.0
-Rex Orange County,AMAZING,34,124.0,46.0,72.0,-8.0,55.0,3:29,28.0,73.0
-Rex Orange County,Best Friend,43,145.0,71.0,57.0,-5.0,32.0,4:22,40.0,3.0
-Rex Orange County,Best Friend,43,145.0,71.0,58.0,-5.0,32.0,4:22,40.0,81.0
-Rex Orange County,Corduroy Dreams,7,114.0,31.0,61.0,-14.0,22.0,3:27,65.0,1.0
-Rex Orange County,Corduroy Dreams,7,114.0,31.0,61.0,-14.0,22.0,3:27,65.0,66.0
-Rex Orange County,Edition,34,141.0,33.0,86.0,-10.0,26.0,1:55,81.0,0.0
-Rex Orange County,Pluto Projector,21,80.0,22.0,38.0,-11.0,19.0,4:28,71.0,79.0
-Rex Orange County,Sunflower,39,130.0,77.0,38.0,-4.0,57.0,4:12,65.0,2.0
-Rex Orange County,Sunflower,39,130.0,77.0,55.0,-4.0,57.0,4:12,65.0,76.0
-Rex Orange County,THE SHADE,18,120.0,51.0,90.0,-8.0,73.0,3:02,39.0,78.0
-Rex Orange County,Television / So Far So Good,33,165.0,51.0,41.0,-8.0,32.0,4:23,59.0,3.0
-Rex Orange County,Television / So Far So Good,33,165.0,51.0,40.0,-8.0,32.0,4:23,59.0,78.0
-Rex Orange County,Untitled,7,84.0,20.0,57.0,-10.0,33.0,2:16,91.0,67.0
-Rich Brian,Don't Care,25,140.0,57.0,64.0,-9.0,20.0,2:45,18.0,42.0
-Rich Brian,Foolish,2,112.0,79.0,87.0,-5.0,34.0,2:58,3.0,37.0
-Rihanna,Disturbia,29,125.0,81.0,71.0,-5.0,72.0,3:59,9.0,82.0
-Rihanna,S&M,7,128.0,68.0,77.0,-5.0,83.0,4:04,1.0,50.0
-Rihanna,Stay,22,112.0,31.0,62.0,-10.0,13.0,4:01,95.0,70.0
-Rihanna,We Found Love,13,128.0,77.0,74.0,-4.0,60.0,3:35,3.0,65.0
-Rita Ora,Poison (feat. Krept & Konan) - Zdot Remix,1,134.0,63.0,76.0,-8.0,36.0,3:51,8.0,0.0
-Riyandi Kusuma,Flower Dance - Piano Version,5,95.0,25.0,44.0,-18.0,19.0,4:28,97.0,49.0
-Robbie Williams,Candy,5,116.0,79.0,72.0,-7.0,88.0,3:21,4.0,71.0
-Robert Grace,The Hurt You Gave Me,20,180.0,58.0,71.0,-7.0,70.0,2:31,23.0,42.0
-Robin Schulz,Sugar (feat. Francesco Yates),14,123.0,82.0,64.0,-5.0,64.0,3:39,2.0,85.0
-Robotaki,Brooklyn '95,17,96.0,66.0,69.0,-5.0,53.0,3:38,4.0,35.0
-Rory Webley,Deal With The Devil,66,170.0,47.0,66.0,-9.0,92.0,2:16,14.0,46.0
-Rory Webley,Friendly Neighborhood Poltergeist,51,108.0,60.0,65.0,-6.0,13.0,3:02,43.0,0.0
-Rory Webley,Something Super Sweet,101,102.0,49.0,72.0,-10.0,59.0,2:53,30.0,1.0
-Rosa Linn,SNAP,4,170.0,64.0,56.0,-8.0,52.0,3:00,11.0,0.0
-Rosa Linn,SNAP - High and Fast,9,112.0,68.0,71.0,-8.0,86.0,2:16,10.0,1.0
-Ruby Doll,Heartthrob,40,96.0,74.0,59.0,-6.0,80.0,2:59,0.0,44.0
-Ruel,Dazed & Confused,6,128.0,50.0,69.0,-7.0,42.0,3:10,10.0,61.0
-Ruel,GROWING UP IS _____,23,113.0,73.0,67.0,-6.0,48.0,3:54,0.0,55.0
-Ruel,Painkiller,20,129.0,41.0,68.0,-7.0,44.0,3:34,11.0,57.0
-Ruel,YOU AGAINST YOURSELF,30,178.0,84.0,47.0,-6.0,63.0,2:26,3.0,46.0
-Ruel,Younger,2,136.0,48.0,75.0,-8.0,45.0,3:42,20.0,58.0
-Russ,Missin You Crazy,3,132.0,73.0,72.0,-6.0,28.0,3:47,10.0,68.0
-Ruth B.,Dandelions,15,117.0,69.0,61.0,-3.0,45.0,3:54,2.0,88.0
-Ruth B.,Dandelions - slowed + reverb,10,102.0,71.0,33.0,-3.0,22.0,4:29,4.0,68.0
-Ruth B.,Lost Boy,2,124.0,6.0,71.0,-15.0,35.0,4:35,97.0,68.0
-Ryan Hall,THERAPY,18,83.0,39.0,43.0,-8.0,40.0,3:13,4.0,33.0
-Ryan Higa,Swg (feat. Golden),1,142.0,68.0,72.0,-8.0,77.0,3:25,1.0,24.0
-Ryan McCartan,Meant to Be Yours,2,100.0,59.0,51.0,-7.0,59.0,3:26,51.0,66.0
-SSJ Twiin,Fuel to the Flame,27,128.0,82.0,61.0,-6.0,69.0,2:16,6.0,37.0
-SZA,Ghost in the Machine (feat. Phoebe Bridgers),51,125.0,43.0,62.0,-10.0,59.0,3:39,84.0,72.0
-SZA,Kill Bill,56,89.0,73.0,64.0,-6.0,43.0,2:34,5.0,81.0
-Sabrina Carpenter,Espresso,41,104.0,76.0,70.0,-5.0,69.0,2:55,11.0,90.0
-Sabrina Carpenter,Feather,66,124.0,69.0,79.0,-4.0,83.0,3:06,7.0,87.0
-Sabrina Carpenter,because i liked a boy,22,147.0,59.0,39.0,-7.0,16.0,3:16,36.0,83.0
-Sade,Smooth Operator - Single Version,2,119.0,58.0,73.0,-7.0,96.0,4:19,24.0,84.0
-Sara Bareilles,Brave,1,185.0,84.0,55.0,-4.0,76.0,3:41,1.0,70.0
-Sarcastic Sounds,Disappointment (feat. Rxseboy),33,170.0,82.0,66.0,-6.0,82.0,2:22,69.0,44.0
-Sarcastic Sounds,change ur mind,29,79.0,57.0,63.0,-7.0,49.0,3:03,78.0,43.0
-Sarcastic Sounds,say goodbye,71,92.0,42.0,71.0,-10.0,42.0,1:27,90.0,49.0
-Sasha Alex Sloan,Dancing With Your Ghost,36,75.0,33.0,63.0,-8.0,39.0,3:18,77.0,79.0
-ScHoolboy Q,Collard Greens,18,154.0,57.0,83.0,-5.0,66.0,5:00,3.0,78.0
-Seafret,Atlantis,16,166.0,48.0,40.0,-8.0,21.0,3:49,5.0,85.0
-Sean Kingston,Beautiful Girls,8,130.0,66.0,76.0,-6.0,77.0,3:45,15.0,83.0
-Sean Kingston,Fire Burning,7,123.0,80.0,84.0,-3.0,89.0,4:00,2.0,80.0
-Sean Paul,No Lie,5,102.0,88.0,74.0,-3.0,46.0,3:41,5.0,88.0
-Sean Paul,She Doesn't Mind,7,120.0,78.0,72.0,-5.0,62.0,3:48,0.0,67.0
-Sean Paul,Temperature,4,125.0,60.0,95.0,-5.0,82.0,3:39,11.0,87.0
-Selena Gomez,Fetish (feat. Gucci Mane),43,123.0,62.0,71.0,-4.0,27.0,3:06,2.0,79.0
-Seon,Float,42,112.0,58.0,80.0,-4.0,65.0,2:43,19.0,46.0
-Sevdaliza,Alibi (with Pabllo Vittar & Yseult),20,127.0,75.0,74.0,-5.0,72.0,2:42,1.0,83.0
-Sevdaliza,"Ride Or Die, Pt. 2 (with Villano Antillano & Tokischa)",14,140.0,72.0,77.0,-7.0,55.0,2:39,9.0,85.0
-Shakira,Can't Remember to Forget You (feat. Rihanna),29,138.0,81.0,69.0,-4.0,82.0,3:27,12.0,6.0
-Shakira,Hips Don't Lie (feat. Wyclef Jean),15,100.0,82.0,78.0,-6.0,76.0,3:38,28.0,80.0
-Shakira,Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] (feat. Freshlyground),6,127.0,87.0,77.0,-6.0,74.0,3:23,1.0,13.0
-Shakka,When Will I See You Again,9,150.0,89.0,59.0,-6.0,63.0,3:38,30.0,0.0
-Shakka,When Will I See You Again,9,150.0,89.0,59.0,-6.0,63.0,3:38,30.0,66.0
-Shawn Desman,Night Like This,6,120.0,63.0,77.0,-6.0,45.0,3:51,0.0,48.0
-Shawn Mendes,Wonder,1,140.0,64.0,33.0,-5.0,13.0,2:53,13.0,71.0
-Shawn Mendes,Wonder,1,140.0,63.0,44.0,-5.0,13.0,2:53,14.0,71.0
-Shawn Wasabi,LEMONS (feat. kennedi),2,154.0,61.0,78.0,-4.0,87.0,2:36,2.0,38.0
-Sia,"Genius (feat. Sia, Diplo, and Labrinth)",5,159.0,62.0,60.0,-5.0,56.0,3:34,8.0,77.0
-Sia,Snowman,2,105.0,52.0,72.0,-6.0,34.0,2:46,43.0,77.0
-Sikari,Jewelry,17,90.0,82.0,61.0,-7.0,81.0,3:14,2.0,0.0
-Silva Hound,Addict,39,128.0,78.0,64.0,-4.0,70.0,4:06,10.0,65.0
-Sista Prod,"Eyes Blue Like The Atlantic, Pt. 2 (feat. Powfu, Alec Benjamin & Rxseboy)",3,80.0,62.0,70.0,-5.0,51.0,2:36,69.0,64.0
-Skylar Grey,"Last One Standing (feat. Polo G, Mozzy & Eminem) - From Venom: Let There Be Carnage",3,155.0,69.0,66.0,-4.0,23.0,4:17,24.0,66.0
-Snoop Dogg,"Young, Wild & Free (feat. Bruno Mars)",1,95.0,66.0,72.0,-6.0,53.0,3:27,5.0,78.0
-Snugs,Radio Silence (feat. HAILZ),1,172.0,84.0,46.0,-8.0,54.0,3:43,16.0,15.0
-Sofia Mills,Coffee Breath,8,101.0,21.0,87.0,-13.0,20.0,2:44,97.0,0.0
-Softwilly,I LOVE YOU SO,33,103.0,85.0,56.0,-4.0,35.0,3:34,0.0,55.0
-SonReal,Can I Get A Witness,1,100.0,59.0,77.0,-5.0,94.0,3:16,12.0,56.0
-Soulja Boy,Crank That (Soulja Boy),9,140.0,74.0,73.0,-2.0,80.0,3:42,51.0,79.0
-Souly Had,Crush,1,110.0,52.0,77.0,-8.0,31.0,2:44,31.0,0.0
-Souly Had,aesthetic,82,146.0,46.0,63.0,-11.0,76.0,1:45,14.0,39.0
-South Arcade,stone cold summer,70,116.0,89.0,49.0,-5.0,67.0,2:48,2.0,60.0
-Stacey Ryan,Don't Text Me When You're Drunk,30,97.0,75.0,74.0,-3.0,79.0,3:14,65.0,0.0
-Stan Sono,Celebrate,21,77.0,74.0,62.0,-5.0,36.0,2:50,19.0,4.0
-Stemo,Secret,22,94.0,75.0,83.0,-5.0,87.0,2:57,7.0,30.0
-Stephanie Beatriz,Waiting On A Miracle,18,190.0,55.0,48.0,-8.0,27.0,2:42,17.0,68.0
-Stephen,Crossfire,5,74.0,56.0,32.0,-5.0,20.0,4:31,46.0,59.0
-Stephen,I Never Stay In Love,107,174.0,54.0,47.0,-8.0,47.0,4:05,70.0,0.0
-Stephen Dawes,Teenage Dream,6,112.0,36.0,62.0,-10.0,24.0,2:58,38.0,1.0
-Stephen Sanchez,Until I Found You,30,101.0,51.0,54.0,-6.0,23.0,2:58,73.0,81.0
-Steve Lacy,Bad Habit,70,169.0,51.0,69.0,-7.0,69.0,3:52,63.0,76.0
-Steven Universe,Do It For Her (feat. Zach Callison & Grace Rolek),14,136.0,33.0,48.0,-10.0,59.0,2:18,86.0,62.0
-Steven Universe,Giant Woman (feat. Zach Callison),8,109.0,25.0,74.0,-12.0,87.0,0:56,81.0,56.0
-Steven Universe,"Happily Ever After (feat. Zach Callison, Deedee Magno Hall, Estelle, Michaela Dietz, Tom Scharpling, Uzo Aduba, Jennifer Paz & Shelby Rabara)",10,90.0,44.0,66.0,-9.0,22.0,5:11,22.0,55.0
-Steven Universe,It's Over Isn't It (feat. Deedee Magno Hall),50,47.0,20.0,64.0,-12.0,39.0,2:18,87.0,67.0
-Steven Universe,"Let Us Adore You (feat. Christine Ebersole, Lisa Hannigan, Patti LuPone & Sarah Stiles) - Reprise",1,138.0,25.0,38.0,-11.0,25.0,1:52,82.0,62.0
-Steven Universe,Love Like You (feat. Rebecca Sugar) - End Credits,21,118.0,24.0,59.0,-10.0,29.0,2:24,88.0,76.0
-Steven Universe,"Other Friends (feat. Sarah Stiles, Zach Callison, Deedee Magno Hall, Estelle & Michaela Dietz)",1,118.0,42.0,61.0,-11.0,38.0,2:48,14.0,62.0
-Steven Universe,"Other Friends (feat. Sarah Stiles, Zach Callison, Deedee Magno Hall, Estelle & Michaela Dietz) - Radio Edit",9,118.0,58.0,61.0,-6.0,41.0,1:46,4.0,38.0
-Steven Universe,"Peace and Love on the Planet Earth (feat. Zach Callison, Estelle, Deedee Magno Hall, Michaela Dietz & Shelby Rabara)",11,92.0,34.0,75.0,-11.0,75.0,1:52,86.0,63.0
-Steven Universe,Strong in the Real Way (feat. Zach Callison & Deedee Magno Hall),27,90.0,52.0,51.0,-8.0,24.0,1:42,42.0,53.0
-Steven Universe,Stronger Than You (feat. Estelle),5,98.0,55.0,71.0,-7.0,46.0,2:53,12.0,67.0
-Steven Universe,What's the Use of Feeling (Blue)? [feat. Patti LuPone & Deedee Magno Hall],5,58.0,39.0,37.0,-9.0,14.0,2:26,43.0,55.0
-Still Woozy,Get By,36,135.0,56.0,78.0,-7.0,90.0,2:27,32.0,57.0
-Still Woozy,Goodie Bag,8,138.0,52.0,74.0,-12.0,62.0,2:26,82.0,74.0
-Still Woozy,Habit,4,125.0,39.0,77.0,-12.0,48.0,2:34,15.0,64.0
-Stromae,Ma Meilleure Ennemie (from the series Arcane League of Legends),50,88.0,60.0,68.0,-8.0,37.0,2:28,0.0,80.0
-Stromae,Papaoutai,1,116.0,81.0,73.0,-7.0,25.0,3:52,3.0,78.0
-Sub Urban,Cradles,4,79.0,59.0,53.0,-2.0,63.0,3:30,26.0,7.0
-Sub Urban,INFERNO,8,128.0,61.0,82.0,-5.0,64.0,2:13,8.0,62.0
-Superfruit,GUY.exe,6,110.0,73.0,77.0,-5.0,89.0,3:43,3.0,69.0
-Surfaces,Keep It Gold,2,105.0,70.0,78.0,-5.0,62.0,4:14,12.0,0.0
-Surfaces,Sunday Best,3,112.0,53.0,88.0,-7.0,69.0,2:39,18.0,9.0
-Surfaces,Wave of You,2,91.0,66.0,70.0,-6.0,35.0,3:34,6.0,1.0
-Swae Lee,In The Dark (with Jhené Aiko),10,98.0,64.0,69.0,-7.0,70.0,2:41,34.0,0.0
-Sweeney,Cross the Room,17,103.0,56.0,73.0,-7.0,82.0,2:14,28.0,45.0
-Sweeney,Lost Time,10,104.0,52.0,81.0,-11.0,39.0,3:02,38.0,18.0
-Sweeney,Popstar,32,127.0,53.0,82.0,-8.0,65.0,2:50,31.0,30.0
-Syncatto,Blossom,15,140.0,85.0,30.0,-5.0,50.0,2:44,2.0,56.0
-T.I.,Dead And Gone,12,135.0,75.0,71.0,-5.0,47.0,5:00,4.0,75.0
-T.I.,Live Your Life,5,160.0,86.0,38.0,-3.0,48.0,5:39,7.0,79.0
-TOKYO’S REVENGE,GOODMORNINGTOKYO!,2,125.0,54.0,91.0,-8.0,66.0,2:30,4.0,1.0
-Tai Verdes,Let's go to Hell,20,128.0,80.0,78.0,-5.0,91.0,2:32,14.0,53.0
-Tai Verdes,Stuck in the Middle,2,120.0,43.0,84.0,-9.0,76.0,3:16,57.0,0.0
-Tai Verdes,sheluvme,4,83.0,68.0,76.0,-5.0,72.0,2:31,50.0,55.0
-Tainy,mañana,12,92.0,66.0,79.0,-6.0,8.0,2:55,75.0,70.0
-Taio Cruz,Break Your Heart,9,122.0,90.0,67.0,-5.0,62.0,3:06,0.0,72.0
-Taio Cruz,Dynamite,18,120.0,80.0,75.0,-3.0,82.0,3:24,0.0,76.0
-Taio Cruz,Higher,12,128.0,90.0,53.0,-4.0,56.0,3:08,3.0,48.0
-Tate McRae,I know love (feat. The Kid LAROI),36,180.0,74.0,56.0,-4.0,47.0,2:36,2.0,80.0
-Tate McRae,I know love (feat. The Kid LAROI),36,180.0,74.0,56.0,-4.0,47.0,2:36,2.0,64.0
-Tate McRae,Purple lace bra,26,145.0,76.0,50.0,-3.0,41.0,3:11,35.0,72.0
-Tate McRae,bloodonmyhands (feat. Flo Milli),28,72.0,70.0,57.0,-5.0,35.0,2:42,30.0,75.0
-Tate McRae,exes,39,137.0,57.0,82.0,-7.0,61.0,2:39,17.0,86.0
-Tate McRae,feel like shit,12,145.0,38.0,51.0,-7.0,16.0,3:24,52.0,1.0
-Tate McRae,go away,71,106.0,44.0,56.0,-9.0,15.0,3:34,65.0,63.0
-Tate McRae,greedy,36,111.0,73.0,75.0,-3.0,82.0,2:12,26.0,91.0
-Tate McRae,i'm so gone,39,92.0,46.0,83.0,-8.0,32.0,2:26,19.0,58.0
-Tate McRae,lie to me,5,138.0,39.0,64.0,-8.0,5.0,2:57,2.0,59.0
-Tate McRae,r u ok,32,140.0,59.0,67.0,-6.0,33.0,3:06,32.0,0.0
-Tate McRae,rubberband,33,155.0,59.0,64.0,-6.0,43.0,2:28,32.0,1.0
-Tate McRae,she's all i wanna be,69,160.0,64.0,61.0,-5.0,65.0,3:27,1.0,7.0
-Tate McRae,slower,11,105.0,36.0,59.0,-8.0,21.0,3:08,60.0,1.0
-Tate McRae,that way,13,105.0,38.0,45.0,-11.0,33.0,2:55,73.0,80.0
-Tate McRae,that way - with Jeremy Zucker,11,78.0,40.0,39.0,-10.0,36.0,2:54,57.0,56.0
-Tate McRae,uh oh,42,174.0,60.0,63.0,-7.0,37.0,2:50,26.0,76.0
-Tate McRae,what would you do?,12,105.0,63.0,80.0,-6.0,69.0,2:47,30.0,1.0
-Tatsuya Kitani,青のすみか,46,152.0,90.0,48.0,-5.0,64.0,3:16,1.0,73.0
-Teenage Disaster,Takes 2 To Kill Me,5,131.0,95.0,67.0,-4.0,88.0,2:22,1.0,45.0
-Thayne Jasperson,Farmer Refuted,8,78.0,41.0,80.0,-8.0,58.0,1:53,68.0,72.0
-The 1975,Sincerity Is Scary,6,91.0,52.0,65.0,-5.0,47.0,3:46,5.0,63.0
-The Backseat Lovers,Kilby Girl,27,162.0,44.0,33.0,-10.0,23.0,4:42,6.0,81.0
-The Band CAMINO,Less Than I Do,2,77.0,58.0,53.0,-7.0,46.0,3:32,2.0,43.0
-The Cardigans,Lovefool,22,112.0,64.0,70.0,-6.0,89.0,3:14,3.0,84.0
-The Chainsmokers,Do You Mean,5,100.0,66.0,36.0,-10.0,55.0,3:13,13.0,56.0
-The Chainsmokers,Don't Let Me Down,8,160.0,87.0,53.0,-5.0,43.0,3:28,16.0,85.0
-The Chainsmokers,Kanye,1,128.0,61.0,60.0,-7.0,12.0,3:50,0.0,53.0
-The Chainsmokers,Paris - FKYA Remix,4,100.0,68.0,64.0,-6.0,28.0,3:16,0.0,38.0
-The Chainsmokers,Something Just Like This,3,103.0,64.0,62.0,-7.0,45.0,4:07,5.0,91.0
-The Chainsmokers,Takeaway,11,100.0,51.0,53.0,-8.0,35.0,3:30,13.0,73.0
-The Chainsmokers,Who Do You Love,1,140.0,85.0,51.0,-5.0,48.0,3:47,1.0,70.0
-The Haunt,Cigarettes & Feelings,65,142.0,79.0,68.0,-5.0,88.0,3:32,25.0,58.0
-The Kid LAROI,NIGHTS LIKE THIS,24,143.0,76.0,48.0,-5.0,12.0,1:27,1.0,90.0
-The Kid LAROI,NIGHTS LIKE THIS PT 2,5,95.0,63.0,39.0,-7.0,11.0,2:46,0.0,68.0
-The Kid LAROI,SAME THING,6,136.0,66.0,66.0,-5.0,36.0,2:05,2.0,0.0
-The Kid LAROI,STAY (with Justin Bieber),7,170.0,76.0,59.0,-5.0,48.0,2:22,4.0,83.0
-The Living Tombstone,Alastor's Game,65,200.0,90.0,41.0,-5.0,74.0,3:05,1.0,60.0
-The Living Tombstone,Discord,8,105.0,84.0,68.0,-4.0,80.0,3:14,1.0,66.0
-The Living Tombstone,Five Nights at Freddy's,4,103.0,77.0,49.0,-5.0,24.0,2:46,0.0,72.0
-The Living Tombstone,My Ordinary Life,19,176.0,66.0,68.0,-9.0,58.0,3:51,2.0,77.0
-The Lumineers,Ophelia,1,76.0,57.0,66.0,-7.0,57.0,2:40,61.0,0.0
-The Marías,Over the Moon,20,74.0,23.0,68.0,-13.0,39.0,3:03,86.0,73.0
-The Marías,Run Your Mouth,46,111.0,65.0,78.0,-7.0,92.0,2:40,25.0,79.0
-The Neighbourhood,#icanteven (feat. French Montana),34,112.0,63.0,36.0,-9.0,15.0,3:54,11.0,64.0
-The Neighbourhood,Daddy Issues,2,85.0,52.0,59.0,-9.0,34.0,4:20,7.0,87.0
-The Neighbourhood,Fallen Star,11,75.0,55.0,60.0,-6.0,44.0,3:45,7.0,71.0
-The Neighbourhood,R.I.P. 2 My Youth,10,94.0,69.0,35.0,-6.0,18.0,3:25,0.0,66.0
-The Neighbourhood,Reflections,28,114.0,59.0,65.0,-7.0,54.0,4:04,11.0,85.0
-The Neighbourhood,Sweater Weather,5,124.0,81.0,61.0,-3.0,40.0,4:00,5.0,93.0
-The Polar Boys,Nothing Has Changed,24,145.0,77.0,47.0,-6.0,62.0,3:34,2.0,55.0
-The Script,Hall of Fame (feat. will.i.am),2,85.0,87.0,42.0,-4.0,63.0,3:23,7.0,85.0
-The Walters,I Love You So,3,76.0,65.0,57.0,-5.0,47.0,2:40,58.0,90.0
-The Wanted,Glad You Came,10,127.0,84.0,61.0,-5.0,43.0,3:18,6.0,63.0
-The Weeknd,The Hills,16,113.0,56.0,59.0,-7.0,14.0,4:02,7.0,89.0
-The Wombats,Greek Tragedy - Oliver Nelson TikTok Remix,1,112.0,76.0,74.0,-7.0,40.0,5:06,22.0,65.0
-The Wrecks,Infinitely Ordinary,22,82.0,67.0,46.0,-7.0,26.0,2:53,1.0,48.0
-Thousand Foot Krutch,Courtesy Call,14,164.0,64.0,53.0,-5.0,45.0,3:57,0.0,78.0
-Timbaland,If We Ever Meet Again (Featuring Katy Perry),55,126.0,61.0,65.0,-7.0,39.0,4:53,0.0,72.0
-Toby Fox,Fallen Down,11,110.0,66.0,62.0,-13.0,87.0,0:58,80.0,70.0
-Tom Frane,Hold Me Down,3,155.0,60.0,67.0,-7.0,87.0,2:30,13.0,41.0
-Tom Frane,Stray Nights,17,140.0,66.0,69.0,-8.0,89.0,2:17,10.0,58.0
-Tom Frane,Unstable,4,112.0,38.0,78.0,-7.0,43.0,2:37,19.0,47.0
-Tom Misch,Disco Yes,4,123.0,55.0,93.0,-7.0,67.0,4:41,42.0,1.0
-Tom Odell,Another Love,15,119.0,54.0,44.0,-9.0,13.0,4:11,70.0,58.0
-Tom Walker,Something Beautiful (feat. Masked Wolf),10,90.0,75.0,62.0,-5.0,36.0,3:07,19.0,52.0
-Tommy Richman,MILLION DOLLAR BABY,71,138.0,70.0,85.0,-5.0,93.0,2:35,10.0,16.0
-Tony22,Earth Boy,12,134.0,43.0,73.0,-14.0,57.0,3:33,52.0,0.0
-Tory Lanez,The Color Violet,74,105.0,53.0,65.0,-11.0,46.0,3:46,16.0,87.0
-Tory Roads,Enchanted Waterfall,7,155.0,78.0,63.0,-8.0,56.0,3:08,0.0,0.0
-Tove Lo,Habits (Stay High),13,110.0,65.0,73.0,-4.0,35.0,3:29,7.0,78.0
-Train,50 Ways to Say Goodbye,1,140.0,94.0,59.0,-3.0,74.0,4:08,0.0,74.0
-Train,"Hey, Soul Sister",4,97.0,89.0,67.0,-4.0,80.0,3:37,19.0,87.0
-Travie McCoy,Billionaire (feat. Bruno Mars),3,87.0,67.0,63.0,-6.0,66.0,3:31,30.0,74.0
-Travis Scott,TELEKINESIS (feat. SZA & Future),21,83.0,54.0,46.0,-5.0,22.0,5:54,57.0,80.0
-Travis Scott,goosebumps,18,130.0,73.0,84.0,-3.0,43.0,4:04,8.0,87.0
-Travis Scott,sdp interlude,32,108.0,59.0,51.0,-8.0,59.0,3:12,60.0,82.0
-Tristam,Once Again,2,165.0,72.0,20.0,-6.0,33.0,3:40,3.0,47.0
-Troye Sivan,YOUTH,2,92.0,74.0,63.0,-4.0,59.0,3:05,6.0,63.0
-Two Door Cinema Club,Undercover Martyn,12,160.0,87.0,44.0,-5.0,57.0,2:48,0.0,2.0
-Two Door Cinema Club,What You Know,15,139.0,74.0,56.0,-4.0,78.0,3:12,0.0,13.0
-Tyler Shaw,House of Cards,5,129.0,65.0,59.0,-8.0,10.0,3:32,2.0,37.0
-UdieNnx,SOUL,6,115.0,70.0,51.0,-14.0,31.0,1:19,42.0,45.0
-Unclekamo,I'm Fine,16,160.0,46.0,65.0,-9.0,42.0,2:45,20.0,39.0
-Unlike Pluto,8 Legged Dreams,4,118.0,63.0,73.0,-7.0,35.0,3:28,18.0,33.0
-Unlike Pluto,Everything Black,9,98.0,86.0,62.0,-4.0,40.0,3:49,3.0,71.0
-Vaeo,bad bitch shit,1,80.0,87.0,61.0,-5.0,73.0,1:26,35.0,38.0
-Vance Joy,Riptide,5,102.0,73.0,48.0,-7.0,51.0,3:24,43.0,23.0
-Vance Joy,Saturday Sun,10,100.0,86.0,64.0,-4.0,71.0,3:35,48.0,73.0
-Varsity Mac,MOONWALK,37,150.0,71.0,67.0,-9.0,72.0,2:04,59.0,36.0
-Verzache,Needs,14,119.0,60.0,81.0,-8.0,86.0,2:57,19.0,7.0
-Verzache,Talk,1,75.0,34.0,85.0,-11.0,35.0,4:03,72.0,0.0
-Vibezz,Again (sped up) - Remix,6,143.0,31.0,85.0,-13.0,69.0,2:05,68.0,0.0
-Virtual Riot,Everyday,17,160.0,67.0,71.0,-7.0,75.0,3:54,41.0,36.0
-Voda Fuji,Mint Tea,60,166.0,37.0,86.0,-9.0,78.0,2:45,9.0,40.0
-WHALES•TALK,Love Me (When You're Gone),31,90.0,71.0,61.0,-3.0,67.0,2:38,2.0,51.0
-WRLD,Echo,11,150.0,73.0,57.0,-4.0,15.0,3:36,4.0,30.0
-Wallows,Are You Bored Yet? (feat. Clairo),15,120.0,68.0,68.0,-6.0,64.0,2:58,16.0,82.0
-Wallows,Remember When,126,82.0,71.0,50.0,-6.0,51.0,2:35,0.0,74.0
-Wallows,Sidelines,1,105.0,66.0,64.0,-6.0,81.0,3:01,0.0,53.0
-Warren Hue,"I NEED U, IN THE SUMMERTIME",10,150.0,85.0,72.0,-4.0,98.0,2:38,66.0,40.0
-Waterparks,Telephone,54,85.0,95.0,60.0,-3.0,87.0,2:34,3.0,54.0
-We Three,Sara,11,110.0,56.0,71.0,-10.0,35.0,3:31,68.0,60.0
-Weeekly,After School,9,164.0,93.0,63.0,-2.0,74.0,3:25,1.0,66.0
-Weston Estate,Pears,23,82.0,60.0,61.0,-6.0,19.0,2:22,53.0,53.0
-Weston Estate,Silence,76,175.0,48.0,35.0,-10.0,18.0,2:13,79.0,46.0
-Weston Estate,So Good,62,127.0,58.0,80.0,-6.0,79.0,2:26,17.0,58.0
-Weston Estate,Stoked,25,133.0,65.0,78.0,-6.0,79.0,3:09,13.0,33.0
-Whethan,Clouds (feat. The Wombats),13,160.0,71.0,57.0,-6.0,43.0,2:48,0.0,44.0
-Whethan,Freefall (feat. Oliver Tree),14,127.0,67.0,56.0,-7.0,81.0,2:35,1.0,47.0
-Why Don't We,8 Letters,10,89.0,48.0,61.0,-6.0,26.0,3:10,65.0,81.0
-Why Don't We,Can’t You See,1,102.0,47.0,44.0,-5.0,38.0,3:35,34.0,44.0
-Why Don't We,Fallin’ (Adrenaline),9,134.0,90.0,61.0,-5.0,23.0,3:37,1.0,64.0
-Why Don't We,Friends,4,97.0,70.0,87.0,-5.0,63.0,3:34,24.0,47.0
-Why Don't We,Hard,2,148.0,63.0,55.0,-5.0,32.0,3:16,24.0,44.0
-Why Don't We,Hooked,5,180.0,62.0,62.0,-5.0,35.0,3:25,9.0,64.0
-Why Don't We,I Don't Belong In This Club,8,115.0,54.0,80.0,-6.0,16.0,3:43,2.0,0.0
-Why Don't We,I Still Do,54,114.0,74.0,81.0,-6.0,57.0,2:27,8.0,45.0
-Why Don't We,In Too Deep,10,152.0,44.0,66.0,-7.0,25.0,3:15,26.0,52.0
-Why Don't We,Lucid Dreams - Recorded at Spotify Studios NYC,5,82.0,27.0,40.0,-10.0,61.0,2:45,91.0,38.0
-Why Don't We,M.I.A.,3,105.0,59.0,90.0,-6.0,76.0,3:04,14.0,40.0
-Why Don't We,Taking You,2,102.0,70.0,70.0,-7.0,26.0,2:35,0.0,43.0
-Why Don't We,Talk,9,120.0,70.0,80.0,-5.0,80.0,3:10,6.0,59.0
-Why Don't We,Trust Fund Baby,5,164.0,79.0,62.0,-3.0,59.0,3:04,6.0,63.0
-Why Don't We,Unbelievable,4,130.0,66.0,53.0,-7.0,68.0,3:09,11.0,57.0
-Why Don't We,What Am I,2,164.0,65.0,61.0,-5.0,37.0,3:05,7.0,60.0
-Wilbur Soot,Jubilee Line,1,150.0,25.0,41.0,-15.0,22.0,3:06,97.0,53.0
-Will Connolly,More Than Survive,3,146.0,47.0,51.0,-8.0,46.0,8:01,69.0,45.0
-Will Joseph Cook,Be Around Me,1,82.0,70.0,75.0,-5.0,81.0,3:01,8.0,0.0
-Willie Shaw,Needed Somebody,1,101.0,83.0,65.0,-4.0,61.0,3:09,2.0,34.0
-Wiz Khalifa,See You Again (feat. Charlie Puth),3,80.0,48.0,69.0,-8.0,28.0,3:50,37.0,85.0
-WizTheMc,All My Friends Are Stoned,11,122.0,63.0,79.0,-4.0,94.0,2:39,9.0,0.0
-WizTheMc,For a Minute,53,160.0,78.0,71.0,-6.0,83.0,1:49,3.0,0.0
-WizTheMc,On My Mind,9,146.0,55.0,79.0,-8.0,89.0,2:53,28.0,0.0
-WizTheMc,When I Get Lonely,39,160.0,79.0,63.0,-7.0,52.0,2:21,27.0,0.0
-XXXTENTACION,Jocelyn Flores,2,134.0,39.0,87.0,-9.0,44.0,1:59,47.0,82.0
-YOASOBI,夜に駆ける,7,130.0,87.0,67.0,-5.0,79.0,4:21,0.0,72.0
-Young Money,BedRock,20,148.0,67.0,73.0,-6.0,55.0,4:48,10.0,73.0
-Young the Giant,Cough Syrup,5,129.0,72.0,53.0,-7.0,23.0,4:10,3.0,75.0
-Yoza,Pretty Lies,62,144.0,65.0,62.0,-6.0,79.0,2:14,23.0,0.0
-Yung Gravy,C’est La Vie (with bbno$ & Rich Brian),24,142.0,81.0,89.0,-4.0,76.0,2:40,6.0,74.0
-Zac Efron,Rewrite The Stars,7,125.0,62.0,68.0,-7.0,28.0,3:37,7.0,75.0
-Zac Greer,crazy,31,100.0,40.0,69.0,-6.0,51.0,2:37,22.0,0.0
-Zach Hood,13 Missed Calls,14,130.0,72.0,64.0,-6.0,52.0,3:30,45.0,49.0
-Zach Hood,I Miss My Friends,40,108.0,59.0,68.0,-5.0,54.0,3:17,52.0,33.0
-Zamir,on the move,37,96.0,54.0,70.0,-7.0,34.0,3:43,49.0,49.0
-Zara Larsson,Never Forget You,1,146.0,73.0,58.0,-6.0,28.0,3:33,0.0,76.0
-Zedd,Clarity,24,128.0,78.0,51.0,-3.0,18.0,4:31,4.0,81.0
-Zedd,Spectrum,13,130.0,80.0,61.0,-4.0,41.0,4:03,1.0,67.0
-Zedd,Stay,3,102.0,62.0,69.0,-5.0,54.0,3:30,25.0,81.0
-Zeph,friends or not,7,83.0,63.0,41.0,-7.0,44.0,3:13,11.0,38.0
-Ziv Zaifman,A Million Dreams,1,55.0,31.0,27.0,-12.0,10.0,4:29,24.0,77.0
-Zoe Wees,Control,4,114.0,47.0,60.0,-5.0,7.0,3:51,64.0,73.0
-adan diaz,black & mild,9,108.0,83.0,75.0,-8.0,77.0,2:16,13.0,33.0
-bbno$,1-800,12,132.0,97.0,66.0,-3.0,85.0,3:27,2.0,80.0
-bbno$,antidepressants,9,142.0,95.0,82.0,-4.0,63.0,1:59,0.0,38.0
-bbno$,bag or die,44,106.0,66.0,81.0,-7.0,28.0,1:58,21.0,65.0
-bbno$,black eyed pees,24,112.0,45.0,97.0,-6.0,63.0,2:32,3.0,48.0
-bbno$,check,51,134.0,92.0,73.0,-4.0,96.0,2:02,1.0,30.0
-bbno$,help herself,20,168.0,85.0,61.0,-8.0,48.0,3:09,62.0,66.0
-bbno$,i see london i see france,40,117.0,72.0,83.0,-6.0,87.0,2:33,1.0,67.0
-bbno$,piccolo,47,100.0,87.0,82.0,-3.0,63.0,2:00,2.0,60.0
-bbno$,sorry,19,166.0,86.0,64.0,-6.0,77.0,2:48,49.0,40.0
-bbno$,top gun,7,160.0,88.0,57.0,-5.0,78.0,2:21,3.0,62.0
-bbno$,two,80,128.0,88.0,86.0,-5.0,89.0,2:15,1.0,16.0
-beabadoobee,A Night To Remember,22,115.0,62.0,73.0,-8.0,57.0,3:53,50.0,78.0
-beabadoobee,Cologne,26,130.0,80.0,55.0,-4.0,88.0,2:45,0.0,71.0
-bennytheghost,Lying To Myself,14,100.0,67.0,57.0,-7.0,61.0,3:28,17.0,37.0
-bennytheghost,Papercut,4,140.0,52.0,60.0,-8.0,35.0,3:13,52.0,39.0
-bennytheghost,Tightrope,16,141.0,68.0,68.0,-5.0,70.0,2:21,0.0,36.0
-blackbear,gfy (with Machine Gun Kelly),29,121.0,73.0,74.0,-3.0,38.0,2:53,3.0,1.0
-blackbear,hot girl bummer,1,130.0,56.0,78.0,-7.0,68.0,3:05,13.0,4.0
-blackbear,i feel bad,1,144.0,79.0,64.0,-3.0,92.0,2:55,2.0,0.0
-blackbear,queen of broken hearts,2,97.0,71.0,72.0,-6.0,83.0,2:51,1.0,0.0
-brakence,5g,39,138.0,62.0,57.0,-7.0,71.0,3:30,24.0,56.0
-brakence,bugging!,49,90.0,59.0,74.0,-8.0,76.0,3:17,29.0,54.0
-brakence,cbd,78,104.0,47.0,64.0,-8.0,64.0,2:39,18.0,50.0
-brakence,deepfake,89,135.0,42.0,41.0,-9.0,20.0,5:31,24.0,58.0
-brakence,dropout,60,141.0,27.0,75.0,-11.0,63.0,3:21,45.0,47.0
-brakence,dropout (w/ blackbear),7,141.0,32.0,70.0,-11.0,76.0,2:47,21.0,49.0
-brakence,fuckboy,19,147.0,61.0,73.0,-8.0,80.0,2:38,37.0,0.0
-brakence,intellectual greed,77,175.0,58.0,46.0,-8.0,32.0,3:30,11.0,54.0
-brakence,stung,29,99.0,53.0,66.0,-8.0,45.0,5:35,8.0,49.0
-brakence,venus fly trap,16,148.0,76.0,41.0,-7.0,65.0,4:56,57.0,41.0
-charlieonnafriday,Enough,34,140.0,54.0,75.0,-8.0,24.0,3:05,22.0,64.0
-d4vd,Atomic Land,18,105.0,55.0,46.0,-8.0,30.0,4:07,22.0,57.0
-d4vd,Remember Me (Intro) (from the series Arcane League of Legends),15,111.0,39.0,37.0,-12.0,15.0,1:40,45.0,49.0
-d4vd,Remember Me (from the series Arcane League of Legends),114,131.0,59.0,48.0,-8.0,37.0,2:02,13.0,3.0
-d4vd,Romantic Homicide,7,132.0,54.0,57.0,-11.0,22.0,2:13,45.0,89.0
-dacelynn,tell me what you want,1,122.0,63.0,57.0,-9.0,53.0,2:35,11.0,0.0
-eaJ,Car Crash,59,125.0,68.0,68.0,-7.0,26.0,3:07,1.0,0.0
-emma løv,Friends,21,152.0,71.0,67.0,-7.0,87.0,2:51,27.0,47.0
-ericdoa,back n forth,167,150.0,87.0,74.0,-3.0,88.0,2:10,4.0,44.0
-ericdoa,fantasize,60,103.0,54.0,71.0,-7.0,55.0,2:31,1.0,57.0
-ericdoa,fool4love,179,140.0,79.0,64.0,-6.0,44.0,2:09,1.0,48.0
-ericdoa,kickstand,23,126.0,71.0,76.0,-6.0,46.0,2:10,8.0,0.0
-ericdoa,ocd,45,124.0,66.0,67.0,-6.0,63.0,2:09,0.0,45.0
-ericdoa,thingsudo2me,68,82.0,69.0,65.0,-10.0,50.0,2:25,19.0,41.0
-fun.,Some Nights,3,108.0,74.0,67.0,-7.0,39.0,4:37,2.0,72.0
-fun.,We Are Young (feat. Janelle Monáe),5,184.0,64.0,38.0,-6.0,74.0,4:11,2.0,56.0
-gianni & kyle,5 shots,2,92.0,45.0,92.0,-6.0,48.0,3:02,12.0,0.0
-gianni & kyle,dangerous,1,76.0,55.0,61.0,-8.0,28.0,2:27,32.0,0.0
-gianni & kyle,do u even miss me at all?,9,100.0,52.0,82.0,-7.0,45.0,2:58,38.0,55.0
-gianni & kyle,how u get,4,102.0,66.0,87.0,-5.0,61.0,3:01,38.0,0.0
-gianni & kyle,no games,36,92.0,67.0,74.0,-8.0,69.0,2:50,57.0,0.0
-gianni & kyle,pop a pill,1,162.0,55.0,69.0,-6.0,56.0,3:01,18.0,0.0
-gianni & kyle,the best,1,155.0,48.0,81.0,-7.0,67.0,2:32,41.0,0.0
-girl in red,You Need Me Now? (feat. Sabrina Carpenter),43,144.0,85.0,54.0,-4.0,64.0,3:06,0.0,67.0
-glaive,"even when the sun is dead, will you tell them how hard i tried",86,101.0,46.0,73.0,-4.0,29.0,2:17,43.0,45.0
-grentperez,Cherry Wine,11,105.0,56.0,76.0,-7.0,58.0,2:53,35.0,0.0
-half•alive,The Fall,13,83.0,74.0,66.0,-6.0,55.0,3:07,3.0,58.0
-half•alive,creature,9,113.0,52.0,48.0,-9.0,50.0,5:35,40.0,57.0
-iamnotshane,Maybe My Soulmate Died,50,96.0,49.0,61.0,-10.0,50.0,1:54,8.0,0.0
-iann dior,Live Fast Die Numb,35,170.0,69.0,65.0,-4.0,83.0,2:14,0.0,0.0
-iann dior,emotions,12,81.0,63.0,63.0,-6.0,16.0,2:11,1.0,2.0
-jackwoods,CHOCOLATE100x,60,143.0,61.0,82.0,-9.0,68.0,2:02,26.0,33.0
-khai dreams,Come True,1,125.0,68.0,87.0,-6.0,76.0,3:24,51.0,0.0
-khai dreams,Find My Way,15,98.0,67.0,87.0,-6.0,52.0,2:44,35.0,0.0
-khai dreams,Fireflies,7,96.0,42.0,81.0,-15.0,38.0,2:35,56.0,0.0
-khai dreams,Flowers,175,130.0,65.0,69.0,-6.0,87.0,2:34,17.0,0.0
-khai dreams,Fly Away,14,104.0,53.0,85.0,-7.0,67.0,1:55,40.0,0.0
-khai dreams,Lost in You,2,90.0,61.0,77.0,-12.0,79.0,1:41,33.0,0.0
-khai dreams,Questions,8,115.0,53.0,65.0,-9.0,47.0,1:56,64.0,0.0
-khai dreams,Sunkissed,37,154.0,35.0,77.0,-9.0,79.0,2:06,59.0,0.0
-khai dreams,Travels,1,90.0,84.0,76.0,-4.0,71.0,2:53,53.0,0.0
-lovelytheband,sail away,5,120.0,84.0,74.0,-5.0,96.0,2:59,25.0,55.0
-marc indigo,Us,31,95.0,40.0,79.0,-10.0,67.0,2:19,44.0,0.0
-midwxst,okay (feat. brakence),13,150.0,79.0,52.0,-2.0,68.0,2:34,3.0,41.0
-monte booker,Kolors,1,130.0,40.0,72.0,-11.0,64.0,2:58,26.0,52.0
-mxmtoon,feelings are fatal,17,98.0,17.0,55.0,-16.0,48.0,2:05,91.0,0.0
-mxmtoon,i feel like chet - khai dreams edit,9,145.0,38.0,66.0,-11.0,43.0,2:54,59.0,0.0
-mxmtoon,mona lisa,20,112.0,67.0,70.0,-6.0,73.0,3:10,11.0,0.0
-mxmtoon,prom dress,13,120.0,67.0,56.0,-6.0,42.0,3:18,70.0,2.0
-neoprada,take it,10,108.0,69.0,78.0,-7.0,70.0,2:42,47.0,34.0
-potsu,just friends,3,75.0,30.0,56.0,-17.0,38.0,2:53,93.0,22.0
-potsu,take me there,1,102.0,45.0,69.0,-13.0,53.0,3:10,77.0,0.0
-ptasinski,abolish the IRS,21,150.0,50.0,86.0,-6.0,95.0,2:08,11.0,65.0
-quinnie,touch tank,39,102.0,50.0,66.0,-7.0,51.0,2:59,36.0,0.0
-re6ce,brown eyes*,33,126.0,88.0,47.0,-5.0,57.0,2:43,6.0,59.0
-sammy rash,high school,18,150.0,39.0,78.0,-11.0,88.0,2:26,48.0,46.0
-sammy rash,lead me on,36,79.0,48.0,79.0,-9.0,65.0,2:08,57.0,57.0
-sammy rash,summer&cigarettes,31,122.0,40.0,83.0,-10.0,68.0,1:54,76.0,57.0
-sombr,undressed,30,116.0,89.0,64.0,-4.0,89.0,3:02,14.0,96.0
-soupandreas,morris island,19,174.0,45.0,57.0,-10.0,49.0,1:18,64.0,0.0
-spill tab,Grade A (feat. JAWNY),88,152.0,67.0,72.0,-9.0,74.0,1:47,9.0,49.0
-starfall,tied up,15,75.0,74.0,63.0,-6.0,77.0,2:35,10.0,0.0
-teeawgo,Hijack,55,100.0,52.0,88.0,-5.0,67.0,2:46,27.0,38.0
-teeawgo,I Can Wait,14,103.0,62.0,82.0,-8.0,56.0,3:48,63.0,35.0
-templuv,bleachers,105,150.0,77.0,90.0,-4.0,83.0,2:10,7.0,49.0
-templuv,shy,45,170.0,57.0,58.0,-7.0,80.0,2:29,41.0,32.0
-tobi lou,Berlin/Westside,13,165.0,67.0,41.0,-8.0,22.0,5:53,12.0,30.0
-tobi lou,Darlin',7,110.0,39.0,87.0,-11.0,56.0,3:25,57.0,49.0
-tobi lou,Game Ova,8,172.0,52.0,45.0,-6.0,24.0,4:00,29.0,36.0
-tobi lou,I Was Sad Last Night I'm OK Now,8,121.0,64.0,87.0,-8.0,78.0,3:11,50.0,54.0
-tobi lou,The Blue,60,175.0,31.0,59.0,-11.0,79.0,1:54,44.0,37.0
-tobi lou,Waterboy,9,130.0,68.0,78.0,-6.0,51.0,3:12,9.0,41.0
-tsubi club,burbank house,64,170.0,73.0,65.0,-4.0,94.0,1:42,1.0,0.0
-young friend,PINCH ME,152,113.0,47.0,78.0,-11.0,76.0,2:59,62.0,0.0
-¥$,BURN,65,105.0,89.0,60.0,-6.0,74.0,1:51,2.0,8.0
-¥$,CARNIVAL,38,148.0,81.0,59.0,-6.0,31.0,4:24,19.0,21.0
-¥$,FIELD TRIP,56,122.0,69.0,73.0,-5.0,46.0,2:47,5.0,72.0
+$NOT,Like Me (feat. iann dior),79,104.0,46.0,90.0,-8.0,65.0,2:47,19.0,58.0
+$NOT,Whipski (feat. Lil Skies & Internet Money),98,95.0,55.0,84.0,-8.0,31.0,3:04,27.0,52.0
+24kGoldn,VALENTINO,83,151.0,72.0,75.0,-5.0,52.0,2:59,20.0,67.0
+50 Cent,Many Men (Wish Death),75,109.0,83.0,65.0,-3.0,42.0,4:16,2.0,72.0
+6LACK,Pretty Little Fears (feat. J. Cole),73,192.0,46.0,61.0,-11.0,25.0,4:00,70.0,71.0
+808 DEAD,9 AM in Calabasas,37,125.0,38.0,40.0,-19.0,11.0,4:25,12.0,0.0
+92elm,Overload,94,180.0,33.0,55.0,-9.0,63.0,2:54,78.0,0.0
+92elm,Would You,84,92.0,57.0,67.0,-5.0,69.0,3:12,33.0,24.0
+A L E X,Zeldas Lullaby,91,130.0,34.0,69.0,-17.0,17.0,2:59,85.0,49.0
+A$AP Rocky,Fashion Killa,60,140.0,82.0,80.0,-5.0,81.0,3:56,29.0,82.0
+ADTurnUp,Palace,132,130.0,18.0,72.0,-15.0,46.0,2:44,50.0,1.0
+ADTurnUp,Romantic,80,140.0,47.0,77.0,-11.0,40.0,2:59,3.0,0.0
+Abhi The Nomad,Shine,149,96.0,40.0,86.0,-10.0,85.0,2:40,3.0,31.0
+Adam Jensen,La La Land,106,165.0,67.0,59.0,-6.0,57.0,3:18,0.0,0.0
+Aero Chord,Wanchu Back,71,122.0,88.0,74.0,-5.0,42.0,4:29,17.0,40.0
+Akon,Against The Grain,106,95.0,56.0,77.0,-5.0,36.0,4:04,43.0,0.0
+Akon,Don't Matter,72,125.0,45.0,80.0,-6.0,34.0,4:53,23.0,2.0
+Akon,I Wanna Love You,102,100.0,45.0,87.0,-9.0,37.0,4:07,4.0,0.0
+Akon,Right Now (Na Na Na),101,138.0,87.0,83.0,-4.0,57.0,4:01,27.0,3.0
+Alan Walker,All Falls Down,112,98.0,68.0,66.0,-4.0,66.0,3:19,30.0,38.0
+Alexis Anelli,Guide - Original Mix,101,174.0,78.0,49.0,-5.0,18.0,3:21,27.0,4.0
+Alfonso Peduto,Binary Data IV,62,107.0,54.0,28.0,-12.0,58.0,2:54,98.0,49.0
+Alicia Keys,It's On Again (feat. Kendrick Lamar) - From The Amazing Spider-Man 2 Soundtrack,68,110.0,69.0,65.0,-5.0,49.0,3:50,6.0,61.0
+Alina Baraz,Alone With You,85,125.0,35.0,57.0,-13.0,31.0,3:46,77.0,0.0
+Alina Baraz,Can I,82,201.0,54.0,36.0,-8.0,11.0,3:50,33.0,0.0
+Alina Baraz,Fantasy,95,114.0,75.0,68.0,-6.0,33.0,3:39,35.0,0.0
+Alina Baraz,Floating (feat. Khalid),204,85.0,45.0,66.0,-9.0,58.0,2:54,81.0,2.0
+Alina Baraz,If You Let Me,148,138.0,69.0,61.0,-9.0,47.0,2:15,55.0,0.0
+Alina Baraz,Off the Grid (feat. Khalid),128,84.0,53.0,68.0,-8.0,52.0,3:20,31.0,0.0
+Alina Baraz,Show Me,87,100.0,62.0,53.0,-9.0,22.0,4:13,14.0,0.0
+Amaarae,SAD GIRLZ LUV MONEY Remix (feat. Kali Uchis and Moliy),84,110.0,53.0,86.0,-8.0,31.0,3:25,43.0,1.0
+Aminé,Can’t Decide,106,97.0,66.0,75.0,-7.0,19.0,2:40,6.0,47.0
+Aminé,Caroline,83,120.0,34.0,94.0,-10.0,71.0,3:30,17.0,71.0
+Aminé,Charmander,99,87.0,55.0,71.0,-7.0,60.0,2:12,54.0,55.0
+Aminé,Colors,89,80.0,67.0,69.0,-8.0,74.0,2:47,4.0,42.0
+Aminé,Compensating (feat. Young Thug),175,98.0,62.0,87.0,-5.0,50.0,3:18,29.0,52.0
+Aminé,DR. WHOEVER,42,83.0,33.0,64.0,-11.0,87.0,4:19,64.0,47.0
+Aminé,Dididumduhduh,76,120.0,39.0,94.0,-8.0,41.0,2:26,37.0,40.0
+Aminé,Invincible,60,87.0,60.0,76.0,-4.0,46.0,3:16,14.0,59.0
+Aminé,Mad Funny Freestyle,67,148.0,61.0,83.0,-8.0,79.0,1:42,5.0,44.0
+Aminé,NEO,98,117.0,34.0,98.0,-6.0,61.0,2:04,25.0,44.0
+Aminé,OKWME,80,97.0,62.0,74.0,-7.0,68.0,2:18,28.0,34.0
+Aminé,REDMERCEDES,78,102.0,63.0,82.0,-6.0,60.0,2:50,1.0,52.0
+Aminé,REEL IT IN,70,129.0,34.0,75.0,-9.0,42.0,2:01,7.0,68.0
+Aminé,Sh!t2Luz,74,128.0,68.0,78.0,-5.0,85.0,1:57,25.0,36.0
+Aminé,Spice Girl,88,78.0,46.0,69.0,-8.0,87.0,2:54,39.0,60.0
+Aminé,Twisted!,89,84.0,47.0,87.0,-8.0,67.0,1:58,15.0,38.0
+Aminé,Van Gogh,81,97.0,52.0,81.0,-7.0,72.0,2:20,61.0,37.0
+Aminé,Woodlawn,100,114.0,59.0,78.0,-5.0,82.0,2:23,16.0,50.0
+Aminé,YiPiYaY,101,147.0,59.0,86.0,-5.0,46.0,1:45,10.0,40.0
+Aminé,meant2b,117,150.0,35.0,68.0,-7.0,55.0,2:16,11.0,40.0
+Andora,Euphoria,115,107.0,66.0,79.0,-5.0,79.0,3:28,1.0,43.0
+Andrew Applepie,Supernova,96,102.0,79.0,57.0,-6.0,60.0,3:42,5.0,17.0
+Ant Saunders,Yellow Hearts,103,129.0,44.0,87.0,-9.0,70.0,3:43,18.0,62.0
+Antonio Vivaldi,"The Four Seasons: Concerto No. 4 in F Minor, RV 297 ""L'inverno"" (winter): I. Allegro non molto",25,162.0,25.0,40.0,-18.0,39.0,3:22,82.0,62.0
+Apink,%%(Eung Eung),141,145.0,86.0,65.0,-3.0,68.0,3:28,29.0,51.0
+Apink,Candy,55,107.0,88.0,79.0,-3.0,79.0,3:06,7.0,26.0
+Apink,Dilemma,94,130.0,85.0,65.0,-4.0,43.0,3:29,4.0,46.0
+Apink,Dumhdurum,160,115.0,92.0,65.0,-2.0,69.0,3:28,14.0,54.0
+Apink,FIVE,105,115.0,90.0,66.0,-2.0,79.0,3:12,27.0,40.0
+Apink,I'm so sick,100,124.0,81.0,59.0,-2.0,78.0,3:19,13.0,55.0
+Apink,My oh My,115,90.0,83.0,64.0,-3.0,56.0,3:06,9.0,27.0
+Apink,Withcha,63,129.0,81.0,77.0,-4.0,74.0,3:08,14.0,26.0
+Arcade Player,"Good Night (From ""Pokémon Mystery Dungeon: Explorers of Time/Darkness"")",77,140.0,28.0,62.0,-6.0,57.0,1:36,67.0,21.0
+Arcando,End Of The World,120,78.0,51.0,34.0,-7.0,29.0,2:51,37.0,43.0
+Arctic Monkeys,Do I Wanna Know?,88,85.0,53.0,55.0,-8.0,41.0,4:32,19.0,88.0
+Arctic Monkeys,Why'd You Only Call Me When You're High?,69,92.0,63.0,69.0,-6.0,80.0,2:41,5.0,86.0
+Arden Jones,SMILE,72,168.0,56.0,65.0,-7.0,70.0,2:41,47.0,45.0
+Aries,UR NOT PRECIOUS,95,170.0,68.0,61.0,-5.0,77.0,2:50,13.0,0.0
+Arin Ray,Communication (feat. DRAM),113,107.0,68.0,77.0,-4.0,37.0,3:36,21.0,45.0
+Arin Ray,Reckless,108,174.0,70.0,69.0,-6.0,61.0,3:53,26.0,50.0
+Arizona Zervas,ROXANNE,64,117.0,60.0,62.0,-6.0,46.0,2:44,5.0,76.0
+Ark Patrol,Let Go,128,82.0,44.0,46.0,-10.0,4.0,4:08,67.0,0.0
+Atwood,Careless,92,77.0,76.0,68.0,-5.0,96.0,2:56,14.0,0.0
+Atwood,Gamble,78,120.0,62.0,80.0,-7.0,59.0,3:19,7.0,0.0
+Atwood,Good,80,130.0,53.0,63.0,-9.0,66.0,3:46,52.0,0.0
+Aylin,My Way,113,116.0,38.0,80.0,-7.0,24.0,3:47,52.0,16.0
+BLACKPINK,How You Like That,97,130.0,76.0,81.0,-5.0,34.0,3:03,5.0,78.0
+BLACKPINK,PLAYING WITH FIRE,88,97.0,76.0,71.0,-4.0,68.0,3:17,4.0,76.0
+BOY $COUT GATSBY,Dundee!,59,130.0,71.0,91.0,-7.0,82.0,2:29,33.0,0.0
+Baby Keem,HONEST,84,79.0,54.0,68.0,-9.0,37.0,2:53,40.0,78.0
+Baby Keem,first order of business,98,132.0,31.0,96.0,-8.0,58.0,2:49,6.0,56.0
+Baby Keem,lost souls,101,170.0,31.0,69.0,-8.0,20.0,4:30,43.0,50.0
+Bad Bunny,MIA (feat. Drake),32,97.0,54.0,82.0,-6.0,16.0,3:30,1.0,9.0
+Bad Meets Evil,Fast Lane,67,119.0,87.0,62.0,-4.0,34.0,4:10,4.0,71.0
+Bazzi,Crazy,102,109.0,69.0,84.0,-3.0,58.0,2:25,3.0,46.0
+Bazzi,Why,57,113.0,67.0,68.0,-7.0,54.0,2:28,35.0,70.0
+Benj Heard,Having a Good Day,65,95.0,70.0,68.0,-4.0,72.0,3:07,4.0,27.0
+Besomage,Don't You Dare,101,120.0,78.0,69.0,-5.0,33.0,2:13,8.0,6.0
+Beyoncé,Sweet Dreams,113,122.0,83.0,69.0,-6.0,79.0,3:28,9.0,66.0
+Big Gigantic,Friends,74,95.0,83.0,67.0,-4.0,67.0,3:58,19.0,36.0
+Big Sean,Wolves (feat. Post Malone),84,160.0,68.0,72.0,-5.0,33.0,3:20,10.0,67.0
+Black Eyed Peas,GIRL LIKE ME,82,124.0,49.0,97.0,-9.0,31.0,3:43,2.0,80.0
+Black Eyed Peas,Just Can’t Get Enough,122,94.0,63.0,66.0,-9.0,26.0,3:39,19.0,83.0
+Black Eyed Peas,Meet Me Halfway,97,130.0,63.0,80.0,-7.0,40.0,4:44,0.0,2.0
+Black Eyed Peas,Rock That Body,101,125.0,91.0,72.0,-6.0,84.0,4:29,2.0,1.0
+Black Eyed Peas,eXplosion,83,105.0,70.0,87.0,-9.0,60.0,4:00,2.0,45.0
+BlackearacheXD,"Like A Dream Come True (From ""Persona 4"")",91,150.0,70.0,27.0,-8.0,52.0,4:08,0.0,0.0
+Boney M.,Sunny,82,122.0,83.0,64.0,-9.0,85.0,4:01,9.0,0.0
+Brandyn Burnette,Hands Down,69,115.0,63.0,83.0,-8.0,83.0,3:04,13.0,34.0
+Breakbot,Be Mine Tonight,80,116.0,66.0,75.0,-6.0,73.0,2:50,13.0,45.0
+Breakbot,Get Lost,91,120.0,47.0,82.0,-8.0,69.0,4:08,14.0,41.0
+Breathe Carolina,Blackout,100,123.0,82.0,66.0,-5.0,80.0,3:30,1.0,55.0
+Brian the Sun,HEROES,112,99.0,94.0,53.0,-4.0,57.0,3:01,1.0,0.0
+Bronze,Orange Road (with YUKIKA),51,111.0,96.0,69.0,-2.0,59.0,4:30,15.0,33.0
+Bronze,With The Star,104,105.0,76.0,72.0,-6.0,58.0,3:33,20.0,36.0
+Bruno Mars,That's What I Like,87,134.0,56.0,85.0,-5.0,86.0,3:27,1.0,88.0
+Bryce Vine,Drew Barrymore,47,152.0,57.0,76.0,-7.0,26.0,3:11,46.0,60.0
+Bryson Tiller,Don't,87,97.0,36.0,77.0,-6.0,19.0,3:18,22.0,85.0
+Bryson Tiller,Open Interlude,126,119.0,45.0,47.0,-12.0,40.0,2:42,71.0,54.0
+Bryson Tiller,Run Me Dry,101,194.0,76.0,65.0,-9.0,60.0,2:49,39.0,61.0
+Burna Boy,Last Last,67,88.0,56.0,80.0,-4.0,55.0,2:52,13.0,3.0
+C418,Aria Math,125,168.0,46.0,52.0,-13.0,54.0,5:10,75.0,70.0
+C418,Chris,150,93.0,20.0,56.0,-16.0,7.0,1:28,89.0,60.0
+CHUNG HA,Dream of You (with R3HAB),91,117.0,74.0,66.0,-4.0,62.0,3:13,3.0,0.0
+CRWNS,Favorite Side (feat. Brando),93,126.0,81.0,77.0,-4.0,41.0,3:54,7.0,1.0
+Calvin Harris,"Feels (feat. Pharrell Williams, Katy Perry & Big Sean)",82,101.0,75.0,89.0,-3.0,87.0,3:43,6.0,83.0
+Calvin Harris,Flashback,84,128.0,95.0,27.0,-6.0,16.0,3:48,0.0,58.0
+Calvin Harris,"Holiday (feat. Snoop Dogg, John Legend & Takeoff)",131,104.0,77.0,84.0,-2.0,59.0,2:50,47.0,48.0
+Calvin Harris,Rollin (feat. Future & Khalid),74,92.0,76.0,75.0,-5.0,66.0,4:33,45.0,67.0
+Calvin Harris,Slide (feat. Frank Ocean & Migos),75,104.0,80.0,74.0,-3.0,51.0,3:51,50.0,80.0
+Capital Cities,Kangaroo Court,89,100.0,58.0,76.0,-5.0,98.0,3:43,1.0,3.0
+Cash Cash,Overtime - Vicetone Remix Edit,82,126.0,88.0,58.0,-2.0,42.0,3:23,1.0,27.0
+Cassie,Long Way 2 Go,93,105.0,66.0,59.0,-8.0,68.0,3:41,6.0,81.0
+Checo,Stardust (Baby Tiger),8,110.0,89.0,86.0,-4.0,96.0,3:14,1.0,0.0
+Childish Gambino,3005,77,83.0,45.0,66.0,-7.0,66.0,3:54,11.0,11.0
+Childish Gambino,Me and Your Mama,71,118.0,43.0,55.0,-13.0,24.0,6:19,1.0,2.0
+Chris Brown,Kiss Kiss (feat. T-Pain),83,140.0,66.0,73.0,-3.0,55.0,4:11,5.0,78.0
+Christofi,Higher,115,122.0,80.0,66.0,-4.0,61.0,4:08,1.0,11.0
+Christopher Blake,Thoughts,97,120.0,59.0,73.0,-10.0,39.0,4:12,92.0,22.0
+Christopher Martin,Paper Loving,84,178.0,62.0,63.0,-5.0,88.0,3:33,9.0,60.0
+City Girl,Wii Date,142,155.0,47.0,77.0,-10.0,59.0,2:58,24.0,40.0
+Claire Rosinkranz,Frankenstein,92,120.0,75.0,83.0,-6.0,88.0,3:22,13.0,59.0
+Claire Rosinkranz,don't miss me,102,105.0,73.0,80.0,-5.0,82.0,2:04,79.0,58.0
+Clairo,Pretty Girl,138,112.0,61.0,93.0,-4.0,70.0,2:58,59.0,76.0
+Clairo,Sofia,95,113.0,62.0,74.0,-10.0,64.0,3:08,60.0,77.0
+Clarx,Bones,77,118.0,99.0,64.0,-4.0,35.0,3:01,0.0,0.0
+Clean Bandit,Extraordinary (feat. Sharna Bass),92,127.0,83.0,72.0,-5.0,12.0,4:17,17.0,17.0
+Clean Bandit,Higher (feat. iann dior),99,104.0,74.0,72.0,-5.0,54.0,3:24,34.0,53.0
+Cody・Lee(李),我愛你,129,130.0,66.0,52.0,-4.0,83.0,4:56,3.0,51.0
+Coldplay,Adventure of a Lifetime,107,112.0,92.0,64.0,-4.0,53.0,4:24,0.0,87.0
+Coldplay,Hymn for the Weekend,125,90.0,69.0,49.0,-6.0,41.0,4:18,21.0,86.0
+Coldplay,Princess of China,112,85.0,69.0,42.0,-6.0,24.0,3:59,0.0,71.0
+Cosmo's Midnight,Confidence (feat. Woodes),110,102.0,61.0,59.0,-9.0,20.0,4:29,34.0,23.0
+Cosmo's Midnight,History,136,105.0,45.0,76.0,-10.0,45.0,3:28,3.0,38.0
+Cosmo's Midnight,Titanic,110,102.0,75.0,73.0,-6.0,72.0,3:06,17.0,34.0
+Crissy Criss,Light You Up,92,174.0,94.0,41.0,-1.0,30.0,4:10,1.0,0.0
+Crypto,...Baby One More Time,109,186.0,65.0,61.0,-7.0,40.0,2:30,15.0,33.0
+Cécile Corbel,Arrietty's Song - Instrumental Version,122,129.0,41.0,61.0,-12.0,49.0,3:32,52.0,51.0
+DJ Snake,"Fuego (with Sean Paul & Anitta, feat. Tainy)",84,105.0,86.0,78.0,-6.0,61.0,3:15,2.0,57.0
+DJ Snake,Loco Contigo (feat. J. Balvin & Tyga),56,96.0,76.0,83.0,-3.0,37.0,3:05,28.0,77.0
+DUSTCELL,SOPPY,66,125.0,80.0,74.0,-6.0,10.0,3:20,6.0,0.0
+DVBBS,IDWK,103,115.0,85.0,72.0,-6.0,41.0,3:00,0.0,0.0
+DVBBS,Loyal,119,110.0,88.0,65.0,-5.0,52.0,2:43,2.0,0.0
+Daniel Caesar,Get You (feat. Kali Uchis),131,74.0,29.0,66.0,-9.0,36.0,4:38,42.0,36.0
+Dankmus.,Dissin Your Fly Girl,96,110.0,89.0,81.0,-11.0,70.0,1:29,59.0,28.0
+David Guetta,She Wolf (Falling to Pieces) [feat. Sia],97,130.0,86.0,49.0,-3.0,39.0,3:43,8.0,69.0
+David Karsten,"Lake Theme (From ""Pokémon Diamond and Pearl"")",82,180.0,34.0,37.0,-14.0,25.0,4:28,73.0,33.0
+Deadfish,broken,111,88.0,66.0,54.0,-5.0,11.0,2:40,31.0,22.0
+Deathbrain,my room is upside down,86,141.0,86.0,49.0,-8.0,47.0,2:30,22.0,21.0
+Deathbrain,reimagined voices,90,132.0,92.0,37.0,-8.0,34.0,2:58,43.0,12.0
+Defqwop,Into the Ether,145,90.0,77.0,64.0,-7.0,17.0,4:21,14.0,0.0
+Delanie,Let You Go,143,91.0,55.0,73.0,-7.0,74.0,3:14,17.0,0.0
+Delanie,Marionette,135,174.0,33.0,71.0,-9.0,75.0,2:51,14.0,17.0
+Delta Heavy,Take Me Home,8,89.0,90.0,43.0,-2.0,27.0,3:52,0.0,0.0
+Destiny Rogers,North$ide,117,134.0,56.0,72.0,-6.0,63.0,2:42,8.0,37.0
+Diana Goldberg,FYI,82,86.0,50.0,71.0,-7.0,79.0,3:11,5.0,24.0
+Diana Ross,Thank You,104,99.0,82.0,71.0,-2.0,77.0,3:45,22.0,33.0
+Diddy - Dirty Money,Coming Home,58,168.0,84.0,39.0,-2.0,23.0,3:59,16.0,67.0
+Dion Timmer,Shiawase,77,75.0,95.0,61.0,-2.0,35.0,3:38,4.0,55.0
+Disco Killerz,Stellar - Morgan Page Remix,125,128.0,92.0,52.0,0.0,22.0,3:30,4.0,30.0
+Doja Cat,Boss Bitch,91,126.0,96.0,71.0,-5.0,57.0,2:14,13.0,77.0
+Doja Cat,Cookie Jar,73,148.0,86.0,72.0,-3.0,47.0,3:19,0.0,47.0
+Doja Cat,Cyber Sex,63,131.0,66.0,92.0,-6.0,82.0,2:46,32.0,66.0
+Doja Cat,Juicy,78,170.0,70.0,77.0,-3.0,43.0,3:20,8.0,59.0
+Doja Cat,Kiss Me More (feat. SZA),137,111.0,70.0,76.0,-4.0,74.0,3:29,24.0,16.0
+Doja Cat,Like That (feat. Gucci Mane),68,106.0,50.0,88.0,-6.0,41.0,2:43,24.0,72.0
+Doja Cat,Say So,58,111.0,67.0,79.0,-5.0,78.0,3:58,26.0,77.0
+Doja Cat,Shine,93,108.0,63.0,56.0,-6.0,29.0,2:40,42.0,53.0
+Doja Cat,So High,59,132.0,57.0,65.0,-6.0,66.0,3:22,13.0,78.0
+Doja Cat,Streets - Disclosure Remix,76,118.0,70.0,70.0,-7.0,41.0,4:14,39.0,51.0
+Doja Cat,Wine Pon You (feat. Konshens),121,95.0,44.0,80.0,-8.0,14.0,3:39,30.0,77.0
+Doja Cat,Woman,132,108.0,76.0,82.0,-4.0,88.0,2:53,9.0,82.0
+Don Toliver,No Idea,145,128.0,63.0,65.0,-6.0,35.0,2:34,52.0,82.0
+Don Toliver,Run Up,135,104.0,72.0,55.0,-6.0,33.0,3:02,7.0,43.0
+Drake,Best I Ever Had,111,162.0,89.0,43.0,-3.0,61.0,4:19,10.0,57.0
+Drake,Find Your Love,128,96.0,61.0,63.0,-6.0,74.0,3:29,2.0,63.0
+Drake,Forever,52,104.0,91.0,46.0,-2.0,54.0,5:58,25.0,73.0
+Drake,Headlines,108,152.0,57.0,64.0,-7.0,43.0,3:56,37.0,37.0
+Drake,"Hold On, We're Going Home",95,100.0,41.0,77.0,-7.0,29.0,3:48,0.0,78.0
+Drake,Laugh Now Cry Later (feat. Lil Durk),118,134.0,52.0,76.0,-9.0,52.0,4:21,24.0,78.0
+Drake,Make Me Proud,92,132.0,49.0,68.0,-10.0,36.0,3:40,0.0,69.0
+Drake,Over,88,100.0,85.0,33.0,-6.0,43.0,3:54,1.0,64.0
+Drake,Pain 1993 (with Playboi Carti),142,77.0,37.0,83.0,-6.0,12.0,2:29,16.0,74.0
+Drake,Passionfruit,120,112.0,46.0,81.0,-11.0,36.0,4:59,26.0,87.0
+Drake,Toosie Slide,77,82.0,45.0,83.0,-10.0,84.0,4:07,32.0,71.0
+DripReport,Skechers,100,100.0,33.0,90.0,-10.0,27.0,1:46,26.0,66.0
+Dropout,My Muse,115,150.0,69.0,36.0,-4.0,36.0,4:12,58.0,24.0
+Dua Lipa,Levitating (feat. DaBaby),87,103.0,83.0,70.0,-4.0,92.0,3:23,1.0,69.0
+Dwebby,Hands On Me,89,180.0,57.0,51.0,-7.0,65.0,3:59,39.0,12.0
+Dxrk ダーク,CLOUD,79,121.0,83.0,76.0,-8.0,84.0,2:55,70.0,47.0
+Dxrk ダーク,Cyanide,84,130.0,25.0,90.0,-14.0,53.0,2:57,66.0,38.0
+Dxrk ダーク,R34,95,109.0,81.0,75.0,-5.0,14.0,2:12,37.0,40.0
+Dynoro,In My Mind,74,126.0,77.0,69.0,-5.0,16.0,3:05,18.0,80.0
+EVAN GIIA,DRIP,83,125.0,51.0,73.0,-9.0,22.0,2:52,18.0,18.0
+EVAN GIIA,Encore,69,75.0,55.0,55.0,-7.0,8.0,3:18,15.0,24.0
+"Earth, Wind & Fire",Let's Groove,88,125.0,65.0,87.0,-9.0,90.0,5:39,12.0,82.0
+Egozi,Jell-O,64,110.0,59.0,78.0,-6.0,68.0,3:54,2.0,33.0
+Eli Noir,Wonder Why,100,96.0,64.0,84.0,-4.0,90.0,3:26,17.0,37.0
+Eminem,No Love,58,129.0,93.0,52.0,-3.0,33.0,5:00,12.0,72.0
+Eminem,Talkin’ 2 Myself,79,180.0,96.0,42.0,-2.0,49.0,5:00,8.0,57.0
+Emotional Oranges,Personal,88,100.0,52.0,83.0,-7.0,57.0,3:45,10.0,51.0
+Emotional Oranges,She Got A Man,114,122.0,51.0,77.0,-7.0,88.0,2:46,32.0,16.0
+Emotional Oranges,West Coast Love,115,92.0,65.0,70.0,-6.0,59.0,3:35,1.0,69.0
+Estelle,American Boy,93,118.0,73.0,73.0,-3.0,51.0,4:45,17.0,6.0
+Eve,Dramaturgy,76,149.0,90.0,59.0,-2.0,71.0,3:58,2.0,64.0
+Exyl,Ping! 2,135,120.0,80.0,65.0,-4.0,18.0,3:07,17.0,0.0
+FKJ,Skyline,80,148.0,42.0,70.0,-10.0,30.0,4:10,62.0,57.0
+FKJ,Vibin' Out,92,89.0,17.0,41.0,-11.0,21.0,5:12,85.0,61.0
+Far East Movement,Rocketeer,162,96.0,85.0,66.0,-6.0,36.0,3:31,18.0,71.0
+Feder,Lordly (feat. Alex Aiono),61,120.0,71.0,72.0,-6.0,42.0,3:16,8.0,53.0
+Fergie,Clumsy,61,184.0,56.0,73.0,-4.0,45.0,4:00,19.0,67.0
+Fergie,Glamorous,117,131.0,76.0,81.0,-6.0,63.0,4:07,29.0,73.0
+Fergie,L.A.LOVE (la la) [feat. YG],56,101.0,48.0,51.0,-7.0,30.0,3:32,2.0,3.0
+Flavio C.,Filthy Flying Cat,72,151.0,87.0,53.0,-4.0,32.0,3:33,2.0,0.0
+Fliqa,Bout U,73,96.0,49.0,68.0,-10.0,18.0,3:50,52.0,14.0
+Floyd Fuji,GELATO,102,88.0,73.0,50.0,-7.0,44.0,2:04,8.0,0.0
+Flux Pavilion,Daydreamer (feat. Example) - Dillon Francis Remix,75,112.0,88.0,68.0,-5.0,35.0,4:39,1.0,19.0
+Fly Project,Toca Toca,92,126.0,61.0,91.0,-5.0,93.0,2:46,2.0,70.0
+Forrest.,Be Honest,71,90.0,68.0,51.0,-6.0,53.0,3:12,32.0,32.0
+Forrest.,Rainbows,81,130.0,80.0,82.0,-5.0,70.0,3:13,30.0,31.0
+French Horn Rebellion,Feel A Little Love - NeZoomie Remix,92,119.0,73.0,44.0,-4.0,25.0,4:01,1.0,3.0
+French Montana,Unforgettable,57,98.0,77.0,73.0,-5.0,73.0,3:54,3.0,86.0
+Friday Night Plans,Plastic Love,103,104.0,62.0,83.0,-9.0,86.0,4:36,64.0,55.0
+G-Eazy,Hate The Way (feat. blackbear),132,82.0,87.0,57.0,-4.0,36.0,3:34,7.0,53.0
+Gareth.T,boyfriend material,106,145.0,45.0,79.0,-8.0,91.0,2:30,45.0,45.0
+Geoxor,Dead,102,124.0,94.0,80.0,-3.0,59.0,3:37,0.0,36.0
+Geoxor,Euphoria,75,110.0,94.0,77.0,-3.0,33.0,3:02,0.0,0.0
+Geoxor,Gloom,76,93.0,53.0,74.0,-11.0,20.0,2:45,62.0,40.0
+Geoxor,Heal Her,90,160.0,79.0,64.0,-3.0,43.0,4:12,4.0,26.0
+Geoxor,Long Times,94,170.0,90.0,42.0,-3.0,10.0,3:35,0.0,33.0
+Geoxor,Low,106,150.0,66.0,66.0,-6.0,35.0,2:40,49.0,21.0
+Geoxor,Midnight,79,174.0,75.0,61.0,-5.0,17.0,3:32,0.0,26.0
+Geoxor,Nana,97,128.0,88.0,70.0,-4.0,12.0,4:12,0.0,35.0
+Geoxor,Poi,92,110.0,95.0,79.0,-4.0,33.0,3:56,1.0,26.0
+Geoxor,Virtual,104,128.0,89.0,79.0,-5.0,38.0,5:16,3.0,37.0
+Gesaffelstein,Lost in the Fire (feat. The Weeknd),85,101.0,67.0,66.0,-12.0,17.0,3:22,9.0,82.0
+Girls' Generation,Gee,111,100.0,93.0,76.0,-1.0,74.0,3:21,28.0,69.0
+Go_A,SHUM,98,118.0,74.0,53.0,-5.0,50.0,2:53,5.0,62.0
+Good Scott,Horizon,68,107.0,70.0,69.0,-8.0,49.0,3:29,3.0,18.0
+Grady,CAN YOU HEAR THE MOON,92,146.0,50.0,34.0,-6.0,50.0,3:03,2.0,49.0
+Grey,Grey Area,61,92.0,48.0,66.0,-4.0,17.0,2:48,33.0,32.0
+Groove Theory,Tell Me,90,93.0,36.0,80.0,-11.0,89.0,3:56,4.0,68.0
+Han Jihyo,Fall In Love,1,137.0,80.0,78.0,-4.0,56.0,3:20,23.0,38.0
+Hans Zimmer,First Step,80,71.0,8.0,16.0,-19.0,3.0,1:48,43.0,59.0
+Hans Zimmer,S.T.A.Y.,62,191.0,3.0,8.0,-31.0,3.0,6:24,93.0,64.0
+Hans.,Honeysea II,98,120.0,74.0,73.0,-9.0,34.0,2:23,11.0,33.0
+Heize,Don't Know You,119,105.0,56.0,70.0,-6.0,47.0,3:09,21.0,0.0
+Heize,Jenga (feat. Gaeko),127,93.0,73.0,71.0,-5.0,60.0,3:30,27.0,45.0
+Hella Sketchers,Hell Shell,77,110.0,38.0,71.0,-13.0,66.0,2:02,6.0,0.0
+Hellberg,The Girl,57,126.0,72.0,49.0,-4.0,43.0,4:26,7.0,48.0
+Hensonn,Sahara,89,115.0,52.0,62.0,-9.0,5.0,2:51,15.0,67.0
+Hermitude,The Buzz,60,141.0,58.0,74.0,-6.0,50.0,3:42,33.0,58.0
+Hinkik,Time Leaper,118,175.0,83.0,42.0,-5.0,23.0,4:01,0.0,47.0
+Home,Above All,109,110.0,72.0,83.0,-8.0,40.0,3:47,2.0,26.0
+Home,Come Back Down,50,95.0,68.0,77.0,-12.0,10.0,4:53,27.0,7.0
+Hoody,Sunshine,120,160.0,75.0,69.0,-5.0,82.0,3:16,56.0,45.0
+Hotel Ugly,Shut up My Moms Calling,120,138.0,41.0,49.0,-11.0,38.0,2:45,33.0,87.0
+I DONT KNOW HOW BUT THEY FOUND ME,Do It All The Time,117,110.0,60.0,80.0,-6.0,85.0,2:48,11.0,61.0
+ITZY,ICY,70,125.0,90.0,80.0,-3.0,81.0,3:11,3.0,0.0
+ITZY,LOCO,109,102.0,89.0,76.0,-3.0,49.0,3:11,1.0,68.0
+ITZY,달라달라 (DALLA DALLA),30,125.0,85.0,79.0,-5.0,71.0,3:20,0.0,0.0
+IU,BBIBBI,77,144.0,62.0,84.0,-5.0,82.0,3:14,24.0,64.0
+IU,LILAC,100,115.0,89.0,74.0,-2.0,75.0,3:34,9.0,67.0
+IVE,LOVE DIVE,91,118.0,71.0,70.0,-4.0,54.0,2:57,0.0,73.0
+IZ*ONE,FIESTA,104,123.0,93.0,76.0,-2.0,72.0,3:38,6.0,63.0
+IZ*ONE,Panorama,118,126.0,96.0,73.0,-1.0,77.0,3:43,4.0,66.0
+Imagine Dragons,Bones,99,114.0,74.0,77.0,-4.0,57.0,2:45,2.0,78.0
+Imagine Dragons,Warriors,80,78.0,85.0,37.0,-6.0,31.0,2:51,10.0,73.0
+Internet Money,"Lemonade (feat. Gunna, Don Toliver & NAV)",84,140.0,66.0,80.0,-6.0,46.0,3:15,25.0,0.0
+J. Cole,Crooked Smile (feat. TLC),85,81.0,78.0,61.0,-6.0,48.0,4:39,44.0,69.0
+J. Cole,Kevin’s Heart,69,116.0,53.0,83.0,-7.0,48.0,3:20,48.0,70.0
+J. Cole,No Role Modelz,84,100.0,52.0,69.0,-8.0,46.0,4:53,30.0,11.0
+J. Cole,She Knows (feat. Amber Coffman & Cults),73,118.0,74.0,77.0,-10.0,19.0,4:57,2.0,1.0
+JAY-Z,Run This Town,67,87.0,92.0,63.0,-2.0,44.0,4:28,28.0,79.0
+JID,Dance Now (with Kenny Mason),50,135.0,49.0,78.0,-11.0,30.0,3:48,10.0,0.0
+JID,Hereditary,104,155.0,55.0,49.0,-12.0,35.0,4:03,46.0,54.0
+JISOO,FLOWER,76,124.0,39.0,84.0,-8.0,64.0,2:53,3.0,71.0
+JKuch,New Year,74,78.0,67.0,31.0,-3.0,6.0,3:39,34.0,0.0
+JKuch,Sky's the Limit,95,150.0,77.0,72.0,-3.0,59.0,4:11,8.0,0.0
+JO YURI,GLASSY,106,125.0,73.0,72.0,-4.0,73.0,3:10,23.0,59.0
+JVKE,golden hour,63,94.0,59.0,52.0,-5.0,15.0,3:29,65.0,77.0
+Jack Stauber,Dead Weight,110,108.0,49.0,64.0,-9.0,60.0,3:06,18.0,58.0
+Jacob Tillberg,Ghost Boy,76,100.0,63.0,79.0,-7.0,32.0,3:28,25.0,46.0
+Jakubi,Holiday,66,127.0,71.0,78.0,-5.0,76.0,3:43,0.0,36.0
+Jamie Foxx,Blame It,68,176.0,61.0,67.0,-5.0,36.0,4:50,8.0,68.0
+Jamie Foxx,Winner (feat. Justin Timberlake & T.I.),68,90.0,66.0,64.0,-7.0,65.0,4:02,1.0,45.0
+Jayda G,Both Of Us,80,124.0,67.0,76.0,-11.0,50.0,5:54,0.0,53.0
+Jeremih,Birthday Sex,97,60.0,52.0,68.0,-6.0,45.0,3:47,30.0,76.0
+Jeremih,oui,121,79.0,72.0,42.0,-4.0,60.0,3:58,21.0,78.0
+Jessie Reyez,ROOF,73,157.0,62.0,81.0,-6.0,28.0,1:46,25.0,23.0
+Jinco,Tokyo,96,160.0,83.0,37.0,-3.0,16.0,3:36,7.0,0.0
+Jocelyn Alice,Feels Right - Galloway Remix,65,100.0,85.0,60.0,-4.0,19.0,3:28,2.0,32.0
+Joe Hisaishi,"The Name of Life (From ""Spirited Away"") [For Piano Solo]",90,91.0,8.0,56.0,-28.0,23.0,3:53,99.0,0.0
+Joji,NO FUN,119,97.0,48.0,81.0,-7.0,72.0,2:48,80.0,1.0
+Jordin Sparks,No Air (feat. Chris Brown),94,160.0,76.0,47.0,-5.0,33.0,4:24,5.0,77.0
+Jorja Smith,Be Honest (feat. Burna Boy),101,98.0,74.0,76.0,-7.0,64.0,3:27,31.0,70.0
+Jorja Smith,Goodbyes,73,86.0,18.0,51.0,-9.0,37.0,3:51,87.0,53.0
+Jorja Smith,On My Mind (Jorja Smith X Preditah),92,130.0,66.0,71.0,-6.0,76.0,3:02,42.0,69.0
+Joyner Lucas,I'm Sorry,82,110.0,58.0,75.0,-7.0,34.0,5:50,25.0,54.0
+Juice WRLD,Come & Go (with Marshmello),95,145.0,81.0,63.0,-5.0,53.0,3:25,2.0,56.0
+Jungle,Casio,79,116.0,49.0,82.0,-7.0,77.0,3:54,43.0,0.0
+Junko Yagami,黄昏のBAY CITY,83,115.0,84.0,78.0,-5.0,84.0,4:10,50.0,63.0
+Justin Bieber,Peaches (feat. Daniel Caesar & Giveon),90,90.0,70.0,68.0,-6.0,46.0,3:18,32.0,82.0
+Justin Timberlake,Summer Love,100,96.0,59.0,61.0,-7.0,48.0,4:13,8.0,81.0
+KYLE,Moment (feat. Wiz Khalifa),105,144.0,66.0,71.0,-6.0,28.0,3:08,5.0,40.0
+Kaleb Mitchell,STUCK ON YOU,126,131.0,51.0,71.0,-8.0,32.0,3:55,1.0,0.0
+Kali Uchis,Killer,97,140.0,64.0,62.0,-6.0,65.0,2:52,13.0,54.0
+Kali Uchis,Tyrant (feat. Jorja Smith),122,82.0,47.0,42.0,-9.0,62.0,3:24,14.0,62.0
+Kali Uchis,angel,179,124.0,60.0,77.0,-9.0,64.0,2:23,23.0,60.0
+Kanye West,All Falls Down,96,91.0,73.0,66.0,-5.0,43.0,3:44,15.0,82.0
+Kanye West,Amazing,77,146.0,55.0,59.0,-8.0,50.0,3:58,22.0,64.0
+Kanye West,Father Stretch My Hands Pt. 1,87,113.0,57.0,72.0,-4.0,44.0,2:16,12.0,80.0
+Kanye West,Good Life,113,84.0,80.0,44.0,-7.0,45.0,3:27,0.0,6.0
+Kanye West,Gorgeous,48,92.0,71.0,60.0,-4.0,12.0,5:58,2.0,70.0
+Kanye West,Heartless,120,88.0,65.0,79.0,-6.0,65.0,3:31,5.0,84.0
+Kanye West,Hey Mama,69,96.0,75.0,58.0,-7.0,35.0,5:05,6.0,62.0
+Kanye West,Homecoming,79,87.0,75.0,68.0,-7.0,91.0,3:23,32.0,2.0
+Kanye West,I Wonder,133,191.0,47.0,54.0,-9.0,13.0,4:03,14.0,83.0
+Kanye West,Mercy,61,140.0,50.0,56.0,-9.0,43.0,5:29,7.0,71.0
+Kanye West,Paranoid,104,115.0,61.0,59.0,-7.0,46.0,4:38,11.0,64.0
+Kanye West,Street Lights,61,126.0,49.0,64.0,-10.0,47.0,3:10,3.0,62.0
+Kaoru Akimoto,Dress Down,83,118.0,70.0,69.0,-6.0,50.0,4:30,2.0,49.0
+Kat Dahlia,Mojada,123,102.0,50.0,65.0,-10.0,34.0,2:57,57.0,17.0
+Katy Perry,E.T.,77,152.0,87.0,62.0,-5.0,76.0,3:50,2.0,70.0
+Keanu Bicol,i won't run,80,171.0,69.0,53.0,-9.0,77.0,2:39,0.0,58.0
+Kendrick Lamar,DNA.,84,140.0,52.0,64.0,-7.0,42.0,3:06,0.0,81.0
+Kendrick Lamar,HUMBLE.,37,150.0,62.0,91.0,-7.0,42.0,2:57,0.0,86.0
+Kendrick Lamar,Tammy's Song (Her Evils),77,97.0,84.0,48.0,-6.0,52.0,2:42,92.0,52.0
+Keri Hilson,Knock You Down,51,155.0,88.0,59.0,-5.0,65.0,5:26,1.0,67.0
+Kero Kero Bonito,Trampoline,111,125.0,86.0,86.0,-4.0,67.0,4:04,5.0,0.0
+Kero Kero Bonito,You Know How It Is,80,152.0,98.0,26.0,0.0,36.0,2:14,3.0,0.0
+Kerusu,Now and Forever,65,160.0,75.0,51.0,-8.0,3.0,3:24,54.0,13.0
+Kevin Penkin,BELAF LULLABY,69,148.0,11.0,21.0,-18.0,4.0,3:20,58.0,36.0
+Kevin Penkin,Relinquish,91,102.0,42.0,33.0,-13.0,4.0,2:44,13.0,9.0
+Kevin Penkin,Those Everyday Feels,114,130.0,69.0,80.0,-14.0,76.0,1:15,95.0,15.0
+Kevin Rudolf,I Made It (Cash Money Heroes),67,124.0,94.0,59.0,-3.0,57.0,4:10,4.0,55.0
+Kevin Rudolf,Let It Rock,70,113.0,78.0,61.0,-4.0,43.0,3:51,0.0,70.0
+Khalid,Right Back,86,97.0,43.0,79.0,-10.0,60.0,3:35,7.0,55.0
+Khalid,Talk (feat. Disclosure),96,136.0,40.0,90.0,-9.0,35.0,3:18,5.0,72.0
+Khamsin,My Way,75,95.0,68.0,74.0,-6.0,45.0,3:15,1.0,0.0
+Khantrast,She Bad,98,170.0,88.0,60.0,-5.0,62.0,1:46,11.0,0.0
+Kid Cudi,Day 'n' Nite,97,138.0,45.0,88.0,-6.0,79.0,3:42,52.0,56.0
+KillBunk,On the Run,82,125.0,66.0,75.0,-7.0,49.0,2:34,0.0,0.0
+Kito,Wild Girl,71,126.0,45.0,69.0,-11.0,47.0,3:14,44.0,51.0
+Kitty Purrnaz,cry.,140,120.0,45.0,90.0,-8.0,58.0,3:36,71.0,32.0
+Kodak Black,Shake Back,88,170.0,90.0,63.0,-5.0,61.0,3:04,0.0,66.0
+Kordhell,LAND OF FIRE,138,150.0,95.0,69.0,-3.0,27.0,2:34,1.0,59.0
+Kordhell,Murder In My Mind,63,120.0,97.0,71.0,-1.0,57.0,2:25,1.0,77.0
+Kuren,Home (feat. Ben Alessi),106,140.0,82.0,62.0,-5.0,64.0,3:09,8.0,0.0
+Kyle Dion,Brown,146,72.0,70.0,55.0,-5.0,62.0,3:55,8.0,0.0
+Kyoto Black,WITH U,88,150.0,57.0,65.0,-9.0,42.0,4:14,2.0,19.0
+LAKEY INSPIRED,Overjoyed,105,134.0,50.0,74.0,-8.0,47.0,2:41,22.0,47.0
+LE SSERAFIM,Sour Grapes,91,140.0,80.0,78.0,-6.0,72.0,3:17,40.0,71.0
+LOOΠΔ / ODD EYE CIRCLE,Girl Front,111,140.0,80.0,72.0,-4.0,69.0,3:17,5.0,51.0
+LOOΠΔ / ODD EYE CIRCLE,Uncover,156,130.0,76.0,75.0,-5.0,42.0,3:21,13.0,42.0
+La Felix,Healing,79,112.0,69.0,73.0,-8.0,18.0,3:31,34.0,17.0
+La Felix,Real Thing,62,103.0,54.0,84.0,-7.0,64.0,2:44,31.0,32.0
+Lady Gaga,Applause,83,140.0,78.0,67.0,-4.0,74.0,3:32,3.0,80.0
+Lady Gaga,LoveGame,106,105.0,68.0,89.0,-6.0,84.0,3:36,1.0,73.0
+Laica,sanctuary,148,96.0,61.0,52.0,-7.0,39.0,2:44,1.0,32.0
+Landings,Everybody Wants,82,130.0,80.0,57.0,-7.0,78.0,4:01,0.0,0.0
+Last Island,Are We Dreaming,141,170.0,83.0,44.0,-4.0,23.0,3:06,11.0,4.0
+Last Island,No Place Like Home,76,220.0,91.0,34.0,-9.0,13.0,2:07,61.0,4.0
+Lauv,Paris in the Rain,87,76.0,41.0,43.0,-9.0,53.0,3:25,77.0,1.0
+League of Legends,Legends Never Die (feat. Against the Current),3,140.0,60.0,50.0,-7.0,6.0,3:55,1.0,1.0
+League of Legends,Piercing Light (feat. Mako),9,125.0,61.0,27.0,-7.0,35.0,4:51,25.0,0.0
+League of Legends,Take Over,113,108.0,73.0,45.0,-4.0,39.0,3:34,18.0,61.0
+LeeHi,H.S.K.T. (feat. Wonstein),94,114.0,67.0,76.0,-6.0,33.0,3:24,25.0,71.0
+LeeHi,Red Lipstick (feat. Yoonmirae),128,107.0,94.0,76.0,-2.0,82.0,3:07,10.0,49.0
+Lele Pons,Celoso,74,166.0,70.0,75.0,-4.0,67.0,3:00,35.0,67.0
+Lemaitre,Playing To Lose,79,143.0,78.0,31.0,-4.0,24.0,3:24,6.0,33.0
+Lemaitre,Rocket Girl (Feat. Betty Who),84,105.0,86.0,61.0,-4.0,34.0,3:59,1.0,42.0
+Lights,Siberia,133,148.0,89.0,49.0,-6.0,56.0,4:19,1.0,41.0
+Lil Mosey,Blueberry Faygo,78,99.0,55.0,77.0,-8.0,35.0,2:43,21.0,71.0
+Lil Nas X,HOLIDAY,107,152.0,51.0,81.0,-7.0,84.0,2:35,12.0,67.0
+Lil Nas X,SCOOP (feat. Doja Cat),116,164.0,53.0,84.0,-8.0,58.0,2:54,4.0,59.0
+Lil Sil,91,104,100.0,54.0,79.0,-9.0,48.0,1:56,16.0,0.0
+Lil Uzi Vert,20 Min,94,123.0,75.0,77.0,-4.0,78.0,3:41,11.0,84.0
+Lil Wayne,6 Foot 7 Foot,59,79.0,75.0,37.0,-5.0,60.0,4:09,0.0,2.0
+Lil Wayne,Drop The World,54,145.0,91.0,66.0,-2.0,34.0,3:49,7.0,67.0
+Lil Wayne,Mirror,106,64.0,62.0,33.0,-7.0,39.0,3:48,86.0,1.0
+Lil Wayne,Mrs. Officer,88,112.0,55.0,92.0,-5.0,95.0,4:47,24.0,71.0
+Lil Wayne,Scared of the Dark (feat. XXXTENTACION),64,80.0,63.0,55.0,-7.0,16.0,3:53,5.0,72.0
+Logic,Everyday,72,150.0,76.0,67.0,-4.0,46.0,3:25,3.0,50.0
+Lost Kings,Don't Call,62,104.0,57.0,70.0,-7.0,78.0,3:16,2.0,36.0
+Lostboycrow,Thursday,100,100.0,72.0,66.0,-6.0,61.0,3:05,14.0,23.0
+Lucky Kilimanjaro,Burning Friday Night,51,115.0,56.0,82.0,-4.0,82.0,4:15,3.0,57.0
+Lupe Fiasco,Out of My Head (feat. Trey Songz),80,99.0,85.0,59.0,-5.0,38.0,3:24,1.0,48.0
+Lupe Fiasco,Words I Never Said (feat. Skylar Grey),82,108.0,93.0,45.0,-4.0,37.0,4:17,7.0,50.0
+LuvLixo,Did I Stutter,77,126.0,65.0,77.0,-12.0,65.0,2:05,53.0,0.0
+M.I.A.,Paper Planes,64,172.0,85.0,45.0,-6.0,49.0,3:25,3.0,80.0
+MAGIC!,No Way No,136,154.0,73.0,74.0,-5.0,81.0,3:52,10.0,59.0
+MAMAMOO,HIP,104,138.0,73.0,78.0,-5.0,82.0,3:15,4.0,67.0
+MAMAMOO,WANNA BE MYSELF,110,124.0,87.0,71.0,-4.0,80.0,3:26,7.0,44.0
+MAX,Blueberry Eyes (feat. SUGA of BTS),167,150.0,61.0,75.0,-7.0,41.0,2:52,45.0,58.0
+MAX,Checklist (feat. Chromeo),145,123.0,79.0,79.0,-4.0,87.0,2:15,7.0,56.0
+MAX,Missed Calls (feat. Hayley Kiyoko) - Party Pupils Remix,120,159.0,51.0,71.0,-7.0,80.0,2:41,14.0,21.0
+MAX,Working For The Weekend (feat. bbno$),122,101.0,57.0,86.0,-6.0,76.0,2:46,22.0,39.0
+MGMT,Little Dark Age,84,98.0,71.0,71.0,-6.0,62.0,5:00,1.0,79.0
+MGMT,Me and Michael,87,112.0,84.0,63.0,-5.0,71.0,4:50,3.0,59.0
+MIKVH,Battleground - Radio Edit,77,123.0,74.0,49.0,-4.0,21.0,4:12,0.0,28.0
+MIYAVI,Butterfly,101,120.0,68.0,72.0,-5.0,36.0,3:20,0.0,40.0
+Mac Miller,Self Care,74,142.0,54.0,52.0,-8.0,18.0,5:45,37.0,76.0
+Made Monster,Let It Go,105,98.0,86.0,67.0,-4.0,55.0,3:04,5.0,15.0
+Madeon,All My Friends,82,106.0,76.0,67.0,-4.0,71.0,3:25,2.0,39.0
+Madeon,Beings,102,106.0,72.0,46.0,-4.0,28.0,3:35,8.0,44.0
+Madeon,OK,105,115.0,79.0,66.0,-3.0,79.0,3:02,2.0,39.0
+Madnap,Slow Down,79,98.0,79.0,75.0,-4.0,11.0,3:23,58.0,46.0
+Mag.Lo,Never,62,110.0,64.0,52.0,-7.0,11.0,6:24,83.0,63.0
+Magic Man,Paris,107,179.0,88.0,47.0,-5.0,50.0,3:53,9.0,47.0
+Mahalia,Do Not Disturb,99,103.0,84.0,79.0,-3.0,69.0,3:51,26.0,38.0
+Mahalia,He's Mine,112,107.0,69.0,77.0,-5.0,40.0,3:12,21.0,34.0
+Mahalia,Letter To Ur Ex,118,80.0,49.0,69.0,-7.0,28.0,2:15,57.0,41.0
+Mahalia,What Am I?,112,110.0,61.0,78.0,-4.0,19.0,2:28,33.0,46.0
+Mai Kotone,Orange (From [Toradora] ),90,140.0,96.0,62.0,-5.0,51.0,3:36,2.0,22.0
+Majid Jordan,Body Talk,80,92.0,51.0,79.0,-9.0,23.0,3:27,20.0,0.0
+Majid Jordan,One I Want (feat. PARTYNEXTDOOR),87,140.0,22.0,91.0,-12.0,35.0,3:33,26.0,0.0
+Majid Jordan,Phases,86,119.0,63.0,79.0,-9.0,18.0,3:38,3.0,0.0
+Majid Jordan,Small Talk,80,100.0,45.0,80.0,-9.0,20.0,4:19,0.0,0.0
+Major Lazer,Boom,86,100.0,78.0,70.0,-4.0,66.0,3:06,0.0,0.0
+Manganas Garden,Electricity,76,117.0,78.0,73.0,-4.0,96.0,3:30,3.0,0.0
+Marcelo D2,Desabafo / Deixa Eu Dizer,52,85.0,87.0,60.0,-6.0,79.0,2:56,4.0,0.0
+Mariah Carey,Obsessed,87,86.0,47.0,74.0,-6.0,37.0,4:02,5.0,72.0
+Mariah Carey,Touch My Body,104,79.0,67.0,71.0,-8.0,84.0,3:25,10.0,75.0
+Marianas Trench,Haven't Had Enough,89,120.0,62.0,79.0,-5.0,88.0,3:28,1.0,1.0
+Mariya Takeuchi,Plastic Love,45,103.0,88.0,65.0,-5.0,86.0,4:54,7.0,66.0
+Mark Morrison,Return of the Mack,62,95.0,83.0,72.0,-5.0,61.0,3:33,1.0,80.0
+Maroon 5,Maps,103,120.0,71.0,74.0,-6.0,88.0,3:10,2.0,85.0
+Maroon 5,This Love,60,95.0,86.0,71.0,-5.0,81.0,3:26,5.0,86.0
+Marshmello,Fell In Love,72,150.0,46.0,73.0,-10.0,65.0,2:01,9.0,61.0
+Marshmello,Shockwave,94,164.0,88.0,58.0,-3.0,41.0,3:01,2.0,59.0
+Masego,Mystery Lady,117,76.0,49.0,75.0,-8.0,62.0,3:48,39.0,73.0
+Masked Man,u ain't mine,82,86.0,43.0,60.0,-10.0,47.0,3:01,6.0,0.0
+May J.,Another Day of Sun - Instrumental,118,126.0,65.0,62.0,-7.0,73.0,3:48,1.0,30.0
+Menacelations,YA DIG,49,135.0,81.0,45.0,-5.0,17.0,1:40,0.0,0.0
+Merk & Kremont,KIDS,66,113.0,94.0,66.0,-3.0,66.0,3:19,16.0,29.0
+Merk & Kremont,Sad Story (Out Of Luck),90,102.0,79.0,72.0,-4.0,76.0,3:32,18.0,40.0
+Metro Boomin,Space Cadet (feat. Gunna),109,109.0,46.0,90.0,-10.0,64.0,3:23,37.0,78.0
+Metro Boomin,Trance (with Travis Scott & Young Thug),60,119.0,55.0,77.0,-8.0,49.0,3:15,18.0,83.0
+Michael Jackson,Chicago,109,176.0,76.0,61.0,-3.0,55.0,4:06,8.0,81.0
+Michl,Die Trying,86,125.0,36.0,42.0,-8.0,7.0,3:30,79.0,52.0
+Mikazuki BIGWAVE,Emotional Prism,115,118.0,93.0,47.0,-5.0,50.0,4:33,2.0,52.0
+Miquela,Machine,143,129.0,50.0,86.0,-8.0,55.0,3:40,59.0,29.0
+MoKenStef,He's Mine,68,65.0,54.0,63.0,-9.0,38.0,4:13,9.0,0.0
+Moe Shop,Natural,127,110.0,43.0,82.0,-11.0,55.0,3:36,0.0,37.0
+Mohombi,Bumpy Ride,82,105.0,84.0,71.0,-5.0,82.0,3:45,5.0,51.0
+Monica Karina,Skin to Skin,157,114.0,54.0,88.0,-5.0,81.0,3:28,4.0,0.0
+Monét Ngo,Ruby Sparks,102,76.0,36.0,30.0,-8.0,13.0,4:14,9.0,0.0
+Morgan Page,Safe Till Tomorrow (feat. Angelika Vee) - Bees Knees Remix,50,116.0,78.0,75.0,-6.0,43.0,4:14,4.0,0.0
+Ms.OOJA,真夜中のドア～Stay With Me～,20,108.0,82.0,66.0,-4.0,44.0,5:12,23.0,37.0
+Myd,The Sun,85,126.0,61.0,78.0,-7.0,74.0,3:29,76.0,52.0
+Naaz,Sadboy,60,103.0,43.0,77.0,-8.0,26.0,3:09,5.0,23.0
+Natasha Bedingfield,Pocketful of Sunshine,76,110.0,88.0,72.0,-4.0,66.0,3:23,19.0,80.0
+Naughty Boy,La La La,90,125.0,65.0,77.0,-5.0,26.0,3:42,11.0,66.0
+Ne-Yo,Closer,57,126.0,75.0,71.0,-6.0,57.0,3:54,2.0,72.0
+Ne-Yo,Miss Independent,98,172.0,68.0,67.0,-6.0,71.0,3:52,52.0,81.0
+Ne-Yo,She Knows,82,140.0,57.0,71.0,-6.0,57.0,3:35,3.0,70.0
+Nelly Furtado,Promiscuous,105,114.0,98.0,80.0,-6.0,84.0,4:02,5.0,2.0
+Netrum,Phoenix,122,165.0,88.0,52.0,-5.0,70.0,3:58,0.0,58.0
+NewJeans,ASAP,80,130.0,49.0,93.0,-10.0,37.0,2:14,47.0,70.0
+NewJeans,Attention,82,105.0,65.0,81.0,-4.0,70.0,3:00,24.0,77.0
+NewJeans,Cookie,162,157.0,64.0,85.0,-4.0,66.0,3:56,6.0,73.0
+NewJeans,Cool With You,181,135.0,65.0,75.0,-7.0,53.0,2:28,65.0,73.0
+NewJeans,Ditto,149,134.0,64.0,81.0,-6.0,18.0,3:06,3.0,80.0
+NewJeans,ETA,268,135.0,75.0,81.0,-6.0,84.0,2:31,11.0,78.0
+NewJeans,Hurt,161,180.0,45.0,60.0,-7.0,57.0,2:58,73.0,73.0
+NewJeans,Hype Boy,83,100.0,94.0,59.0,-3.0,78.0,2:59,27.0,79.0
+NewJeans,OMG,284,127.0,77.0,80.0,-4.0,74.0,3:32,36.0,80.0
+NewJeans,Super Shy,161,150.0,82.0,78.0,-6.0,52.0,2:35,18.0,80.0
+Nicki Minaj,"Familia (with Anuel Aa, feat. Bantu) - Spider-Man: Into the Spider-Verse",87,112.0,88.0,77.0,-5.0,67.0,2:55,2.0,59.0
+Nicki Minaj,High School,126,85.0,68.0,53.0,-4.0,21.0,3:39,14.0,63.0
+Nicki Minaj,Moment 4 Life,124,98.0,88.0,68.0,-4.0,39.0,4:39,41.0,0.0
+Nicki Minaj,Super Bass,76,127.0,86.0,72.0,-4.0,67.0,3:20,27.0,81.0
+Night Lovell,Alone,112,144.0,60.0,83.0,-10.0,70.0,2:10,1.0,46.0
+Night Lovell,Bandage,82,141.0,51.0,78.0,-10.0,45.0,2:03,7.0,37.0
+Night Lovell,Still Cold / Pathway Private,84,100.0,41.0,76.0,-12.0,8.0,4:31,28.0,2.0
+Nirob Islam,Han Solo,114,148.0,66.0,74.0,-7.0,73.0,2:49,18.0,29.0
+Nuvo Orchestra,Merry-Go-Round of Life (From Howl's Moving Castle Original Soundtrack) - Live (Remastered),37,116.0,26.0,26.0,-12.0,12.0,3:33,96.0,51.0
+ONIMXRU,SHADOW,98,120.0,69.0,72.0,-3.0,53.0,2:42,0.0,63.0
+OOHYO,Butter Chicken,108,130.0,45.0,44.0,-9.0,17.0,5:09,77.0,0.0
+OOHYO,PIZZA,114,120.0,91.0,72.0,-4.0,52.0,3:32,2.0,0.0
+Oliver Tree,Miss You,76,145.0,74.0,59.0,-7.0,20.0,3:26,1.0,17.0
+Onlap,Everywhere I Go (Nightcore Version),85,81.0,99.0,42.0,-2.0,35.0,2:54,0.0,20.0
+Origami,Red Eye,93,106.0,51.0,82.0,-11.0,65.0,3:22,32.0,5.0
+Oshi,Whispers (feat. Avonlea),95,140.0,77.0,35.0,-7.0,10.0,3:41,7.0,12.0
+Osvaldorio,Lotus,99,123.0,64.0,69.0,-6.0,56.0,3:47,63.0,1.0
+Otherside,Blowback,117,90.0,68.0,73.0,-4.0,46.0,3:03,18.0,0.0
+PIXY,Call me,135,141.0,84.0,71.0,-2.0,79.0,3:56,42.0,23.0
+PLVTINUM,Come My Way,96,90.0,72.0,72.0,-7.0,75.0,3:34,4.0,53.0
+PREP,Cheapest Flight,112,80.0,65.0,68.0,-5.0,56.0,4:28,29.0,0.0
+PREP,Danny Came Up,122,118.0,40.0,95.0,-10.0,69.0,4:31,32.0,0.0
+PREP,Don't Wait for Me,71,88.0,56.0,73.0,-6.0,71.0,3:34,6.0,0.0
+PREP,Line by Line,133,93.0,49.0,83.0,-7.0,65.0,3:58,6.0,0.0
+PREP,Love Breaks Down,158,100.0,56.0,81.0,-7.0,76.0,3:23,3.0,0.0
+PREP,On and On,137,113.0,53.0,92.0,-7.0,81.0,3:30,12.0,0.0
+PREP,Sunburnt Through the Glass,104,156.0,63.0,70.0,-5.0,37.0,3:54,21.0,0.0
+PREP,The Kid,148,111.0,72.0,88.0,-5.0,70.0,3:13,11.0,0.0
+PREP,Who's Got You Singing Again,92,118.0,50.0,83.0,-6.0,48.0,4:24,53.0,0.0
+Page,I'm Still Fly feat. Drake - Dirty,64,104.0,58.0,50.0,-7.0,22.0,3:42,0.0,44.0
+Palais,Games,161,115.0,70.0,59.0,-7.0,12.0,3:48,4.0,0.0
+Panda Eyes,Crystal Cave,103,110.0,83.0,45.0,-7.0,19.0,5:59,0.0,0.0
+Panda Eyes,Highscore,100,110.0,85.0,60.0,-5.0,27.0,4:20,0.0,0.0
+Panda Eyes,Lucid Dream,65,112.0,89.0,44.0,-6.0,6.0,5:21,1.0,0.0
+Panda Eyes,Take My Hand,113,151.0,35.0,52.0,-6.0,11.0,6:02,10.0,0.0
+Papa Ya,Cali Girl,101,98.0,71.0,74.0,-4.0,43.0,2:28,0.0,19.0
+Papa Ya,Sunny,87,98.0,89.0,67.0,-4.0,93.0,3:23,0.0,38.0
+Paper Idol,Daydream,89,92.0,71.0,62.0,-5.0,72.0,2:52,8.0,0.0
+Paper Idol,Hold My Breath,114,130.0,68.0,67.0,-7.0,49.0,3:43,3.0,42.0
+Party Pupils,One Two Things (feat. TOBi),80,106.0,68.0,63.0,-7.0,28.0,3:08,15.0,0.0
+Pastel,G.T.F.O.H.,78,110.0,54.0,74.0,-8.0,19.0,3:02,25.0,17.0
+Pastel,Parx,86,86.0,65.0,79.0,-8.0,71.0,3:15,9.0,0.0
+Pham,Movements,85,111.0,54.0,82.0,-8.0,35.0,3:29,26.0,2.0
+Pheeno,Disco Flip,116,105.0,39.0,78.0,-12.0,51.0,4:11,40.0,2.0
+Phony Ppl,Why iii Love The Moon.,89,92.0,48.0,71.0,-8.0,66.0,5:32,55.0,54.0
+Phum Viphurit,"Hello, Anxiety",112,126.0,50.0,84.0,-10.0,81.0,4:25,59.0,52.0
+Phum Viphurit,Lover Boy,104,110.0,56.0,80.0,-9.0,63.0,3:57,53.0,59.0
+Pink Sweat$,Honesty,69,80.0,14.0,66.0,-16.0,31.0,3:09,96.0,0.0
+Pink Sweat$,Lay Up N’ Chill (feat. A Boogie Wit da Hoodie),86,135.0,68.0,53.0,-4.0,54.0,2:34,26.0,41.0
+PinkPantheress,I Must Apologise,107,157.0,86.0,62.0,-6.0,75.0,1:48,52.0,78.0
+Pitbull,Hey Ma (with Pitbull & J Balvin feat. Camila Cabello),55,106.0,96.0,69.0,-3.0,51.0,3:15,2.0,47.0
+Playboi Carti,FlatBed Freestyle,93,153.0,55.0,76.0,-6.0,40.0,3:14,10.0,67.0
+Playboi Carti,ILoveUIHateU,688,135.0,69.0,68.0,-7.0,11.0,2:15,1.0,75.0
+Playboi Carti,Not PLaying,205,140.0,76.0,82.0,-5.0,32.0,2:10,1.0,60.0
+Playboi Carti,Place,112,131.0,63.0,89.0,-6.0,4.0,1:57,0.0,66.0
+Playboi Carti,Sky,115,140.0,90.0,79.0,-4.0,56.0,3:13,26.0,80.0
+Pop Smoke,Mood Swings (feat. Lil Tjay),36,180.0,60.0,48.0,-6.0,27.0,3:33,49.0,77.0
+Porter Robinson,Divinity,89,90.0,55.0,50.0,-5.0,14.0,6:08,1.0,53.0
+Porter Robinson,Goodbye To A World,108,96.0,35.0,44.0,-7.0,10.0,5:29,45.0,60.0
+Post Malone,I Like You (A Happier Song) (with Doja Cat),92,101.0,67.0,73.0,-6.0,47.0,3:13,12.0,78.0
+Pouya,Aftershock,81,90.0,73.0,74.0,-7.0,43.0,3:00,42.0,0.0
+Prismo,Connect,69,140.0,79.0,49.0,-8.0,25.0,3:10,0.0,0.0
+Prismo,Home,105,90.0,78.0,45.0,-5.0,24.0,2:50,0.0,44.0
+Prismo,Stronger,97,140.0,78.0,62.0,-7.0,46.0,3:33,1.0,54.0
+Puppet,Dynamo,62,100.0,97.0,41.0,-5.0,25.0,4:00,3.0,28.0
+Quok,Atariwave,78,78.0,68.0,52.0,-7.0,69.0,5:01,2.0,0.0
+REHMA,Lavender,142,112.0,35.0,55.0,-11.0,22.0,3:09,68.0,18.0
+RKCB,Elevated - Christofi Remix,88,95.0,58.0,50.0,-7.0,31.0,3:28,1.0,23.0
+Rae Sremmurd,This Could Be Us,60,143.0,69.0,73.0,-5.0,76.0,3:26,29.0,78.0
+Rag'n'Bone Man,Human,92,75.0,71.0,60.0,-4.0,55.0,3:20,39.0,81.0
+Ralph Castelli,Morning Sex,97,125.0,32.0,83.0,-10.0,75.0,2:55,6.0,0.0
+Razihel,Titans,139,145.0,86.0,56.0,-3.0,57.0,4:10,2.0,12.0
+Red Hot Chili Peppers,Can't Stop,61,91.0,94.0,62.0,-3.0,88.0,4:29,2.0,88.0
+Red Velvet,"Bad Boy - English Version, Bonus Track",72,150.0,73.0,72.0,-5.0,84.0,3:29,21.0,50.0
+Red Velvet,Bad Boy - PREP Remix,79,150.0,55.0,72.0,-6.0,46.0,3:42,11.0,33.0
+Red Velvet,Peek-A-Boo,67,115.0,90.0,84.0,-4.0,64.0,3:09,9.0,64.0
+Red Velvet,Queendom,122,120.0,90.0,70.0,-1.0,51.0,3:02,18.0,61.0
+Remi Wolf,Sexy Villain,173,120.0,54.0,77.0,-5.0,89.0,3:09,40.0,62.0
+Repartee,All Lit Up,140,111.0,87.0,78.0,-4.0,67.0,3:33,2.0,6.0
+Rex Orange County,Sunflower,90,130.0,77.0,38.0,-4.0,57.0,4:12,65.0,2.0
+Rich Brian,DOA,155,86.0,61.0,60.0,-8.0,32.0,2:41,23.0,0.0
+Rich Brian,Don't Care,121,140.0,57.0,64.0,-9.0,19.0,2:45,18.0,0.0
+Rich Brian,Love In My Pocket,87,113.0,62.0,83.0,-8.0,77.0,3:43,2.0,0.0
+Rich Brian,Sydney,93,161.0,48.0,62.0,-13.0,60.0,3:14,48.0,0.0
+Richard Caddock,See You,127,125.0,85.0,62.0,-5.0,63.0,3:41,1.0,27.0
+Rihanna,Rude Boy,91,174.0,75.0,56.0,-4.0,81.0,3:43,11.0,79.0
+Rihanna,Talk That Talk,95,84.0,67.0,70.0,-4.0,47.0,3:30,4.0,50.0
+Rihanna,What's My Name?,79,100.0,78.0,69.0,-3.0,56.0,4:23,18.0,77.0
+Riovaz,I Feel Fantastic,109,136.0,53.0,77.0,-16.0,67.0,2:27,19.0,0.0
+Robin Hustin,Light It Up,84,128.0,95.0,67.0,-2.0,7.0,3:05,0.0,2.0
+Robokid,Fishing Lessons - Ruely Remix,86,95.0,69.0,66.0,-9.0,8.0,4:08,47.0,0.0
+Robotaki,Brooklyn '95,80,96.0,66.0,69.0,-5.0,53.0,3:38,4.0,33.0
+Robotaki,Ghostboy,85,114.0,65.0,91.0,-7.0,38.0,4:19,3.0,28.0
+Robotaki,Satisfied,79,85.0,62.0,67.0,-4.0,79.0,4:00,15.0,30.0
+Roddy Ricch,The Box,71,117.0,59.0,90.0,-7.0,64.0,3:17,10.0,83.0
+Roe Kapara,I Wanted You,97,90.0,20.0,49.0,-10.0,22.0,2:53,70.0,0.0
+Roe Kapara,Waiting,125,113.0,27.0,64.0,-12.0,44.0,2:50,82.0,0.0
+Rogue,Fortress,173,175.0,81.0,50.0,-6.0,46.0,3:56,1.0,41.0
+Romix,Hyori Ittai,105,158.0,90.0,22.0,-4.0,38.0,4:21,0.0,44.0
+Roy Woods,Snow White,78,88.0,56.0,78.0,-8.0,20.0,4:22,20.0,0.0
+Royal & the Serpent,overwhelmed - Chri$tian Gate$ remix,91,174.0,50.0,62.0,-8.0,38.0,2:14,18.0,59.0
+SAINt JHN,Roses - Imanbek Remix,83,122.0,72.0,77.0,-5.0,90.0,2:57,2.0,77.0
+SEREBRO,Мало тебя,94,130.0,86.0,65.0,-3.0,67.0,3:45,3.0,0.0
+SMiLE.dk,Butterfly,28,135.0,99.0,70.0,-5.0,78.0,2:57,21.0,65.0
+SNEAKER KIDS,MINT,140,113.0,69.0,77.0,-8.0,45.0,3:07,11.0,33.0
+STAYC,247,180,92.0,73.0,69.0,-6.0,77.0,3:11,13.0,45.0
+STAYC,ASAP,127,132.0,80.0,76.0,-4.0,32.0,3:14,10.0,64.0
+STAYC,BUTTERFLY,104,180.0,56.0,57.0,-6.0,49.0,3:27,16.0,45.0
+STAYC,I WANT U BABY,128,136.0,60.0,74.0,-6.0,43.0,2:54,38.0,43.0
+STAYC,LIKE THIS,121,156.0,76.0,58.0,-3.0,47.0,3:06,6.0,40.0
+STAYC,POPPY - Japanese Ver.,45,126.0,71.0,82.0,-5.0,64.0,3:00,31.0,48.0
+STAYC,RUN2U,107,130.0,68.0,72.0,-6.0,36.0,3:33,0.0,61.0
+STAYC,SAME SAME,96,76.0,59.0,73.0,-7.0,61.0,3:01,9.0,46.0
+STAYC,SO BAD,114,169.0,91.0,56.0,-3.0,62.0,3:32,19.0,59.0
+STAYC,STEREOTYPE,132,148.0,81.0,61.0,-3.0,74.0,3:12,31.0,62.0
+STAYC,Teddy Bear,62,119.0,91.0,76.0,-4.0,69.0,3:10,11.0,57.0
+STAYC,YOUNG LUV,90,130.0,75.0,70.0,-4.0,46.0,3:26,39.0,53.0
+SWIMS,Twice,108,109.0,61.0,77.0,-6.0,53.0,2:47,15.0,21.0
+Salvatore Ganacci,Dive - Sean Turk Remix,98,142.0,78.0,52.0,-8.0,43.0,3:38,1.0,10.0
+Sam Gellaitry,Assumptions,69,126.0,82.0,64.0,-5.0,44.0,3:41,12.0,74.0
+Sam Padrul,Lighthouse,97,120.0,87.0,68.0,-3.0,75.0,4:22,17.0,14.0
+Sam Padrul,Why Do I Do (feat. Jason Gaffner),127,123.0,79.0,81.0,-5.0,71.0,3:37,2.0,33.0
+San Holo,Victory,103,78.0,51.0,78.0,-7.0,52.0,4:02,3.0,29.0
+Sasha Alex Sloan,at least i look cool,65,130.0,35.0,83.0,-10.0,28.0,2:52,65.0,42.0
+Say So City,Used To My Love,99,70.0,50.0,66.0,-7.0,52.0,2:21,22.0,12.0
+ScHoolboy Q,Collard Greens,96,154.0,57.0,83.0,-5.0,66.0,5:00,3.0,77.0
+Sean Dream,5 AM,95,140.0,57.0,73.0,-10.0,62.0,4:12,11.0,7.0
+Sean Kingston,Take You There,120,115.0,92.0,75.0,-4.0,63.0,3:57,2.0,70.0
+Sean Paul,Baby Boy (feat. Beyoncé ),39,91.0,62.0,66.0,-6.0,82.0,4:07,7.0,1.0
+Sean Paul,Give It Up to Me,92,96.0,67.0,86.0,-4.0,58.0,4:02,17.0,70.0
+Sean Paul,Temperature,95,125.0,60.0,95.0,-5.0,82.0,3:39,11.0,86.0
+Sean Paul,We Be Burnin',87,117.0,86.0,91.0,-4.0,85.0,3:29,28.0,47.0
+Seekae,Test & Recognise - Flume Re-work,66,110.0,58.0,54.0,-9.0,29.0,5:04,19.0,1.0
+Selena Gomez,Slow Down,67,128.0,82.0,72.0,-4.0,72.0,3:30,7.0,66.0
+Selphius,Fukashigi no Carte,76,96.0,45.0,62.0,-9.0,53.0,3:56,33.0,41.0
+Shenseea,Shen Yeng Anthem,78,106.0,82.0,67.0,-2.0,66.0,2:21,14.0,66.0
+Sikari,Jewelry,39,90.0,82.0,61.0,-7.0,81.0,3:14,2.0,0.0
+Sinae,Heart,13,95.0,56.0,72.0,-6.0,61.0,3:17,71.0,41.0
+Skiibii,Baddest Boy (US Remix),99,110.0,55.0,85.0,-4.0,47.0,2:24,51.0,0.0
+Snoop Dogg,Sensual Seduction,142,120.0,83.0,76.0,-4.0,50.0,4:06,0.0,56.0
+Snugs,Flooded,94,115.0,67.0,80.0,-6.0,43.0,3:51,52.0,0.0
+Snugs,Radio Silence (feat. HAILZ),78,172.0,84.0,46.0,-8.0,54.0,3:43,16.0,14.0
+Sofasound,Don't Fight It,40,112.0,64.0,73.0,-8.0,55.0,3:34,1.0,0.0
+Softwilly,I LOVE YOU SO,69,103.0,85.0,56.0,-4.0,35.0,3:34,0.0,55.0
+Soulja Boy,Kiss Me Thru The Phone,98,150.0,71.0,76.0,-4.0,79.0,3:13,2.0,81.0
+Stalker,Somebody New,111,160.0,91.0,40.0,-3.0,14.0,3:54,7.0,0.0
+Stalking Gia,The Kindest Thing,70,71.0,27.0,73.0,-10.0,36.0,2:23,9.0,21.0
+Stan Sono,Celebrate,99,77.0,74.0,62.0,-5.0,36.0,2:50,19.0,3.0
+Staygold,Snow Girl,94,86.0,40.0,69.0,-6.0,37.0,3:01,14.0,0.0
+Stephanie Poetri,I Love You 3000,98,90.0,38.0,65.0,-8.0,41.0,3:30,91.0,0.0
+Stephen,I Never Stay In Love,130,174.0,54.0,48.0,-8.0,47.0,4:05,70.0,0.0
+Steven Universe,Familiar (feat. Zach Callison),63,93.0,18.0,64.0,-13.0,52.0,2:32,73.0,55.0
+Still Woozy,Goodie Bag,62,138.0,52.0,74.0,-12.0,62.0,2:26,82.0,72.0
+Stonebank,Stronger,91,170.0,89.0,51.0,-3.0,34.0,5:20,0.0,49.0
+Studio Killers,Jenny - Hearteye Speed Mix,102,160.0,93.0,59.0,-5.0,89.0,2:59,0.0,56.0
+Subfer,Better,99,90.0,70.0,51.0,-6.0,31.0,5:00,4.0,22.0
+Sugar Pine 7,My Type,60,110.0,71.0,74.0,-9.0,91.0,2:54,14.0,0.0
+Sugar Pine 7,These Drugs,88,160.0,37.0,71.0,-14.0,78.0,3:18,33.0,0.0
+Surfaces,Sunday Best,72,112.0,53.0,88.0,-7.0,69.0,2:39,18.0,9.0
+Swae Lee,In The Dark (with Jhené Aiko),154,98.0,64.0,69.0,-7.0,70.0,2:41,34.0,0.0
+SypSki,Break My Bank,100,200.0,30.0,30.0,-12.0,49.0,2:16,73.0,5.0
+T-Pain,Bartender (feat. Akon),89,105.0,39.0,68.0,-9.0,41.0,3:59,6.0,3.0
+T.I.,Dead And Gone,45,135.0,75.0,71.0,-5.0,47.0,5:00,4.0,74.0
+T.I.,Live Your Life,65,160.0,86.0,38.0,-3.0,48.0,5:39,7.0,77.0
+TAEYANG,Shoong! (feat. LISA of BLACKPINK),65,110.0,71.0,77.0,-6.0,25.0,3:25,1.0,63.0
+TAEYEON,Weekend,100,114.0,85.0,74.0,-2.0,86.0,3:53,8.0,53.0
+TLC,No Scrubs,107,93.0,68.0,74.0,-4.0,59.0,3:34,3.0,84.0
+TWICE,BETTER,135,125.0,70.0,77.0,-5.0,58.0,3:44,0.0,48.0
+TWICE,BRING IT BACK,111,115.0,64.0,84.0,-3.0,61.0,3:28,21.0,45.0
+TWICE,Baby Blue Love,108,115.0,84.0,76.0,-3.0,72.0,2:47,3.0,52.0
+TWICE,Basics,107,138.0,80.0,78.0,-4.0,59.0,2:57,25.0,57.0
+TWICE,Breakthrough,86,112.0,73.0,87.0,-3.0,62.0,3:38,4.0,54.0
+TWICE,Doughnut,96,82.0,59.0,69.0,-6.0,46.0,4:24,23.0,57.0
+TWICE,ESPRESSO,111,93.0,85.0,66.0,-3.0,75.0,3:08,7.0,51.0
+TWICE,FANCY,100,132.0,87.0,70.0,-2.0,80.0,3:34,1.0,0.0
+TWICE,Feel Special,82,129.0,96.0,71.0,-1.0,64.0,3:27,3.0,0.0
+TWICE,Hare Hare,82,128.0,83.0,71.0,-5.0,76.0,3:24,17.0,58.0
+TWICE,I CAN'T STOP ME,108,150.0,88.0,66.0,-4.0,77.0,3:25,12.0,74.0
+TWICE,Kura Kura,110,131.0,71.0,73.0,-4.0,76.0,3:48,17.0,49.0
+TWICE,LOVE FOOLISH,93,115.0,84.0,72.0,-2.0,58.0,3:11,12.0,0.0
+TWICE,Perfect World,115,135.0,88.0,68.0,-2.0,60.0,3:03,5.0,58.0
+TWICE,SIGNAL,122,208.0,76.0,62.0,-3.0,63.0,3:17,22.0,67.0
+TWICE,SOS,125,120.0,92.0,82.0,-3.0,85.0,2:53,14.0,49.0
+TWICE,TT,103,130.0,85.0,71.0,-4.0,40.0,3:33,5.0,0.0
+TWICE,Talk that Talk,200,120.0,91.0,77.0,-2.0,78.0,2:57,14.0,71.0
+TWICE,WALLFLOWER,92,112.0,84.0,80.0,-3.0,65.0,2:56,29.0,52.0
+Tame Impala,Borderline,101,98.0,87.0,62.0,-3.0,87.0,3:58,4.0,84.0
+Tame Impala,Let It Happen,70,125.0,88.0,60.0,-6.0,58.0,7:48,0.0,83.0
+TastyTreat,For a Minute,84,118.0,71.0,74.0,-6.0,18.0,4:13,17.0,0.0
+Tate McRae,lie to me,138,138.0,39.0,64.0,-8.0,5.0,2:57,2.0,58.0
+TeZATalks,Love (Koyö Remix),43,100.0,81.0,61.0,-7.0,72.0,3:36,12.0,0.0
+TeZATalks,STFD,70,123.0,86.0,64.0,-4.0,48.0,3:46,14.0,0.0
+Tennyson,Body Language (feat. Aloe Blacc),85,94.0,46.0,70.0,-7.0,51.0,3:16,59.0,31.0
+Tennyson,Fault Line,77,132.0,45.0,59.0,-9.0,46.0,4:09,6.0,0.0
+Tennyson,Tuesday,107,128.0,56.0,85.0,-10.0,47.0,3:46,10.0,0.0
+Tentendo,One Stop Shop,76,82.0,43.0,64.0,-6.0,42.0,3:55,60.0,16.0
+Tevin Williams,For the World,66,87.0,56.0,63.0,-9.0,48.0,4:06,52.0,23.0
+The Dirty Code,Find Me Again - Radio Edit,71,128.0,88.0,67.0,-5.0,64.0,2:49,17.0,16.0
+The Game,Hate It Or Love It,77,100.0,79.0,80.0,-5.0,44.0,3:26,14.0,81.0
+The Girl Next Door,ON TOP,49,148.0,44.0,70.0,-10.0,25.0,2:11,19.0,0.0
+The Kid LAROI,SAME THING,126,136.0,66.0,66.0,-5.0,36.0,2:05,2.0,0.0
+The Weeknd,After Hours,83,109.0,57.0,66.0,-6.0,14.0,6:01,8.0,82.0
+The Weeknd,Heartless,71,170.0,75.0,54.0,-6.0,25.0,3:18,2.0,79.0
+The Weeknd,Is There Someone Else?,108,135.0,59.0,70.0,-8.0,61.0,3:19,4.0,82.0
+The Weeknd,Out of Time,125,93.0,76.0,65.0,-4.0,84.0,3:34,26.0,77.0
+The Weeknd,Tell Your Friends,59,75.0,45.0,58.0,-11.0,31.0,5:34,27.0,67.0
+The Wombats,Greek Tragedy - Oliver Nelson TikTok Remix,115,112.0,76.0,74.0,-7.0,40.0,5:06,22.0,63.0
+TheFatRat,Electrified,106,122.0,88.0,69.0,-4.0,56.0,3:10,5.0,3.0
+TheFatRat,Rise Up,102,164.0,69.0,61.0,-6.0,58.0,2:50,25.0,68.0
+Timbaland,Carry Out (Featuring Justin Timberlake),65,116.0,57.0,53.0,-7.0,27.0,3:52,11.0,73.0
+Timbaland,The Way I Are,127,115.0,81.0,73.0,-6.0,77.0,2:59,18.0,85.0
+Toby Fox,Fallen Down,112,110.0,66.0,62.0,-13.0,87.0,0:58,80.0,69.0
+Tom Misch,Disco Yes,89,123.0,55.0,93.0,-7.0,67.0,4:41,42.0,1.0
+Tory Lanez,Jokes On Me,90,156.0,48.0,43.0,-10.0,46.0,3:19,63.0,57.0
+Tory Lanez,The Color Violet,139,105.0,53.0,65.0,-11.0,46.0,3:46,16.0,86.0
+Towkio,Heaven Only Knows,71,87.0,73.0,63.0,-6.0,67.0,3:44,6.0,42.0
+Travis Scott,sdp interlude,75,108.0,59.0,51.0,-8.0,59.0,3:12,60.0,81.0
+Trifect,Neverland,89,127.0,69.0,69.0,-10.0,36.0,2:57,28.0,0.0
+Tristam,Flight,71,87.0,76.0,43.0,-6.0,22.0,3:39,4.0,53.0
+Tristam,Frame of Mind,141,175.0,73.0,44.0,-7.0,40.0,4:34,4.0,0.0
+Tristam,Till It's Over,118,110.0,84.0,61.0,-6.0,33.0,4:31,12.0,0.0
+UMI,Love Affair,120,172.0,49.0,61.0,-7.0,18.0,3:11,13.0,62.0
+Unlike Pluto,8 Legged Dreams,71,118.0,63.0,73.0,-7.0,35.0,3:28,18.0,32.0
+Unlike Pluto,Everything Black,97,98.0,86.0,62.0,-4.0,40.0,3:49,3.0,70.0
+Unlike Pluto,Night Light,82,97.0,56.0,60.0,-7.0,59.0,3:11,38.0,0.0
+Unlike Pluto,Poster Boy,103,124.0,68.0,63.0,-8.0,36.0,3:25,23.0,20.0
+Unlike Pluto,Rose Colored Lenses,122,98.0,64.0,60.0,-6.0,25.0,3:28,6.0,35.0
+VGR,Driftveil City,100,128.0,88.0,65.0,-6.0,9.0,4:23,0.0,28.0
+VIVIZ,Lemonade,104,90.0,89.0,58.0,-3.0,42.0,3:44,6.0,0.0
+Vindata,Emotion,103,93.0,70.0,64.0,-7.0,59.0,3:51,28.0,0.0
+WAQMEUP,Sequoia Tree,112,99.0,62.0,90.0,-5.0,45.0,3:42,38.0,0.0
+WHUNDR,Lonely Sailor,95,110.0,87.0,85.0,-9.0,45.0,3:14,19.0,0.0
+WRLD,Awake,169,95.0,82.0,72.0,-2.0,82.0,3:12,2.0,35.0
+WRLD,By Design,110,175.0,85.0,57.0,-3.0,35.0,4:47,4.0,45.0
+WRLD,Chase It,127,110.0,83.0,70.0,-3.0,48.0,3:45,1.0,42.0
+WRLD,Echo,104,150.0,73.0,57.0,-4.0,15.0,3:36,4.0,28.0
+WRLD,Little Too Close,136,95.0,75.0,65.0,-5.0,35.0,4:05,3.0,48.0
+WRLD,Stranded,124,170.0,60.0,60.0,-6.0,43.0,3:11,3.0,0.0
+WRLD,Style,97,100.0,61.0,71.0,-4.0,57.0,3:34,29.0,24.0
+Wataru Fujiwara,Daybreak,89,172.0,52.0,82.0,-9.0,40.0,2:09,51.0,0.0
+Weeekly,call,75,102.0,79.0,77.0,-3.0,79.0,3:52,54.0,0.0
+Whales,Dead To Me - Original Mix,70,74.0,77.0,38.0,-4.0,24.0,3:50,11.0,49.0
+Whethan,When I'm Down,89,94.0,77.0,83.0,-4.0,49.0,2:45,21.0,55.0
+Wiz Khalifa,Hopeless Romantic (feat. Swae Lee),111,127.0,48.0,88.0,-7.0,55.0,3:47,31.0,69.0
+WizTheMc,For a Minute,125,160.0,78.0,71.0,-6.0,83.0,1:49,3.0,0.0
+Wolftyla,All Tinted,131,97.0,32.0,83.0,-11.0,27.0,3:18,23.0,0.0
+Wonder Girls,Tell Me,52,127.0,93.0,81.0,-5.0,96.0,3:39,11.0,0.0
+Wyclef Jean,"Sweetest Girl (Dollar Bill) (feat. Akon, Lil' Wayne & Niia)",85,93.0,75.0,73.0,-4.0,55.0,3:59,7.0,57.0
+XXXTENTACION,BAD!,104,144.0,49.0,78.0,-3.0,37.0,1:34,6.0,75.0
+XYLØ,yes & no,63,118.0,51.0,84.0,-6.0,67.0,2:59,29.0,54.0
+Xan Griffin,Nobody,94,100.0,63.0,59.0,-7.0,19.0,3:53,1.0,0.0
+Xxtarlit⚸,Fleeting Frozen Heart,106,85.0,84.0,60.0,-12.0,33.0,3:08,50.0,51.0
+YLMRN,Taking Back,74,160.0,51.0,51.0,-11.0,44.0,4:30,56.0,1.0
+YONAKA,F.W.T.B. - grandson Remix,70,147.0,84.0,51.0,-5.0,37.0,3:19,0.0,44.0
+YTD,030 Great Canyon PMD Blue Rescue Team OST_CBR_256k,95,,,,,,,,
+YTD,1 hour of powerful background 3_CBR_256k,52,,,,,,,,
+YTD,Blackbear Girls Like U Tarro Remix_CBR_256k,55,,,,,,,,
+YTD,Botanik NSF VRC6_CBR_256k,86,,,,,,,,
+YTD,Brandyn Burnette Closer Sean Turk Remix_CBR_256k,91,,,,,,,,
+YTD,Charlie Puth The Way I Am Taska Black Remix_CBR_256k,29,,,,,,,,
+YTD,Dua Lipa Hotter Than Hell Sant Remix_CBR_256k,116,,,,,,,,
+YTD,GONE GONE THANK YOU ending re uploaded_CBR_256k,98,,,,,,,,
+YTD,Hell Shell instrumental TIK TOK version_CBR_256k,76,,,,,,,,
+YTD,Kill Paris Baby Come Back_CBR_256k,53,,,,,,,,
+YTD,Madeon You re On Louis The Child Remix_CBR_256k,127,,,,,,,,
+YTD,Maroon 5 ft Future Cold Neptunica x Calmani Grey Remix_CBR_256k,61,,,,,,,,
+YTD,Mewmore Battle Lusamine Pokémon Sun Moon Remix_480p_MUX,87,,,,,,,,
+YTD,Mewmore Bloody Tears Castlevania II Simon s Quest Remix_CBR_256k,72,,,,,,,,
+YTD,Never ever Original mix_CBR_256k,111,,,,,,,,
+YTD,NewJeans 뉴진스 Zero No Chorus Ver_CBR_256k,91,,,,,,,,
+YTD,Out of Time The Weeknd xooos cover_CBR_256k,91,,,,,,,,
+YTD,Playboi Carti Hotel in Japan_CBR_256k,62,,,,,,,,
+YTD,TUNEDEF Justice_CBR_256k,89,,,,,,,,
+YTD,TWICE Dahyun Chaeyoung Switch to me Lyrics 트와이스 다현 채영 나로 바꾸자 가사 Color Coded Lyrics_CBR_256k,66,,,,,,,,
+YTD,Vanessa Elisha Midnight Swim Sean Turk Remix_CBR_256k,76,,,,,,,,
+YTD,Zelda Song of Storms Deon Custom Remix_CBR_256k,70,,,,,,,,
+YTD,credits song for my death_CBR_256k,115,,,,,,,,
+YUKIKA,Insomnia,90,105.0,80.0,73.0,-5.0,74.0,3:27,63.0,41.0
+YUKIKA,NEON,91,115.0,92.0,65.0,-4.0,77.0,3:41,14.0,45.0
+YUKIKA,SOUL LADY,89,120.0,95.0,66.0,-2.0,75.0,3:36,2.0,0.0
+YUKIKA,pit-a-pet,120,116.0,78.0,80.0,-4.0,77.0,4:01,30.0,0.0
+Yameii Online,Yameii Vs. The World,234,171.0,51.0,74.0,-3.0,33.0,1:39,6.0,44.0
+Yasunori Mitsuda,Corridors of Time,105,111.0,77.0,49.0,-6.0,79.0,3:03,0.0,42.0
+Yasunori Mitsuda,Secret of the Forest,108,75.0,50.0,42.0,-5.0,27.0,4:56,71.0,41.0
+Yot Club,YKWIM?,109,124.0,54.0,37.0,-8.0,23.0,3:33,94.0,80.0
+Yung Pinch,Pina Colada,60,140.0,69.0,69.0,-5.0,40.0,2:50,2.0,42.0
+Yunomi,Koino Uta,108,160.0,84.0,63.0,-6.0,37.0,3:30,3.0,53.0
+Yusei,90's Freestyle,57,160.0,26.0,57.0,-11.0,25.0,3:48,87.0,0.0
+Yusei,A Cute Song,63,80.0,40.0,70.0,-11.0,11.0,4:05,86.0,0.0
+Yusei,Aesthetic Girl,60,170.0,49.0,71.0,-8.0,52.0,4:18,97.0,0.0
+Yusei,Baby Stay,85,120.0,26.0,63.0,-18.0,46.0,3:16,97.0,0.0
+Yusei,I Love That Girl Way Too Much,78,170.0,50.0,77.0,-10.0,58.0,2:46,92.0,0.0
+Yusei,Just a Depressed Kid,97,180.0,34.0,68.0,-10.0,26.0,4:00,41.0,0.0
+Yusei,Lovergirl,74,168.0,50.0,61.0,-11.0,7.0,4:48,93.0,0.0
+Yusei,Missing Thinking Wanting You,75,82.0,47.0,73.0,-11.0,6.0,4:45,75.0,0.0
+ZICO,"I Am You, You Are Me",99,97.0,62.0,77.0,-7.0,70.0,3:33,32.0,0.0
+ZODIVK,Devil Eyes,87,102.0,76.0,73.0,-7.0,26.0,2:17,0.0,66.0
+Zanski,Younger You,76,88.0,54.0,76.0,-5.0,44.0,4:06,28.0,0.0
+Zedd,Funny,118,100.0,66.0,66.0,-5.0,36.0,3:41,51.0,62.0
+aespa,Dreams Come True,211,99.0,90.0,69.0,0.0,57.0,3:25,7.0,59.0
+aespa,Lucid Dream,96,98.0,75.0,70.0,-4.0,15.0,3:31,5.0,62.0
+aespa,Spicy,81,115.0,90.0,76.0,-1.0,84.0,3:17,1.0,65.0
+babychair,All Day All Night,87,168.0,68.0,67.0,-9.0,89.0,3:21,72.0,0.0
+bbno$,piccolo,83,100.0,87.0,82.0,-3.0,65.0,2:00,2.0,0.0
+bbno$,sriracha,85,100.0,48.0,92.0,-9.0,96.0,2:10,9.0,58.0
+bbno$,yoga,36,118.0,76.0,76.0,-6.0,87.0,2:37,4.0,0.0
+blackbear,i feel bad,111,144.0,79.0,64.0,-3.0,92.0,2:55,2.0,0.0
+blackbear,queen of broken hearts,93,97.0,71.0,72.0,-6.0,83.0,2:51,1.0,0.0
+blackbear,u love u (with Tate McRae),106,80.0,70.0,54.0,-6.0,24.0,3:09,2.0,0.0
+chromonicci,Dreaming.,76,122.0,51.0,68.0,-9.0,16.0,3:40,36.0,3.0
+chromonicci,Rise.,71,120.0,66.0,67.0,-5.0,38.0,3:56,21.0,0.0
+chromonicci,True Colors.,116,98.0,42.0,56.0,-8.0,74.0,3:16,63.0,17.0
+demxntia,i don't mind,12,77.0,60.0,33.0,-7.0,49.0,3:09,79.0,34.0
+demxntia,serene//rewind,63,176.0,87.0,56.0,-5.0,45.0,2:37,21.0,0.0
+dosii,lovememore.,99,156.0,68.0,64.0,-8.0,92.0,3:52,77.0,55.0
+dosii,starstarstar,112,133.0,33.0,75.0,-10.0,17.0,3:39,73.0,42.0
+ericdoa,back n forth,139,150.0,87.0,74.0,-3.0,88.0,2:10,4.0,43.0
+ericdoa,fantasize,114,103.0,54.0,71.0,-7.0,55.0,2:31,1.0,55.0
+ericdoa,fool4love,98,140.0,79.0,64.0,-6.0,44.0,2:09,1.0,46.0
+fhána,Love Supreme!,116,135.0,98.0,66.0,-3.0,90.0,4:44,27.0,42.0
+fromis_9,0g,93,200.0,79.0,44.0,-6.0,33.0,3:16,55.0,43.0
+fromis_9,LOVE BOMB,85,154.0,93.0,63.0,-2.0,86.0,3:20,14.0,55.0
+fromis_9,PITAPAT (DKDK),131,160.0,88.0,64.0,-3.0,80.0,3:03,17.0,45.0
+fromis_9,WE GO,112,124.0,93.0,67.0,-3.0,80.0,2:56,2.0,56.0
+gianni & kyle,how u get,84,102.0,66.0,87.0,-5.0,61.0,3:01,38.0,0.0
+gianni & kyle,maliboo,79,100.0,63.0,87.0,-5.0,62.0,2:54,12.0,0.0
+gianni & kyle,señorita,38,95.0,66.0,87.0,-4.0,65.0,3:39,24.0,0.0
+grentperez,Cherry Wine,136,105.0,56.0,76.0,-7.0,58.0,2:53,35.0,0.0
+gugudan,The Boots,96,105.0,84.0,69.0,-3.0,51.0,3:21,1.0,40.0
+heylog,reside,90,145.0,47.0,56.0,-5.0,33.0,3:20,61.0,31.0
+iKON,I'M OK,79,90.0,64.0,68.0,-4.0,39.0,3:38,26.0,25.0
+iKON,KILLING ME,92,128.0,67.0,76.0,-5.0,51.0,3:14,47.0,0.0
+iKON,LOVE SCENARIO,79,118.0,71.0,81.0,-5.0,75.0,3:30,33.0,0.0
+jackwoods,CHOCOLATE100x,91,143.0,61.0,82.0,-9.0,68.0,2:02,26.0,31.0
+k?d,Lose Myself,102,192.0,82.0,47.0,-3.0,34.0,3:50,1.0,0.0
+khai dreams,Drifting Away,75,120.0,27.0,52.0,-15.0,27.0,3:13,74.0,0.0
+khai dreams,Find My Way,84,98.0,67.0,87.0,-6.0,52.0,2:44,35.0,0.0
+khai dreams,Through and Through,141,95.0,42.0,85.0,-9.0,59.0,1:54,38.0,0.0
+mgk,End Of The Road,28,92.0,70.0,77.0,-6.0,26.0,4:04,17.0,45.0
+msht,OneShot,58,113.0,100.0,58.0,-3.0,4.0,2:33,0.0,60.0
+mxmtoon,cliché,66,95.0,21.0,54.0,-18.0,65.0,3:04,91.0,0.0
+mxmtoon,feelings are fatal,65,98.0,17.0,55.0,-16.0,48.0,2:05,91.0,8.0
+mxmtoon,prom dress,63,120.0,67.0,56.0,-6.0,42.0,3:18,70.0,1.0
+nøll,Try To Pretend,76,176.0,69.0,60.0,-6.0,31.0,4:05,24.0,0.0
+potsu,just friends,96,75.0,30.0,56.0,-17.0,38.0,2:53,93.0,15.0
+potsu,letting go,109,99.0,33.0,68.0,-14.0,35.0,3:19,27.0,0.0
+pscila,Loyalty,107,140.0,46.0,75.0,-8.0,19.0,3:05,20.0,3.0
+sadeyes,sucker,197,118.0,57.0,83.0,-8.0,49.0,2:45,10.0,23.0
+sakehands,PLASTIC,91,140.0,45.0,76.0,-8.0,68.0,3:27,37.0,38.0
+salem ilese,Mad at Disney,123,114.0,62.0,74.0,-7.0,72.0,2:17,42.0,2.0
+starfall,tied up,150,75.0,74.0,63.0,-6.0,77.0,2:35,10.0,0.0
+subpxl,ordinary days,73,,,,,,,,
+teeawgo,Hijack,58,100.0,52.0,88.0,-5.0,67.0,2:46,27.0,36.0
+teeawgo,I Can Wait,60,103.0,62.0,82.0,-8.0,56.0,3:48,63.0,33.0
+teeawgo,I Stay Home,41,115.0,67.0,87.0,-5.0,78.0,3:41,14.0,24.0
+tobi lou,Berlin/Westside,74,165.0,67.0,41.0,-8.0,22.0,5:53,12.0,29.0
+tobi lou,Billy,77,137.0,45.0,93.0,-8.0,52.0,1:56,31.0,36.0
+tobi lou,Buff Baby,88,156.0,77.0,73.0,-6.0,51.0,3:35,24.0,52.0
+tobi lou,Deserve It (feat. Rockie Fresh),82,156.0,64.0,72.0,-5.0,51.0,3:18,21.0,28.0
+tobi lou,Game Ova,93,172.0,52.0,45.0,-6.0,24.0,4:00,29.0,34.0
+tobi lou,I Was Sad Last Night I'm OK Now,65,121.0,64.0,87.0,-8.0,78.0,3:11,50.0,53.0
+tobi lou,Just Keep Goin',76,140.0,41.0,78.0,-12.0,66.0,5:12,40.0,43.0
+tobi lou,Looped Up (feat. VERNON),61,92.0,65.0,78.0,-7.0,35.0,4:31,26.0,40.0
+tobi lou,Sailor,83,122.0,63.0,86.0,-9.0,75.0,3:05,62.0,24.0
+tobi lou,Student Loans,131,152.0,67.0,68.0,-9.0,72.0,2:05,51.0,26.0
+tobi lou,The Blue,140,175.0,31.0,59.0,-11.0,79.0,1:54,44.0,35.0
+tobi lou,Troop (feat. Smino),73,110.0,36.0,88.0,-10.0,55.0,4:26,51.0,38.0
+tobi lou,Waterboy,88,130.0,67.0,78.0,-7.0,49.0,3:12,9.0,24.0
+tokyoghost777,metadata,47,135.0,83.0,53.0,-11.0,24.0,2:37,0.0,0.0
+いとうかなこ,ファティマ,79,179.0,93.0,36.0,-4.0,67.0,4:06,0.0,54.0
+シオン(CV.長谷川育美),あかね組活動日誌 ～丑班～,27,155.0,72.0,69.0,-6.0,88.0,1:30,5.0,10.0
+物語シリーズ,オレンジミント,86,122.0,83.0,66.0,-4.0,80.0,4:36,19.0,33.0
+物語シリーズ,白金ディスコ,74,117.0,93.0,74.0,-3.0,86.0,4:17,5.0,49.0
+白銀御行(CV:古川慎),My Nonfiction,92,155.0,92.0,72.0,-3.0,80.0,2:36,57.0,44.0
+須田景凪,veil,71,150.0,87.0,56.0,-4.0,80.0,3:30,3.0,60.0
