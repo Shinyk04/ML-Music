@@ -1,6 +1,15 @@
 # 353-Project
 
-To use a specific playlist to see what songs you will like
+Running the Program:
+    In order to run the program you must have csv files of:
+        1. Your listening history via Last.fm (there are many tools online to extract this data)
+        2. A training playlist (ideally with most of your recently listened to songs weather you liked them or not)**
+        3. A playlist which you want filtered**
+
+    With all the files in the same directory as the main.py file run this file with command line arguments of your listening history, the training playlist, and the playlist of interest, eg.
+    python3 main.py listening_history.csv playlist_data.csv input_playlist.csv
+
+**To use a specific playlist to see what songs you will like**
 
 1. Save the playlist to your Spotify Library
 2. Open up SortYourMusic and log in to you account
