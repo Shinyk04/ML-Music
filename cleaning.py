@@ -32,10 +32,9 @@ def clean(playlist, history):
     # songs that were tried but disliked (not listened to more than 3 times)
     nonRepeat = allData[allData['Counts'] <= 3]
     repeatHist = allData[allData['Counts'] > 3]
+
     
-    
+    # Write data to csv files
     likedArtist.to_csv('favArtists.csv', index=False)
     repeatHist.to_csv('liked.csv', index=False)
     nonRepeat.to_csv('disliked.csv', index=False)
-    playlistDropped.to_csv('playlist.csv', index=False)
-    allData.to_csv('allData.csv', index=False)
